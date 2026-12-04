@@ -159,23 +159,54 @@ Kemvimore estate. Nobody in the books says so. Xion is just visibly glad she is 
 
 ---
 
-## 8. Which feels like this series — assessment, 2026-12-04
+## 8. Which feels like this series — assessment, 2026-12-04 (revised the same day)
 
-**Aurelia, narrowly, and at the price of one great scene.**
+**Aurelia, and no longer narrowly.** The first assessment called it close, at the price of one great scene.
+Every objection raised against her since has been answered, most of them in a way that became an argument for
+her, and nothing new has been found against her.
 
-The cast is built from people defined by their instruments, and the books are right to be built that way.
-But Tiberian's drives are "unusually undivided": he is a Caretaker who charges at threats, and the war took
-his adolescence. Everyone around him is another job: a sister he works with, a companion who fights beside
-him, a court that wants his war stories. Irene, however well loved, is another highly capable person whose
-work he admires. **Aurelia is the one place in his life where nothing needs solving**, and *"military affairs
-bore me"* is the most restful line anyone speaks to him in the series. The series puts characterization ahead
-of plot, and that is true to him.
+**Why, in order of weight:**
 
-**The friction objection is answered, and it became an argument for her.** Her honesty is cheap when nothing
-is at stake and costly once everything is, and her deference turns on the man who loved her for dropping it.
-That gives the romance a conflict that belongs to these two people alone, and a resolution, his insisting,
-that changes him without curing her. **The loss to grieve is the dress.** If Aurelia is chosen, check whether Celestine's arc can carry a sting
-that dense. The reveal at the ball satisfies, but it means less.
+1. **Rule 1, twice.** The garden meeting has a cause: both have finished performing for the night. In canon,
+   Draskin happens to choose the Crown Prince's wife's house out of every small house in Kaha'an. In the Aurelia
+   version the Orb Weaver hears of him. Both coincidences become mechanisms.
+2. **She is true to Tiberian.** His drives are unusually undivided, and the war took his adolescence. Everyone
+   around him is another job: a sister he works with, a companion who fights beside him, a court that wants his
+   war stories. **Aurelia is the one place in his life where nothing needs solving**, and *"military affairs bore
+   me"* is the most restful line anyone speaks to him in the series. The series puts characterization ahead of
+   plot.
+3. **The marriage cannot drift into an asset (§6a).** Both women help out of love. Irene's help is something the
+   plot can use, so every planning session will be tempted to use it; Tiberian's guardrail exists because that
+   drift had already started. Aurelia's painting serves no one, so the temptation cannot arise. **They make each
+   other happy, and the marriage needs no other purpose.**
+4. **The romance has friction that belongs to these two people alone (§6, risk 1).** Her honesty is cheap while
+   nothing is at stake and costly once everything is, and her deference turns on the man who loved her for
+   dropping it. It resolves by changing him, so that he insists, without curing her. **It inverts the price
+   quarrel:** there, he decides for her and learns to ask; here, she decides for him, and asking is not enough.
+5. **She has a defining Book 8 scene of the same weight as Irene's, and the same shape.** Each is a flaw turned
+   the other way. Irene's excess of backbone becomes exactly right against Melina. Aurelia, after a stretch of
+   hiding her fear, tells her husband the truth (*"You really aren't"*) and, for once, insists on what she wants.
+   Her courtship's friction pays off backwards: now he is the one deciding what she would rather be doing, and
+   she refuses it.
+6. **Less for Books 8–9 to carry.** Book 8 returns to its pre-Irene spine. The twins' long conversation, the
+   money weakness and Irene's channels go, each a debt. Book 9 ends with Belus.
+7. **Chemistry**, which the author has weighed and found for Aurelia. It is the same test that ruled out Kess.
+
+**What Irene does better, stated fairly.** Irene is not the lesser character, and none of this is a verdict on
+her. She has a partnership marriage, in which their competence overlaps where people need things. She has work
+entirely her own, and a pride that is sometimes right: she was right about the price. And she has the dress.
+
+**What would still be lost:**
+
+- **The dress (high).** It is the densest action in either courtship. If Aurelia is chosen, check whether
+  Celestine's arc can carry a sting that dense. The reveal at the ball satisfies, but it means less.
+- **Melina's loss (medium).** Nobody takes the secret out of her hands, and Book 8 is one blow lighter for her.
+- **The partnership marriage (real).** It is the one shape of marriage the Aurelia version cannot offer.
+
+**Rule 4 supports and does not decide.** A Valanar household that lets a daughter-in-law simply be herself is the
+opposite of the Kemvimore estate, where a son was valued as an heir to the business. Nobody says it.
+
+**The ruling is the author's.** This assessment is the case as it now stands, not a decision.
 
 ---
 
