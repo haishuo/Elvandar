@@ -1,0 +1,330 @@
+# Tiberian and Aurelia — Alternate Universe
+
+> **NON-CANON.** Nothing in this file is series canon, and nothing in it overrides a character sheet, an
+> outline or `Offstage/`. **Canon is unchanged: Tiberian Valanar marries Irene Umberlow between Books 7 and
+> 8** (`Offstage/The Marriage of the Tiger Prince.md`). This file holds the author's development of the
+> alternative, in which he marries Aurelia Alric. **Whether she should replace Irene as his canonical wife
+> is an OPEN question** (opened 2026-12-04). Until the author rules on it, cite nothing here as canon and
+> write nothing elsewhere that presupposes it.
+>
+> Companion art: `Character Art/Alternate Universes/Tiberian and Aurelia/`.
+
+**How to read this file.** Every item is in one of four registers, and the register is the point:
+
+- **[AU]** — the author's decision for this alternate universe. Authoritative *within the AU*.
+- **[ILLUSTRATIVE]** — the author's sample dialogue. It shows tone and intent; it is not fixed wording.
+- **[PROVISIONAL]** — an interpretation or suggestion added in consolidation, not decided by the author.
+- **[OPEN]** — undecided.
+
+---
+
+## 1. Where the AU starts from: canon as it stands
+
+The AU forks from canon at one point and inherits everything before it. What canon already says about
+Aurelia, all of which the AU keeps:
+
+- **She is Count Alric's daughter**, in Celestine Vey's circle, about the same age as Celestine, Irene and
+  Nessa (`People/Aurelia Alric.md`; the Offstage account, *The blue dress*).
+- **The Alrics want the royal match more than she does.** She thinks Tiberian handsome and kind and would
+  be content to marry him; she can imagine a good life if he chooses someone else.
+- **She laughed at the blue dress.** She rarely starts anything with Irene, but she laughs when Celestine
+  does, because it is easier than embarrassing a friend in company, and her laughter gives the slight its
+  audience. Irene remembers who laughed (`People/Irene Umberlow.md`, *Celestine Vey and Aurelia Alric*).
+- **Celestine ranks her at the count's-daughter level** and later ranks Nessa "roughly with" her. **Nessa
+  is inside the circle** and sees Aurelia laugh from there (`People/Vanessa Halcin.md`).
+- **Elara has already arranged for Tiberian to meet her.** The canon dinner exchange ends with Elara's
+  *"you're meeting this girl. She's from a respectable family — the Alrics I believe."* So canon already
+  supplies the introduction the AU says he forgot.
+
+**The fork is the thirteenth ball.** In canon he needs an evening off, presents the Maulom-quay berth as
+business, skips the ball, and finds Irene at the harbor. **In the AU he goes to the thirteenth ball, worn
+down by the same twelve, and walks out into the garden instead.** Everything upstream of that choice is
+shared, which is why the AU is cleanly comparable with canon.
+
+---
+
+## 2. Who she is
+
+### Appearance — [AU]
+
+Very pale platinum-blonde hair, delicate features, grey-green eyes; she wears lavender. Beside Tiberian the
+pair has a fairy-tale look.
+
+*[PROVISIONAL] The rose-courtyard image renders her hair warm gold rather than very pale platinum. If the
+brief's platinum stands, note it when that image is indexed in `Character Art/README.md` (it is not indexed
+yet).*
+
+### The painter — [AU]
+
+An enthusiastic amateur painter, **competent and emphatically not a prodigy.** Her perspective,
+proportion and linework are weak. She knows it, and it bothers her. Her colour and her eye are good. **She
+understands more than she can execute**, and she improves gradually. She is never a secret genius, at any
+point, in any version.
+
+### The private and the public woman — [AU]
+
+Privately she is funny, observant and witty. Her public persona hides it. **The persona is not a mask over
+a cold interior; it is the ordinary, agreeable court manner, worn so well that nobody looks behind it.**
+
+### Flaw: insufficient backbone — [AU]
+
+At the blue dress she laughs along with Celestine's remark, **knowing it is wrong**, because contradicting
+Celestine would be uncomfortable. The text does not excuse or sanitise it. Nessa notices.
+
+It is the opposite of Irene's flaw, which is too much backbone, the Umberlow pride. **Neither flaw is ever
+written as a virtue**, and neither marriage cures its partner's.
+
+---
+
+## 3. Paradigm stack
+
+**Top three, as the author proposes: Creator → Engineer → Caretaker. Spirited Competitor extremely low,
+possibly last.** — [AU, proposed]
+
+**Truth Seeker, Founder and Merchant are unplaced.** — [OPEN] Do not assign them. Do not write any
+percentage.
+
+Read under *Motivation, not manifestation* (`The Seven Paradigms.md`, 2026-12-04): each paradigm is a
+motive. None of the three describes her skill, and her weak skill tells against none of them.
+
+- **Creator (primary).** Something in her needs external form. She can be praised and still dissatisfied,
+  or satisfied by a painting nobody admires. The motive is the vision, not the reception.
+- **Engineer (second).** A desire for **technical mastery**, not the possession of it. Her problems are
+  known unknowns: she can see that the perspective is wrong and cannot see how to fix it, and she wants
+  masters to tell her. The Engineer serves the vision. **"The Engineer wants to realize a solution. The
+  Creator wants to realize a vision."** — [AU, the author's formulation]
+- **Caretaker (third).** Affectionate and supportive. She is willing to carry the receptions Tiberian
+  hates.
+- **Spirited Competitor (very low).** She wants to be a better painter, not better than somebody. **She
+  wins contests she never entered**, and the winning gives her little. Contrast Kalden Erulius, now
+  Spirited Competitor primary: his Engineer serves a race, and hers serves a picture.
+
+*[PROVISIONAL] Tests that would confirm or move the order, recorded so the stack is validated rather than
+assumed:*
+
+- *Creator over Engineer:* offered a technically flawless study of a subject that does not move her, or a
+  flawed attempt at one that does, she takes the second.
+- *Engineer as a motive in its own right, not only Creator's tool:* she takes some real pleasure in a dull
+  perspective exercise once she finally understands it. If she does not, the Engineer is instrumental and
+  may sit lower.
+- *Caretaker against the flaw:* the receptions must read as wanting Tiberian spared, not as avoiding the
+  discomfort of saying no. The blue dress is the counter-case. A Caretaker third laughing at cruelty is not
+  off-stack, but the page has to charge her for it.
+
+---
+
+## 4. Count Alric — [AU]
+
+**Not cruel.** He encourages painting as a respectable accomplishment and does not see that it is her
+identity. Because Tiberian is the Tiger Prince, he coaches her in military history and cavalry tactics.
+**She complies, and complying hides her real self.**
+
+**The irony:** she succeeds by abandoning his advice. He ends delighted and bewildered.
+
+> **[ILLUSTRATIVE]** She mentions a young man she has been talking to in the garden. Her father worries. It
+> is Tiberian.
+
+*[PROVISIONAL] The joke works only if she lets him worry for a moment, which is the private wit showing
+at home. It needs no more than that.*
+
+*[OPEN] Her mother; siblings; House Alric's means and standing beyond "respectable" and "count".*
+
+---
+
+## 5. The courtship, as beats
+
+*Beats, not prose. Present tense. Quoted lines are the author's illustrative ones.*
+
+### Before the garden — [AU]
+
+1. **The balls do to him what they do in canon.** By the thirteenth he has met about seventy-three women,
+   nearly all performing interest in his campaigns. **He keeps telling them the Relief of Silaris,
+   because he thinks they like it.** They ask because they think he wants to tell it. The performance is
+   mutual and each side reinforces the other's. *Do not imply the other seventy-two were dull*; the format
+   hid them as it hid her.
+2. **He has met Aurelia and has probably danced with her, and does not remember.** She dutifully gave him
+   the military interest her father coached, and he gave her Silaris. *[PROVISIONAL] This can be the
+   introduction Elara arranged in canon ("the Alrics I believe"), which makes the forgetting more pointed
+   and gives Elara a later line.*
+
+### The thirteenth ball — [AU]
+
+3. **Both step into the garden for quiet.** She is there first, seated. She rises for him, as etiquette
+   requires.
+4. **He asks her to stay seated, and asks whether he may sit.** He does not remember her name.
+5. **Both admit relief at being outside.** It is the first true thing either has said at a ball.
+6. **He reaches for the default and starts the Silaris story.** She tells him he has told her that one.
+7. **Eventually she admits that military affairs bore her.** She expects his disappointment. *[PROVISIONAL]
+   For a woman whose flaw is the easy agreement, this is a real risk and it must cost her something to
+   say. It throws away her father's coaching and the evening's whole performance. It is the courtship's
+   first instance of the backbone she lacks, and it comes out sideways and small, never as a speech.*
+8. **He is enormously relieved.**
+   > **[ILLUSTRATIVE]** "THANK YOU!"
+9. **She paints. He has been to Silaris. She becomes animated.** The city he can only talk about as a
+   campaign is, to her, the place where the masters are. **This is not their first meeting. It is the first
+   time they meet as people.**
+
+*[PROVISIONAL] Rule 3 governs the garden: it is built for relief and delight. The Relief of Silaris cost
+Silaris galleries and lives (`Book 5 - Walled Garden/book5_outline.md`), and a painter would know it. **Keep
+that out of the garden.** If it is ever raised between them it belongs to a later and separate
+conversation, and only if that conversation is written and paid.*
+
+### After — [AU]
+
+10. **Second garden meeting: he seeks her out.** He remembers her name, and her hair.
+11. **It becomes a habit**, a small shared rebellion at every ball: natural, affectionate, mischievous.
+12. **They begin to meet outside the balls.** *[OPEN] Where: her painting outings are the obvious ground,
+    as Vessel Street is Irene's in canon. Keep it hers.*
+13. **Count Alric's young man from the garden** (§4).
+14. *[PROVISIONAL] The Valanar table.* In canon this is where he raises Irene for the first time. Here
+    Elara can supply the punchline that she arranged the introduction he forgot.
+15. *[OPEN] Nessa.* See §8, question 1. This may be the courtship's one real point of friction.
+
+### The public reveal — [AU]
+
+16. **At a later ball Celestine stands beside Aurelia expecting Tiberian to come to her. He goes straight
+    to Aurelia, by name.**
+17. **Celestine is composed outside and astonished and furious inside.** She mistook Aurelia's lack of
+    assertiveness for a lack of significance. *[PROVISIONAL] This is the same error Celestine's sheet
+    already gives her, applied one rank up: rank is how she reads a room, and Aurelia never pressed her own.*
+
+**Celestine is a genuine competitor, not stupid and not a cartoon.** — [AU] She misjudged Tiberian, and she
+was prepared to accept boredom as the price of the crown.
+
+*[PROVISIONAL] Sequencing constraint, carried over from canon's ruling on the dress: the reveal and the
+betrothal must come **before** Lucien's arrest. A public humiliation of Celestine after her brother's arrest
+would be a different and crueler scene, and would let grief into a beat built for one emotion. The canon
+sequence (Celestine refuses Lucien → betrothal → arrest, trial, executions → wedding) can carry over
+unchanged.*
+
+### The thematic difference — [AU]
+
+**Irene is an interesting woman found outside the system. Aurelia shows that the system already contained
+interesting women, and its conventions hid them.**
+
+---
+
+## 6. The marriage — [AU]
+
+**As happy as the marriage to Irene.** Neither is inferior, and **Tiberian never wonders about the other
+life.** She is a perfectly capable Crown Princess. She needs nothing like Irene's or Melina's professional
+competence, and the AU does not give it to her.
+
+> **[ILLUSTRATIVE]** An anniversary in Silaris.
+> "Darling, you're not even looking at the painting."
+> "I'm looking at you."
+
+---
+
+## 7. Livia Varen and the legacy
+
+### Livia Varen — [AU]
+
+**As Crown Princess, nobody will criticise her paintings honestly.** So she invents **Livia Varen**, an
+obscure Kaha'ani painter whom she "sponsors", and sends Livia's work out for real critique. The verdicts
+come back accurate: a good colourist with a good eye; weak perspective, linework and proportion; nowhere
+near the Silarian masters. **Tiberian is a willing accomplice.**
+
+**She never reveals herself after a critique**, because the critic cannot unknow it, and the next
+critique would be worthless. Over time the arrangement may become an open secret.
+
+**This is the strongest evidence for Creator → Engineer and against Spirited Competitor.** She gives up
+recognition to get honest feedback, and she is not trying to prove herself better than anyone.
+
+> **[AU — her line]** "The bad artists don't paint them because they don't see them. The good ones don't
+> paint them because they did."
+
+*[OPEN] What "them" refers to in context; the line needs its occasion.*
+
+**[OPEN] How it is discovered, or whether it is.**
+
+*[PROVISIONAL] The name collides with existing canon three ways, and the author should see them before it
+settles:*
+
+- ***V-initial is closed*** (`Names.md`, *Names already spent*): *prefer a non-V initial for anything new.*
+- ***Livia Varen* sits very close to *Lydia Valens*,** the Master Composer and Grand Director of Silaris.
+  A fictitious painter judged against the Silarian masters, with a near-homophone of Silaris's head, will
+  be confused with her.
+- **Commoners carry one name** (`Languages/Languages of Elvandar.md`, *Who Gets a Second Name*). An obscure
+  Kaha'ani painter with a house name implies a house, and a house is in the record. **A missing House
+  Varen is exactly the thread anyone could pull.** That may be useful, since it is a ready-made discovery
+  mechanism, but the fiction is sturdier if Livia is a commoner with one name and a byname.
+
+### The legacy — [AU]
+
+**A century later her early paintings survive**, because imperial provenance preserves them. Historians
+read her mistakes as innovations, **the asymmetric fountain as a deliberate rejection of symmetry**, and rate
+her later, technically better work below the early pieces. **The joke is that she wanted the fountain
+symmetrical. Never make the historians right.**
+
+*[PROVISIONAL] If the fountain is the one in the garden of the thirteenth ball (the companion image has
+one), the joke gains a private layer that only the two of them could have read. That is rule 4 and it is
+optional. It must never turn the mistake into intent.*
+
+---
+
+## 8. Growth — [AU]
+
+Later, Celestine mocks Irene's clothing again. **Aurelia, now Crown Princess, says the dress looks lovely.
+Everyone agrees. Celestine retreats.** Aurelia realises she has become the queen bee for the same reasons
+Celestine was.
+
+**Not overstated.** It is easier with rank, and backbone does not appear by magic.
+
+*[PROVISIONAL] Two things the scene has to carry so that it does not diminish Irene:*
+
+- **It must not absolve Aurelia.** Irene's sheet says she has reason to remember who laughed. Being
+  defended by the woman who laughed, from a rank that makes the defence cost nothing, is not obviously
+  something Irene welcomes, and her pride may answer it. The scene can be Aurelia's growth without being
+  Irene's rescue.
+- **Irene's circumstances have moved on.** In the AU she restores House Umberlow without the marriage. The
+  scene's date determines whether she is still wearing a dress worth mocking. Place it accordingly.
+
+---
+
+## 9. Kalden — a characterization insight, not a scene — [AU]
+
+The author's non-canonical conversation: she would find a nation good at everything marvellous.
+> **[ILLUSTRATIVE]** "Of course not. Who else am I supposed to learn from?"
+
+**Do not place it in the chronology.** *[PROVISIONAL] No opportunity exists in the AU:* Kalden dies at the
+end of Book 7 (`Book 7 - Last Debts/book7_outline.md`), before the thirteenth ball. The insight stands as
+characterization: the same Engineer secondary, serving a race in him and a picture in her.
+
+---
+
+## 10. If the AU became canon: what it must not do — [AU]
+
+- **She does not inherit Irene's functions.** Banker, investigator of the Orb Weaver's payments, and the
+  finder of Draskin in Book 9 are Irene's, and they stay hers or go.
+- **Irene is not diminished.** She keeps her independence, her house and her instrument.
+- **Do not assume either that all of Irene's storyline disappears or that all of it survives.** The
+  dependency review is the place to establish that, and it is outside this file.
+
+---
+
+## 11. Open characterization questions — [OPEN]
+
+1. **Does Nessa tell Tiberian that Aurelia laughed?** Her sheet makes her feel obliged to tell him about
+   anyone he is being asked to consider, and she saw the laugh from inside Celestine's circle. If she
+   tells him, the courtship acquires its one real test, and Aurelia has to answer for it. If she does not,
+   the text needs a reason that is true to Nessa.
+2. **Does Aurelia ever acknowledge the laugh to Irene?** Any apology risks absolution, and none risks
+   leaving it unpriced.
+3. **What does she paint, and in what medium?** Landscape, gardens, portraits, Silaris? A portrait of
+   Tiberian with the proportions wrong is available comedy.
+4. **Who taught her, and who has seen the private self** before Tiberian? A sister, a maid, a tutor?
+5. **The receptions.** Does she enjoy them (Caretaker, and perhaps one of the unplaced four), or carry them
+   for him at a cost?
+6. **Under duress.** If the AU ever runs into Book 8 and Tiberian's parents vanish, what does she do? The
+   framework's Creator *makes something new* under duress. That beat would define her more than any other,
+   and it must not be an investigative function borrowed from Irene.
+7. **Truth Seeker, Founder, Merchant.** What evidence would place them? Livia Varen is a want of true
+   verdicts about her own work, which is close to Truth Seeker. Her indifference to her legacy (the
+   historians) bears on Founder. Nothing yet bears on Merchant. Do not settle any of them in passing.
+8. **The Gallery War.** Does she ever learn, or ask, what the Relief of Silaris cost the galleries she
+   loves? If so, where, and is it paid?
+9. **Livia Varen**: the name, the discovery mechanism, the occasion for her line, and what she does with
+   honest praise when it finally comes.
+10. **The private wit in public.** Does marriage let it out in company, or does it stay for Tiberian? Her
+    growth in §8 bears on this.

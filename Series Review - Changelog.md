@@ -12715,3 +12715,7 @@ At the author's request, brought `People/Bittek.md` in line with *Motivation, no
 ### 2026-12-04 - Rosik's contest paragraph, re-reasoned
 
 At the author's request, rewrote the paragraph in `People/Rosik Kemvimore.md` on his preference for avoiding direct contests, in line with *Motivation, not manifestation*. Avoidance is no longer evidence against his Spirited Competitor. It shows that he chooses routes by cost and does not care who is credited, which is the contrast with Kalden at the King's Gambit. His stack is unchanged. Master list: the Kalden ruling's note on Rosik updated.
+
+### 2026-12-04 - Aurelia Alric alternate universe consolidated
+
+Added `Alternate Universes/Tiberian and Aurelia.md`, a **non-canonical** consolidation of the author's development of Aurelia Alric as Tiberian's wife. It separates the author's AU decisions, illustrative dialogue, provisional suggestions and open questions, sets out the courtship as beats, and covers Livia Varen and the legacy. It starts a new top-level `Alternate Universes/` folder for text, matching `Character Art/Alternate Universes/`, which is registered in CLAUDE.md §7. No canon file changed. `People/Aurelia Alric.md`, Irene's marriage and the outlines stand. The canon question is opened in the master list, §7.

@@ -457,6 +457,7 @@ Tools/               royalroad_export.py — regenerates every Royal Road/ folde
                      sync_art.sh — moves images between the repo and Backblaze B2
 Character Art/       Structured visual archive. README tracked; raster files live in B2. See below.
 Offstage/            canon that never got a scene, one file per story — see below
+Alternate Universes/ NON-CANON. Explicit what-ifs the author is developing; never cited as canon
 Names.md                     the cast register — every named person, Books 1-9; check before coining
 Story Timeline.md            in-series chronology (authoritative on timing)
 Global Historical Timeline.md

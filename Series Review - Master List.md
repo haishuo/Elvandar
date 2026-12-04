@@ -3517,6 +3517,8 @@ The open foundation is described in
 `Languages/Urathan.md` and `Languages/Ethnolinguistic History.md`; it is a design question rather than an
 error in prose.
 
+**Tiberian's wife: Irene Umberlow or Aurelia Alric.** *(Opened 2026-12-04.)* The author is weighing whether Aurelia Alric should replace Irene as Tiberian's canonical wife. **Canon is unchanged until he rules:** Irene marries Tiberian, and nothing may presuppose otherwise. The alternative is consolidated, clearly marked non-canon, in `Alternate Universes/Tiberian and Aurelia.md`. **What a change would cost:** Book 8 loses the way Tiberian learns of the Orb Weaver and of Melina's Great Hunt omission (*The Ledger* runs on Irene's marriage and wedding vow), which also leaves the twins' long conversation without a trigger. It also loses Irene's covert rescue funding and her on-page entry. Book 9's Draskin deposit survives, but its pull-away needs Irene introduced in Book 8, and her telling Tiberian needs a new, priced motive. Irene's commercial independence survives either way. The Mira Fen Memorial Hospital storyline the author cites is not yet written anywhere in the repo, so its dependency on the marriage is unreviewed. **Name flag:** *Livia Varen* breaks the closed V initial, sits close to Lydia Valens, and as a commoner would carry one name.
+
 **The twins' long conversation after Book 8.** Tiberian promises it in *The Ledger* (`book8_outline.md`); what he decides about the Orb Weaver and about Melina's omission is unset, and where it is paid (Part 3's close or `Offstage/`) is unset. It must be paid somewhere.
 
 **Previously open items remain closed.** The three items opened on 2026-08-02 were all ruled on the same day
