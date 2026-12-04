@@ -223,7 +223,7 @@ fell in love with.**
    tournament. *Not particularly*, each time. He had thought he was taking her somewhere lovely, and she had
    thought she was being wonderfully accommodating. It is comic, and it hurts him: he cannot trust her
    stated preferences, and he wants a sweetheart, not an obedient wife.
-   *[PROVISIONAL] Not a hunting exhibition, as one draft had it. These months are the months of the Children
+   *[AU, 2026-12-04] Not a hunting exhibition, as one draft had it. These months are the months of the Children
    of the Great Hunt, a conspiracy by the heirs of the hunting houses to kill him
    (`Offstage/The Children of the Great Hunt.md`), and Elara banned the Hunt itself. A Valanar outing to
    anything hunting-flavoured in that window is a political act.*
@@ -233,7 +233,7 @@ fell in love with.**
    The garden recurs, and this time it moves something: she chooses it.* She begins to understand that he
    enjoys being with her, whatever they are doing.
 
-*[OPEN] Her fear, named consistently: disappointing him, or becoming a burden. The drafts use both.*
+**Her fear is disappointing him, not becoming a burden.** — [AU, 2026-12-04]
 
 **It is quiet and gradual, not a quarrel.** A staged fight would be out of character for her (rule 2). Her
 disagreements go unspoken for an uncomfortable length of time, and that is where the friction lives.
