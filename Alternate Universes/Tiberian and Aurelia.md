@@ -264,6 +264,25 @@ blushes. *[PROVISIONAL] This is the history behind the anniversary line in Silar
 at the painting" / "I'm looking at you"). Because the courtship has already shown him watching her work, the
 line becomes a callback rather than a cute moment.*
 
+**The painting afternoon.** — [ILLUSTRATIVE, a draft scene brought by the author, 2026-12-04] Married. After two
+hours under the tree she cannot believe he is enjoying himself, and says so with real exasperation. He tells her
+he has not been watching the painting; he has been watching her: the lip, the frown. He couldn't tell her whether
+the fountain is any good. She ends up flustered, picks up her brush, puts it down again, and can't concentrate.
+**What he loves is the version of her that isn't managing anyone's view of her**, which is what he fell for in the
+garden.
+*[PROVISIONAL] Notes on the draft:* the scene lands on *"now I can't concentrate!"* and should stop there. His
+lines about watching her *be the Crown Princess* versus *simply be Aurelia*, and *nobody else gets to see this
+side of you*, say aloud what the lip and the frown have already shown, and are better cut. *"Her cheeks had turned
+an exquisite shade of pink"* breaks her point of view, since she cannot see her own face. The fountain he
+cannot judge sets up the historians' joke well. **If this scene exists, the anniversary line repeats it**, so it
+has to move something: in Silaris it should be **her** teasing, knowing the answer, where here she was anxious.
+
+**The proof comes later, and it is an action, not a declaration.** — [ILLUSTRATIVE] On some later afternoon he
+really has had enough: *"Darling, I think I'll go for a walk. Shall I bring you something to eat when I
+return?"* That does more for her than any number of reassurances, because now she has evidence that **he will
+tell her when he would rather be elsewhere.** She can stop monitoring his happiness and start taking his words
+at face value, and he would like the same from her.
+
 **It is quiet and gradual, not a quarrel.** A staged fight would be out of character for her (rule 2). Her
 disagreements go unspoken for an uncomfortable length of time, and that is where the friction lives.
 
