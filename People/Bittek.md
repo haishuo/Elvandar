@@ -22,7 +22,8 @@ choice rather than an oversight. See the guardrails, which are the point of this
 **Merchant → Truth Seeker → Spirited Competitor → Founder → Engineer → Creator → Caretaker**
 
 **This is the Joffrey Baratheon Counterpoint from `The Seven Paradigms.md`, and that section is effectively
-his sheet already** — Merchant primary with nothing balancing it, *"not a shrewd accumulator, but a petulant
+his sheet already**, with one difference in the middle: Joffrey has no use for winning, and Bittek very much
+wants to have won (see *Spirited Competitor*, below) — Merchant primary with nothing balancing it, *"not a shrewd accumulator, but a petulant
 one,"* a drive for *"more deference, more cruelty he can inflict, more whatever's in front of him"* with no
 terminal state. The doc's own summary of the type is the summary of him: **he wants the world handed to him
 and throws tantrums when it isn't.**
@@ -52,15 +53,26 @@ as twenty years of fear producing a very narrow expertise.
 
 **It fails him exactly once, and it kills him.** See the guardrail on Tiberian below.
 
-### Spirited Competitor (Third, and counterfeit)
+### Spirited Competitor (Third — the drive is real, the record is counterfeit)
 
-From outside, and from inside his own head, this looks like his second drive. It is not one. **He avoids every
-contest whose outcome is in doubt** — the Paradigms doc's phrase for the type is that he *"wants the
-opposition disarmed first"* — and what he has instead is the *appearance* of a fighting man, assembled
-entirely out of beating people who could not fight back.
+*Reasoning revised 2026-12-04 and rank unchanged; see* Motivation, not manifestation *in
+`The Seven Paradigms.md`.*
 
-**He believes the counterfeit.** That is the single most important thing about him after the appetite, and it
-is what walks him into the last scene of his life.
+**He wants to have won.** He wants to be the hard man in the story, the one who beat a dangerous opponent, and he
+wants it badly enough that his memory supplies the wins he never had: a beating given to a man in chains comes
+back to him as a hard fight won. He wants the scars without the fights that make them. **That is a real
+competitive drive. What is counterfeit is the record it rests on — and he believes the counterfeit**, which is
+the single most important thing about him after the appetite.
+
+**He will not risk anything for it, and that is not evidence the drive is missing.** He avoids every contest
+whose outcome is in doubt. Wanting to win and being willing to be tested are different things, and he has only
+the first. The avoidance is cowardice, and it is governed by the Truth Seeker above it: whenever having won and
+staying unhurt collide, his reading of the threat decides, and he gives up the win.
+
+**Third is where it belongs, below the threat-reading that keeps him alive.** It gives way to that reading every
+time but once. At the taps the reading fails — he takes Tiberian's reputation for the same con as his own
+(guardrail 5) — and with nothing left to hold it back, the drive walks him into the only fight he has ever
+started against someone who could hit back.
 
 ### He has never fought — author's ruling, 2026-11-21
 

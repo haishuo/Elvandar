@@ -3492,12 +3492,17 @@ paradigm. Caretaker last measures weight, not capacity to love.
 **Irene is the contrast.** She is Merchant primary with Spirited Competitor sixth: prosperity, not dominance.
 Kalden sacrifices prosperity in pursuit of dominance.
 
-**Not changed:** Bittek's sheet (settled design). Rosik's sheet still argues against his Spirited Competitor
+**Bittek's sheet was updated the same day at the author's request, and his rank and design are unchanged.** His
+Spirited Competitor stays third, but it is no longer called counterfeit as a drive. He wants to have won, and his
+memory manufactures the wins. What is counterfeit is the record. His avoidance of risk is cowardice governed by the
+Truth Seeker above it, and at the taps that reading fails and the drive takes him into the fight. Guardrail 1
+(*do not deepen him*) is untouched: this corrects the explanation and adds nothing to him. **Not changed:** Rosik's sheet still argues against his Spirited Competitor
 partly from his avoiding direct contests; its conclusion stands on the terminal-state argument and was left as
 is.
 
 **Changed:** `People/Kalden Erulius.md` (paradigm analysis and every Merchant-wound reference);
-`The Seven Paradigms.md`; this list's Kalden succession entry.
+`The Seven Paradigms.md`; `People/Bittek.md` (*Spirited Competitor*, and one line of his paradigm intro); this
+list's Kalden succession entry.
 
 ## 7. Open questions
 
