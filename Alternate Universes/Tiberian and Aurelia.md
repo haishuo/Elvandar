@@ -296,6 +296,10 @@ characterization: the same Engineer secondary, serving a race in him and a pictu
 
 - **She does not inherit Irene's functions.** Banker, investigator of the Orb Weaver's payments, and the
   finder of Draskin in Book 9 are Irene's, and they stay hers or go.
+- **Tiberian never learns of the Orb Weaver.** — [AU] Book 8's disclosure (*The Ledger*) was added for Irene
+  and is not structural; without her it goes, along with the long-conversation plant it created.
+- **Book 9: the Orb Weaver finds Draskin**, not Irene's ledger, after he has stayed hidden in Kaha'an longer
+  than he does in canon. — [AU] *[OPEN] How Melina hands it to her parents without naming the source.*
 - **Irene is not diminished.** She keeps her independence, her house and her instrument.
 - **Do not assume either that all of Irene's storyline disappears or that all of it survives.** The
   dependency review is the place to establish that, and it is outside this file.
