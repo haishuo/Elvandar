@@ -205,6 +205,36 @@ and it has to change position, not volume: he asks her to come back to who she w
 > **[ILLUSTRATIVE]** "I asked if you wanted to come." / "I didn't want to disappoint you."
 > **[ILLUSTRATIVE]** "You don't have to start pretending again, Aurelia."
 
+**Why it begins after the garden, not in it.** In the garden she can be honest because she expects
+nothing: she has given up on being a serious candidate, which her canon sheet already allows (*she can
+imagine a good life if he chooses someone else*). Then she falls in love, his opinion matters enormously,
+and the old accommodation reasserts itself. **The more she loves him, the harder it is to be the woman he
+fell in love with.**
+
+**The sequence.** — [AU, 2026-12-04; dialogue ILLUSTRATIVE]
+
+1. **The first instance.** He takes her riding on an afternoon when the light was exactly what her painting
+   needed. He finds out later in conversation. She decided he would be bored sitting with her while she
+   painted.
+   > "You could have let me decide that."
+   *[PROVISIONAL] This is the price quarrel turned round. In the Irene courtship he decides for her and has to
+   learn to ask. Here she decides for him, and he is the one who wasn't asked.*
+2. **The reckoning, after several more.** He goes through the outings one by one: riding, the cavalry
+   tournament. *Not particularly*, each time. He had thought he was taking her somewhere lovely, and she had
+   thought she was being wonderfully accommodating. It is comic, and it hurts him: he cannot trust her
+   stated preferences, and he wants a sweetheart, not an obedient wife.
+   *[PROVISIONAL] Not a hunting exhibition, as one draft had it. These months are the months of the Children
+   of the Great Hunt, a conspiracy by the heirs of the hunting houses to kill him
+   (`Offstage/The Children of the Great Hunt.md`), and Elara banned the Hunt itself. A Valanar outing to
+   anything hunting-flavoured in that window is a political act.*
+3. **The reconciliation.** He gives her the choice of their next outing and does not let *I don't mind*
+   stand. She names a small garden in the east of the city she has wanted to paint. He will sit with her for
+   three hours, and he admits he will probably be bored. He would still like to go with her. *[PROVISIONAL]
+   The garden recurs, and this time it moves something: she chooses it.* She begins to understand that he
+   enjoys being with her, whatever they are doing.
+
+*[OPEN] Her fear, named consistently: disappointing him, or becoming a burden. The drafts use both.*
+
 **It is quiet and gradual, not a quarrel.** A staged fight would be out of character for her (rule 2). Her
 disagreements go unspoken for an uncomfortable length of time, and that is where the friction lives.
 
