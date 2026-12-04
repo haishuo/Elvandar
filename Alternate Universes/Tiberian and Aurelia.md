@@ -159,10 +159,12 @@ at home. It needs no more than that.*
 4. **He asks her to stay seated, and asks whether he may sit.** He does not remember her name.
 5. **Both admit relief at being outside.** It is the first true thing either has said at a ball.
 6. **He reaches for the default and starts the Silaris story.** She tells him he has told her that one.
-7. **Eventually she admits that military affairs bore her.** She expects his disappointment. *[PROVISIONAL]
-   For a woman whose flaw is the easy agreement, this is a real risk and it must cost her something to
-   say. It throws away her father's coaching and the evening's whole performance. It is the courtship's
-   first instance of the backbone she lacks, and it comes out sideways and small, never as a speech.*
+7. **Eventually she admits that military affairs bore her.** She expects his disappointment, but she is
+   not risking much, because in her own mind she is off duty. — [AU, 2026-12-04] Inside the ballroom she is
+   Count Alric's daughter presenting herself as a suitable wife. She has done that for the evening: dressed,
+   greeted, danced, perhaps spoken to him already. The garden is her break, and she has not prepared herself
+   for more cavalry. His relief at being outside is something she can agree with honestly, and that first
+   honest answer gives them both permission to go on.
 8. **He is enormously relieved.**
    > **[ILLUSTRATIVE]** "THANK YOU!"
 9. **She paints. He has been to Silaris. She becomes animated.** The city he can only talk about as a
@@ -205,10 +207,15 @@ and it has to change position, not volume: he asks her to come back to who she w
 > **[ILLUSTRATIVE]** "I asked if you wanted to come." / "I didn't want to disappoint you."
 > **[ILLUSTRATIVE]** "You don't have to start pretending again, Aurelia."
 
-**Why it begins after the garden, not in it.** In the garden she can be honest because she expects
-nothing: she has given up on being a serious candidate, which her canon sheet already allows (*she can
-imagine a good life if he chooses someone else*). Then she falls in love, his opinion matters enormously,
-and the old accommodation reasserts itself. **The more she loves him, the harder it is to be the woman he
+**Why it begins after the garden, not in it.** — [AU, 2026-12-04] **She considers herself a viable
+candidate; she is simply not invested in the outcome.** Her father's expectations are reason enough to
+attend. Marrying the Crown Prince would be a desirable result, and losing him would be a mild
+disappointment, not a defeat; her canon sheet already says as much (*she can imagine a good life if he
+chooses someone else*). She is not plotting against Celestine; she has paintings she would rather think
+about. So in the garden she is not courting at all, and she can be honest. Then she falls in love, his
+opinion matters enormously, and the old accommodation comes back, now aimed at him instead of at her
+father. The irony is that her father had specific expectations of her and Tiberian has none: he only wants
+her to be herself, and that is the thing she is least practised at. **The more she loves him, the harder it is to be the woman he
 fell in love with.**
 
 **The sequence.** — [AU, 2026-12-04; dialogue ILLUSTRATIVE]
