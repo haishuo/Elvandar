@@ -441,6 +441,26 @@ there.** Caretaker third, under duress. The help is real and it costs her, and t
 
 **The Farleen echo is never pointed at.** It is there for a reader who sees it.
 
+**Her defining scene: the night it comes out.** — [AU, 2026-12-04; dialogue ILLUSTRATIVE] It follows the
+stretch in which she hides her own fear (above). He comes back late with no news. He tells her he is not good
+company tonight, and she agrees: *"You really aren't."* He tells her she needn't sit with him, that there are
+more pleasant ways to spend her evening. She tells him she hates this: not knowing where they are, seeing him like
+this, being unable to do anything. She wishes she could do what Melina does. If she can take even a little of
+the weight, she wants to. *"I didn't marry you because you were entertaining."* It ends on her asking: *"Please,
+darling. At least give me this."*
+
+- **It is the courtship friction turned round.** His *"you needn't sit here with me"* is exactly what she used
+  to do: deciding what the other would rather be doing. Now he does it to her, and she refuses it. The
+  recurrence moves position: she is the one insisting.
+- ***"You really aren't"* is her growth in four words.** The people-pleaser's reflex would be to say he is always
+  wonderful company. The gentle, unflattering truth is the garden's honesty, back when it costs most.
+- **It is not self-sacrifice.** She is frightened for Xion and Elara herself and hates being helpless. Being
+  beside him is one of the few things she actually wants, and for once she insists on it.
+- **It matches Irene's Book 8 scene in shape.** Each woman's defining moment is her flaw turned the other way:
+  Irene's excess of backbone becomes exactly right, and Aurelia, who cannot insist, insists.
+- *[PROVISIONAL]* Land it on the plea and stop. The plea earns its place because it is her asking for what she
+  wants.
+
 ## 11. Open characterization questions — [OPEN]
 
 1. **Does the laugh ever come up between them?** Nessa tells him and he does not confront her (§5, beat 15).
