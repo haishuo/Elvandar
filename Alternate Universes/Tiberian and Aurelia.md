@@ -276,7 +276,7 @@ stay.
 *[PROVISIONAL] Notes on the draft:* the scene lands on *"now I can't concentrate!"* and should stop there. *(An earlier note here
 wanted his *simply be Aurelia* lines cut as theme stated in dialogue. That was a misreading. They are a man telling
 a woman what he loves about her, and they visibly land on her. CLAUDE.md §6 now says so.)* *"Her cheeks had turned
-an exquisite shade of pink"* breaks her point of view, since she cannot see her own face. The fountain he
+an exquisite shade of pink"* breaks her point of view, since she cannot see her own face. Carry it in Tiberian's mouth, as something he says to her, or in what she feels and does (her face hot, the brushes rearranged). — [AU, 2026-12-04] The fountain he
 cannot judge sets up the historians' joke well. **If this scene exists, the anniversary line repeats it**, so it
 has to move something: in Silaris it should be **her** teasing, knowing the answer, where here she was anxious.
 
