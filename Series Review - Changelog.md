@@ -12719,3 +12719,7 @@ At the author's request, rewrote the paragraph in `People/Rosik Kemvimore.md` on
 ### 2026-12-04 - Aurelia Alric alternate universe consolidated
 
 Added `Alternate Universes/Tiberian and Aurelia.md`, a **non-canonical** consolidation of the author's development of Aurelia Alric as Tiberian's wife. It separates the author's AU decisions, illustrative dialogue, provisional suggestions and open questions, sets out the courtship as beats, and covers Livia Varen and the legacy. It starts a new top-level `Alternate Universes/` folder for text, matching `Character Art/Alternate Universes/`, which is registered in CLAUDE.md §7. No canon file changed. `People/Aurelia Alric.md`, Irene's marriage and the outlines stand. The canon question is opened in the master list, §7.
+
+### 2026-12-04 - Decision document for Tiberian's wife
+
+Added `Alternate Universes/Tiberian's Wife - Decision.md`: the full comparison of Irene and Aurelia, covering what survives, what each costs and gains, the risks, the rule hierarchy, an assessment, and the files a ruling for Aurelia would change. Folded the author's answers into the AU file: Nessa tells Tiberian about the laugh and does not push; Tiberian tells the Silaris story because it is what he is asked; Aurelia's deference is permanent. No ruling made; canon is unchanged.

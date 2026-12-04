@@ -7,7 +7,8 @@
 > is an OPEN question** (opened 2026-12-04). Until the author rules on it, cite nothing here as canon and
 > write nothing elsewhere that presupposes it.
 >
-> Companion art: `Character Art/Alternate Universes/Tiberian and Aurelia/`.
+> Companion art: `Character Art/Alternate Universes/Tiberian and Aurelia/`. The comparison with canon is
+> `Alternate Universes/Tiberian's Wife - Decision.md`.
 
 **How to read this file.** Every item is in one of four registers, and the register is the point:
 
@@ -72,6 +73,10 @@ Celestine would be uncomfortable. The text does not excuse or sanitise it. Nessa
 
 It is the opposite of Irene's flaw, which is too much backbone, the Umberlow pride. **Neither flaw is ever
 written as a virtue**, and neither marriage cures its partner's.
+
+**It is permanent.** — [AU, 2026-12-04] She can grow, and the later scene where she *doesn't* laugh matters
+because of it, but she will always be somewhat deferential. As character design that is a good thing; for
+her it is a very bad one, and the page charges her for it.
 
 ---
 
@@ -138,7 +143,8 @@ at home. It needs no more than that.*
 
 1. **The balls do to him what they do in canon.** By the thirteenth he has met about seventy-three women,
    nearly all performing interest in his campaigns. **He keeps telling them the Relief of Silaris,
-   because he thinks they like it.** They ask because they think he wants to tell it. The performance is
+   because it is what every one of them asks about.** They do not know him; they know *the Tiger Prince,
+   Hero of Silaris*, and assume he wants to talk about his most celebrated exploit. *(Author, 2026-12-04.)* The performance is
    mutual and each side reinforces the other's. *Do not imply the other seventy-two were dull*; the format
    hid them as it hid her.
 2. **He has met Aurelia and has probably danced with her, and does not remember.** She dutifully gave him
@@ -177,7 +183,10 @@ conversation, and only if that conversation is written and paid.*
 13. **Count Alric's young man from the garden** (§4).
 14. *[PROVISIONAL] The Valanar table.* In canon this is where he raises Irene for the first time. Here
     Elara can supply the punchline that she arranged the introduction he forgot.
-15. *[OPEN] Nessa.* See §8, question 1. This may be the courtship's one real point of friction.
+15. **Nessa tells him about the laugh, and it damages his image of Aurelia.** — [AU, 2026-12-04] By now he
+    knows her, and his likely answer is that she is not a bad person. Nessa does not push. **Celestine is the
+    cruel one; Aurelia lacked the backbone to stand up to her friend**, and Nessa thinks of her accordingly.
+    *[OPEN] Whether Tiberian raises it with Aurelia.* It is a plausible start to her growth (§8).
 
 ### The public reveal — [AU]
 
@@ -311,10 +320,8 @@ characterization: the same Engineer secondary, serving a race in him and a pictu
 
 ## 11. Open characterization questions — [OPEN]
 
-1. **Does Nessa tell Tiberian that Aurelia laughed?** Her sheet makes her feel obliged to tell him about
-   anyone he is being asked to consider, and she saw the laugh from inside Celestine's circle. If she
-   tells him, the courtship acquires its one real test, and Aurelia has to answer for it. If she does not,
-   the text needs a reason that is true to Nessa.
+1. **Does Tiberian raise the laugh with Aurelia?** Nessa tells him (§5, beat 15). Whether he takes it to
+   Aurelia, and what she says if he does, is open.
 2. **Does Aurelia ever acknowledge the laugh to Irene?** Any apology risks absolution, and none risks
    leaving it unpriced.
 3. **What does she paint, and in what medium?** Landscape, gardens, portraits, Silaris? A portrait of

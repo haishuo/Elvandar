@@ -1,0 +1,151 @@
+# Tiberian's Wife: Irene Umberlow or Aurelia Alric — Decision Document
+
+> **OPEN. No ruling has been made.** Canon is unchanged: Tiberian marries Irene Umberlow between Books 7
+> and 8 (`Offstage/The Marriage of the Tiger Prince.md`). This document sets out the full comparison so the
+> author can rule with everything in front of him. The Aurelia material it weighs is in
+> `Alternate Universes/Tiberian and Aurelia.md` (non-canon). Opened 2026-12-04; master list §7.
+
+---
+
+## 1. The two versions in brief
+
+**Irene (canon).** Worn down by twelve balls, Tiberian skips the thirteenth for a harbor errand and sees a
+baron's daughter in the middle of a deal. He goes back to the berth for weeks without speaking to her, and
+the dockmaster gives him her name. He courts her where she works. They quarrel over a price he fixed
+without asking her, and he apologises. She sends Celestine the blue dress at the betrothal. They marry with
+a promise (no Crown help for House Umberlow) and a vow (no secrets). In Book 8 she finds the Orb Weaver by
+its money, refuses to keep it from him, and funds the rescue invisibly. In Book 9 she finds Draskin in her
+own ledger.
+
+**Aurelia (alternative).** Tiberian goes to the thirteenth ball and steps into the garden, where a woman he
+has already met and forgotten is sitting for the same reason. He tries the Silaris story; she has heard it.
+She admits military affairs bore her, and he is enormously relieved. She paints; he has been to Silaris.
+The garden becomes a habit, then more. Nessa tells him Aurelia laughed at the blue dress. At a later ball he
+walks past Celestine to Aurelia, by name. A marriage as happy as the other. Livia Varen. In Book 8 Melina
+searches through the Orb Weaver and **Tiberian never learns of it**. In Book 9 Draskin hides in Kaha'an
+longer and **the Orb Weaver finds him**. **Irene is never on the page.**
+
+---
+
+## 2. What the git history settles
+
+**Book 8's Orb Weaver disclosure is not structural.** Before Irene existed, Book 8 had Melina run the
+search through the Orb Weaver with no disclosure. *The Ledger*, the twins' long-conversation plant, the
+Orb Weaver's money weakness and the rescue funding through its channels all arrived in a single commit
+(`989e850`, 2026-11-19, *Write Irene into Book 8 and the Orb Weaver*) to give her a place. Without her
+they go, and nothing load-bearing goes with them.
+
+---
+
+## 3. What survives either way
+
+- Everything up to the twelfth ball: the balls, Elara at the dinner table, Celestine, Lucien and the Great
+  Hunt sequence.
+- Nessa telling Tiberian about the blue dress.
+- House Umberlow's history (the Paper Lords, the baron's refusal to attach the house to a cartel). It is
+  world-building and needs Irene in neither version.
+- Irene herself, in the world. In the Aurelia version she is never on the page.
+- Book 8's spine: the parents vanish, Melina's search, Harkim's network, the rescue, the Globehall.
+- Book 9: Draskin extradited, and the ending stays with Belus (author, 2026-12-04, provisional).
+
+---
+
+## 4. What Aurelia costs
+
+| Loss | Weight | Why |
+|---|---|---|
+| **The dress sent back at the betrothal** | High | The densest single action in the courtship: revenge, perfect courtesy, Irene borrowing Celestine's own weapon, and timing that keeps it clear of Lucien. |
+| **The price quarrel** | High | Tiberian's urge to step in on someone's behalf, in miniature, and the one place a courtship teaches him something about himself (*he should have asked*). |
+| **Irene against Melina in Book 8** | Medium | *"If you won't tell him, I will."* The secret is taken out of Melina's hands by a sister-in-law with a ledger. It sits on top of a book that already breaks her control, so the book does not depend on it. |
+| **The Book 9 ledger scene** | Medium | Merchant against Merchant. Elegant, but paid for with a coincidence (§5). |
+| **A partnership marriage** | Real | "Their competence overlaps where people need things", which echoes Xion and Elara. |
+| **Work already done** | Low now | Irene's sheet (338 lines), most of the Offstage account, and Irene passages in two outlines and six sheets. **None of it is prose.** The switch will never be cheaper than now. |
+
+## 5. What Aurelia gains
+
+| Gain | Weight | Why |
+|---|---|---|
+| **The first meeting (rules 1–2)** | High | The coincidence has a cause: both are worn out by the same performance. Canon needs a chain of chances (errand, sighting, weeks at the berth, dockmaster). |
+| **The performance runs both ways** | High | The women ask about Silaris because it is all they know of him, and he tells it because they ask. It is more honest than "the format was the problem," and nobody is the villain. |
+| **A wife who is not a specialist** | High | It breaks the cast pattern: Kess, Nessa, Melina, Tiberian, and then Irene the brilliant banker. It also retires Tiberian's guardrail against seeing his wife as an asset, which exists only because that marriage kept drifting toward an acquisition. |
+| **Rule 1 in Book 9** | High | In canon, out of every small house in Kaha'an, Draskin happens to choose the Crown Prince's wife's. The outline spends two paragraphs arguing that he could not have known. In the Aurelia version the Orb Weaver hears of him through the underworld. That is a mechanism, not a coincidence. |
+| **Book 9 keeps its point of view** | Medium | The ending stays with Belus, so its one argued move away from him is no longer needed. |
+| **Fewer plants to pay off** | Medium | The twins' long conversation, the money weakness and Irene's channels all go, and each was a debt. |
+| **New material** | Medium | Livia Varen, Count Alric, the Celestine reveal, the historians and the asymmetric fountain: cheap, funny, and hers. |
+| **Chemistry** | Author's call | Made: he would "slightly buy" Aurelia and Tiberian as a couple in a casting. It is the same test that ruled out Kess. |
+
+---
+
+## 6. Risks in the Aurelia version, and where they stand
+
+1. **The courtship has no friction.** *Answered (author, 2026-12-04).* **Nessa tells Tiberian about the
+   laugh, and it damages his image of Aurelia.** He has come to know her, and his likely answer is that she
+   is not a bad person. Nessa does not push. She thinks far less badly of Aurelia than of Celestine:
+   **Celestine is the cruel one; Aurelia lacked the backbone to stand up to her friend.** *Open:* whether
+   Tiberian raises it with Aurelia herself.
+2. **The Silaris story (rule 2).** *Answered.* He tells it because it is what every woman asks him about. They
+   do not know him; they know *the Tiger Prince, Hero of Silaris*, and they assume he wants to talk about his
+   most celebrated exploit. He answers the question he is asked. Nothing in Book 5's lesson is contradicted
+   by that.
+3. **Her ordinariness as a judgment on others.** Standing guard: the other seventy-two were not dull, and
+   Irene is never diminished.
+4. **She is barely on the page.** Books 8–9 need little of her: the send-off, a family in crisis. That is
+   the design, but it means her worth has to come through in Offstage and in small moments.
+
+**Her flaw is permanent, and that is deliberate.** *(Author, 2026-12-04.)* The Nessa episode is a
+plausible start to Aurelia's growth, which is why the later scene where she *doesn't* laugh matters. But
+she will always be somewhat deferential. As a piece of character design that is a good thing. For her it is
+a very bad one, and the page should charge her for it.
+
+---
+
+## 7. The rule hierarchy
+
+- **Rule 1:** Aurelia, twice: the first meeting and the Draskin coincidence.
+- **Rule 2:** roughly even. Irene gives Tiberian a flaw to learn from. Aurelia gives him a meeting in which
+  he behaves exactly like himself. With the Silaris question answered, nothing in the Aurelia version asks
+  him to act out of character.
+- **Rule 3:** neutral.
+- **Rule 4:** both versions carry a theme. Irene: the outsider found beyond the system, which is also how his
+  parents found each other. Aurelia: the restored court already held people worth knowing, hidden by its
+  own conventions; and Livia Varen chooses an honest verdict over a flattering one, in a series whose last
+  enemy runs on comfortable lies. Rule 4 cannot decide this.
+
+---
+
+## 8. Which feels like this series — assessment, 2026-12-04
+
+**Aurelia, narrowly, and at the price of one great scene.**
+
+The cast is built from people defined by their instruments, and the books are right to be built that way.
+But Tiberian's drives are "unusually undivided": he is a Caretaker who charges at threats, and the war took
+his adolescence. Everyone around him is another job: a sister he works with, a companion who fights beside
+him, a court that wants his war stories. Irene, however well loved, is another highly capable person whose
+work he admires. **Aurelia is the one place in his life where nothing needs solving**, and *"military affairs
+bore me"* is the most restful line anyone speaks to him in the series. The series puts characterization ahead
+of plot, and that is true to him.
+
+**The loss to grieve is the dress.** If Aurelia is chosen, check whether Celestine's arc can carry a sting
+that dense. The reveal at the ball satisfies, but it means less.
+
+---
+
+## 9. If Aurelia is ruled canon: what changes
+
+- `Offstage/The Marriage of the Tiger Prince.md`: everything from *The harbor* onward is rewritten.
+- `Book 8 - Shattered Mirror/book8_outline.md`: Irene removed from the send-off, *The Silence* and *The
+  Ledger*. The disclosure, the long conversation and the money-weakness paragraphs go. Aurelia is
+  introduced at the send-off.
+- `Book 9 - Fair Game/book9_outline.md`: *The Ending* rebuilt around the Orb Weaver, the pull-away argument
+  removed, "Irene's channels" dropped.
+- Sheets: Irene (reduced to a figure who never reaches the page, or retired), Tiberian, Melina, Vanessa
+  Halcin, Leowin Draskin, Elara Valanar, Celestine Vey, Aurelia Alric (rebuilt from the AU file), and the
+  Kalden contrast line.
+- `Places/The Erulian Principality/The Erulian Union.md` (the cover line), `Names.md`, and `People/Basic
+  Physical Characteristics.md`.
+- `Character Art/README.md`: indexing the AU images, and Irene's image if it is retired.
+
+**Open in that case:** how Melina brings Draskin's location to her parents without naming the source (her
+Great Hunt method, the second time; Elara may ask how she knows); Livia Varen's name (V initial closed,
+too close to Lydia Valens, commoners have one name); and the Mira Fen Memorial Hospital storyline, which is
+not yet written anywhere and whose dependency on the marriage is unreviewed.
