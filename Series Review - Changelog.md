@@ -12711,3 +12711,7 @@ On the author's ruling, Kalden Erulius's stack changed from Merchant → Enginee
 ### 2026-12-04 - Bittek's Spirited Competitor, re-reasoned
 
 At the author's request, brought `People/Bittek.md` in line with *Motivation, not manifestation*. His stack and design are unchanged. Rewrote *Spirited Competitor (Third, and counterfeit)* as *Spirited Competitor (Third — the drive is real, the record is counterfeit)*. He wants to have won, and his memory supplies the wins. His avoidance of every uncertain contest is cowardice governed by his Truth Seeker. At the taps that reading fails and the drive carries him into the fight. Dropped the reliance on the Joffrey phrase *"wants the opposition disarmed first"*. Added one clause to the paradigm intro noting where he differs from the Joffrey Counterpoint. Master list: the Kalden ruling's note on Bittek updated.
+
+### 2026-12-04 - Rosik's contest paragraph, re-reasoned
+
+At the author's request, rewrote the paragraph in `People/Rosik Kemvimore.md` on his preference for avoiding direct contests, in line with *Motivation, not manifestation*. Avoidance is no longer evidence against his Spirited Competitor. It shows that he chooses routes by cost and does not care who is credited, which is the contrast with Kalden at the King's Gambit. His stack is unchanged. Master list: the Kalden ruling's note on Rosik updated.
