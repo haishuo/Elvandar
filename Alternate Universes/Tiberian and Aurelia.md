@@ -186,7 +186,33 @@ conversation, and only if that conversation is written and paid.*
 15. **Nessa tells him about the laugh, and it damages his image of Aurelia.** — [AU, 2026-12-04] By now he
     knows her, and his likely answer is that she is not a bad person. Nessa does not push. **Celestine is the
     cruel one; Aurelia lacked the backbone to stand up to her friend**, and Nessa thinks of her accordingly.
-    *[OPEN] Whether Tiberian raises it with Aurelia.* It is a plausible start to her growth (§8).
+    **He does not confront her.** He is courting her, not interrogating her, and he keeps the information and
+    watches how she behaves around Celestine. If it ever comes up, it is in a garden conversation that is
+    already about Celestine, and it is not an argument: they agree about what she should have done.
+    *[OPEN] Whether it comes up at all.*
+
+### The real friction: she cannot say no to him — [AU, 2026-12-04]
+
+**The courtship's friction comes from her flaw, not from the blue dress.** The deference that made her laugh
+turns up inside the relationship. Asked whether she wants to come somewhere, she says yes when she wants to
+paint, because she does not want to disappoint him. Once is touching. It keeps happening, even after he has
+asked her not to, and he starts to wonder whether her agreement is ever real.
+
+**She threatens to recreate the problem they escaped.** He fell in love with the woman who stopped
+performing for him, and love makes her more afraid of disappointing him, not less. The garden recurs here,
+and it has to change position, not volume: he asks her to come back to who she was on the bench.
+
+> **[ILLUSTRATIVE]** "I asked if you wanted to come." / "I didn't want to disappoint you."
+> **[ILLUSTRATIVE]** "You don't have to start pretending again, Aurelia."
+
+**It is quiet and gradual, not a quarrel.** A staged fight would be out of character for her (rule 2). Her
+disagreements go unspoken for an uncomfortable length of time, and that is where the friction lives.
+
+**The mirror of the Irene courtship:** there, Tiberian learns to ask. Here, he asks, and asking is not
+enough, because she will not answer truthfully.
+
+**Irene needs to learn that she can say yes to Tiberian without losing herself. Aurelia needs to learn
+that she can say no to Tiberian without losing him.** Neither ever fully gets over her flaw.
 
 ### The public reveal — [AU]
 
@@ -320,8 +346,8 @@ characterization: the same Engineer secondary, serving a race in him and a pictu
 
 ## 11. Open characterization questions — [OPEN]
 
-1. **Does Tiberian raise the laugh with Aurelia?** Nessa tells him (§5, beat 15). Whether he takes it to
-   Aurelia, and what she says if he does, is open.
+1. **Does the laugh ever come up between them?** Nessa tells him and he does not confront her (§5, beat 15).
+   Whether it surfaces later, in a conversation already about Celestine, is open.
 2. **Does Aurelia ever acknowledge the laugh to Irene?** Any apology risks absolution, and none risks
    leaving it unpriced.
 3. **What does she paint, and in what medium?** Landscape, gardens, portraits, Silaris? A portrait of

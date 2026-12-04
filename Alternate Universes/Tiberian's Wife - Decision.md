@@ -20,7 +20,8 @@ own ledger.
 **Aurelia (alternative).** Tiberian goes to the thirteenth ball and steps into the garden, where a woman he
 has already met and forgotten is sitting for the same reason. He tries the Silaris story; she has heard it.
 She admits military affairs bore her, and he is enormously relieved. She paints; he has been to Silaris.
-The garden becomes a habit, then more. Nessa tells him Aurelia laughed at the blue dress. At a later ball he
+The garden becomes a habit, then more. Nessa tells him Aurelia laughed at the blue dress; he does not confront her. The friction comes from
+her flaw: she cannot say no to him. At a later ball he
 walks past Celestine to Aurelia, by name. A marriage as happy as the other. Livia Varen. In Book 8 Melina
 searches through the Orb Weaver and **Tiberian never learns of it**. In Book 9 Draskin hides in Kaha'an
 longer and **the Orb Weaver finds him**. **Irene is never on the page.**
@@ -55,7 +56,7 @@ they go, and nothing load-bearing goes with them.
 | Loss | Weight | Why |
 |---|---|---|
 | **The dress sent back at the betrothal** | High | The densest single action in the courtship: revenge, perfect courtesy, Irene borrowing Celestine's own weapon, and timing that keeps it clear of Lucien. |
-| **The price quarrel** | High | Tiberian's urge to step in on someone's behalf, in miniature, and the one place a courtship teaches him something about himself (*he should have asked*). |
+| **The price quarrel** | Medium | Tiberian's urge to step in, in miniature, and the place the Irene courtship teaches him to ask. Partly answered by the Aurelia version, which inverts it (§6, risk 1). |
 | **Irene against Melina in Book 8** | Medium | *"If you won't tell him, I will."* The secret is taken out of Melina's hands by a sister-in-law with a ledger. It sits on top of a book that already breaks her control, so the book does not depend on it. |
 | **The Book 9 ledger scene** | Medium | Merchant against Merchant. Elegant, but paid for with a coincidence (§5). |
 | **A partnership marriage** | Real | "Their competence overlaps where people need things", which echoes Xion and Elara. |
@@ -80,9 +81,14 @@ they go, and nothing load-bearing goes with them.
 
 1. **The courtship has no friction.** *Answered (author, 2026-12-04).* **Nessa tells Tiberian about the
    laugh, and it damages his image of Aurelia.** He has come to know her, and his likely answer is that she
-   is not a bad person. Nessa does not push. She thinks far less badly of Aurelia than of Celestine:
-   **Celestine is the cruel one; Aurelia lacked the backbone to stand up to her friend.** *Open:* whether
-   Tiberian raises it with Aurelia herself.
+   is not a bad person. Nessa does not push: **Celestine is the cruel one; Aurelia lacked the backbone to
+   stand up to her friend.** **He does not confront her.** They would agree about what she should have done,
+   so there is nothing to argue. **The real friction is her flaw inside the relationship:** she says yes to
+   him when she means no, keeps doing it after he asks her not to, and so threatens the very thing he fell in
+   love with, a woman who stopped performing for him. It is quiet and gradual, which is in character for her.
+   **It inverts the price quarrel.** Irene's courtship teaches him to ask. In Aurelia's he asks, and asking is
+   not enough. *Irene must learn she can say yes without losing herself; Aurelia, that she can say no without
+   losing him.*
 2. **The Silaris story (rule 2).** *Answered.* He tells it because it is what every woman asks him about. They
    do not know him; they know *the Tiger Prince, Hero of Silaris*, and they assume he wants to talk about his
    most celebrated exploit. He answers the question he is asked. Nothing in Book 5's lesson is contradicted
@@ -125,7 +131,8 @@ work he admires. **Aurelia is the one place in his life where nothing needs solv
 bore me"* is the most restful line anyone speaks to him in the series. The series puts characterization ahead
 of plot, and that is true to him.
 
-**The loss to grieve is the dress.** If Aurelia is chosen, check whether Celestine's arc can carry a sting
+**The friction objection is answered:** her inability to say no gives the romance a conflict that belongs
+to these two people alone. **The loss to grieve is the dress.** If Aurelia is chosen, check whether Celestine's arc can carry a sting
 that dense. The reveal at the ball satisfies, but it means less.
 
 ---
