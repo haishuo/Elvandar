@@ -242,6 +242,26 @@ fell in love with.**
 
 **Her fear is disappointing him, not becoming a burden.** — [AU, 2026-12-04]
 
+**She does not know what she wants.** — [AU, 2026-12-04] Like many people-pleasers, she has spent so long
+working out what everyone around her wants that, asked what *she* wants, she has no ready answer. When she
+finds one, it is that she would mostly like to spend her time alone painting, and she assumes that cannot be
+acceptable. So she settles on making her husband happy, which she also sincerely wants, and decides she can
+be a little unhappy so that he is happy. He does not want her unhappy at all.
+
+**What he tells her, in substance** (wording open; he would not put it this bluntly): he loves her, and she
+knows him. He does not mince words. If he were really bored she would know it, because he would say so, and
+he had hoped she would do the same. **Then he realises that is not the woman he married.** She laughed when
+Celestine laughed because she lacks backbone, and marriage has not changed that. So he stops expecting her to
+speak up unprompted. He insists she tell him what she wants, and he makes it plain he will not be angry
+whatever she says. That is his half of living with her flaw. Neither of them cures it.
+
+**And he is not bored.** He thinks her tremendously beautiful and could watch her for hours absorbed in her
+work: the frown when she is getting the pigments right, the way she bites her lip without knowing she does
+it. For him an afternoon watching her paint is anything but a sacrifice. He may tell her so, and she
+blushes. *[PROVISIONAL] This is the history behind the anniversary line in Silaris ("you're not even looking
+at the painting" / "I'm looking at you"). Because the courtship has already shown him watching her work, the
+line becomes a callback rather than a cute moment.*
+
 **It is quiet and gradual, not a quarrel.** A staged fight would be out of character for her (rule 2). Her
 disagreements go unspoken for an uncomfortable length of time, and that is where the friction lives.
 
