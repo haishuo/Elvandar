@@ -50,9 +50,8 @@ shared, which is why the AU is cleanly comparable with canon.
 Very pale platinum-blonde hair, delicate features, grey-green eyes; she wears lavender. Beside Tiberian the
 pair has a fairy-tale look.
 
-*[PROVISIONAL] The rose-courtyard image renders her hair warm gold rather than very pale platinum. If the
-brief's platinum stands, note it when that image is indexed in `Character Art/README.md` (it is not indexed
-yet).*
+*Author's reading, 2026-12-04: the rose-courtyard image is right. The hair is light, not bone-white,
+which was never the intended image. That image is not yet indexed in `Character Art/README.md`.*
 
 ### The painter — [AU]
 
