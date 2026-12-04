@@ -82,8 +82,9 @@ her it is a very bad one, and the page charges her for it.
 
 ## 3. Paradigm stack
 
-**Top three, as the author proposes: Creator → Engineer → Caretaker. Spirited Competitor extremely low,
-possibly last.** — [AU, proposed]
+**Top three: Caretaker → Creator → Engineer. Spirited Competitor extremely low, possibly last.** — [AU,
+revised 2026-12-04] *First proposed as Creator → Engineer → Caretaker. That order came from what makes her
+interesting, not from what governs her decisions, and it was never tested on the Caretaker–Creator axis.*
 
 **Truth Seeker, Founder and Merchant are unplaced.** — [OPEN] Do not assign them. Do not write any
 percentage.
@@ -91,29 +92,56 @@ percentage.
 Read under *Motivation, not manifestation* (`The Seven Paradigms.md`, 2026-12-04): each paradigm is a
 motive. None of the three describes her skill, and her weak skill tells against none of them.
 
-- **Creator (primary).** Something in her needs external form. She can be praised and still dissatisfied,
-  or satisfied by a painting nobody admires. The motive is the vision, not the reception.
-- **Engineer (second).** A desire for **technical mastery**, not the possession of it. Her problems are
-  known unknowns: she can see that the perspective is wrong and cannot see how to fix it, and she wants
-  masters to tell her. The Engineer serves the vision. **"The Engineer wants to realize a solution. The
-  Creator wants to realize a vision."** — [AU, the author's formulation]
-- **Caretaker (third).** Affectionate and supportive. She is willing to carry the receptions Tiberian
-  hates.
-- **Spirited Competitor (very low).** She wants to be a better painter, not better than somebody. **She
-  wins contests she never entered**, and the winning gives her little. Contrast Kalden Erulius, now
-  Spirited Competitor primary: his Engineer serves a race, and hers serves a picture.
+**The sacrifice test, the same one that made Kalden Spirited Competitor primary.** When caring for the people
+she loves and painting collide, painting loses. Her father wants cavalry tactics, so she studies them instead of
+painting. Tiberian suggests riding, so she gives up the afternoon's light. The parents vanish, so painting stops.
+And if Tiberian sincerely objected to Livia Varen after hearing her out, she would give it up: disappointed,
+privately mourning it, but she would not hold it against her husband's real objection. The reverse, disappointing
+someone she loves for the sake of her art, is precisely what she cannot do.
 
-*[PROVISIONAL] Tests that would confirm or move the order, recorded so the stack is validated rather than
-assumed:*
+- **Caretaker (primary).** Profound satisfaction in the happiness of the people she loves. Book 8 is its
+  clearest positive expression: *"Please, darling. At least give me this"* is not a sacrifice made to please
+  him. **Caring for him is what she wants.**
+- **Creator (second).** A rich inner world and a real need to express it. She can be praised and still
+  dissatisfied, or satisfied by a painting nobody admires. The motive is the vision, not the reception. It is
+  the most distinctive thing about her, and it is still subordinate to the people she loves.
+- **Engineer (third).** A desire for **technical mastery**, not the possession of it. Her problems are known
+  unknowns: she can see the perspective is wrong and cannot see how to fix it, and she wants masters to tell her.
+  **"The Engineer wants to realize a solution. The Creator wants to realize a vision."** — [AU, the author's
+  formulation]
+- **Spirited Competitor (very low).** She wants to be a better painter, not better than somebody. **She wins
+  contests she never entered**, and the winning gives her little. Contrast Kalden: his Engineer serves a race;
+  hers serves a picture.
 
-- *Creator over Engineer:* offered a technically flawless study of a subject that does not move her, or a
-  flawed attempt at one that does, she takes the second.
-- *Engineer as a motive in its own right, not only Creator's tool:* she takes some real pleasure in a dull
-  perspective exercise once she finally understands it. If she does not, the Engineer is instrumental and
-  may sit lower.
-- *Caretaker against the flaw:* the receptions must read as wanting Tiberian spared, not as avoiding the
-  discomfort of saying no. The blue dress is the counter-case. A Caretaker third laughing at cruelty is not
-  off-stack, but the page has to charge her for it.
+**A Caretaker primary is not a skilled caretaker.** — [AU] Just as a Creator need not be a talented artist, she
+often substitutes her assumptions about what people want for what they have told her. Tiberian wants her
+preferences and she hides them. He wants her to enjoy painting and she spends the afternoon worrying whether he
+is bored. Her motive is Caretaker and her execution is flawed.
+
+**What Tiberian gives her.** — [AU] Before him, her first and second drives kept colliding, and the first won:
+her father over her painting, Celestine over her own opinion. **He is the first person for whom her painting
+and his happiness are the same thing.** She has lived with the two in opposition for so long that she struggles
+to believe it, and that is the whole painting afternoon: she thinks she is indulging her second drive at the
+expense of her first, and he tells her there is no expense. The greatest thing he gives her is the freedom to
+pursue her second passion without feeling she is neglecting her first.
+
+**Irene is a Merchant who deeply loves her husband. Aurelia is a Caretaker who deeply loves painting.**
+
+*[PROVISIONAL] Two cautions in reading the evidence:*
+
+- **Keep the flaw out of the Caretaker evidence.** The blue dress is **not** Caretaker: laughing at Irene
+  protects nobody and hurts someone. It is conflict avoidance, her lack of backbone, which sits beside the
+  stack, not inside it, just as sportsmanship sits beside Spirited Competitor. Count only the sacrifices made for
+  someone's good (her father, Tiberian, the family in Book 8), not those made to spare herself discomfort.
+  Filtered that way, Caretaker primary still stands. It stands on her love, not on her flaw.
+- **Two Caretaker primaries.** Tiberian is Caretaker primary too, as are Xion and Nessa. The courtship friction
+  now has a structural reading: two people each giving up what they want for what they assume the other wants.
+  The riding afternoon is that collision. Its resolution, **he is happy because she is happy**, uses the same
+  register as Tiberian's sheet gives his marriage to Irene, now running both ways.
+
+*Remaining tests:* Creator over Engineer (a flawless study of a dull subject against a flawed attempt at one that
+moves her; she takes the second), and whether the Engineer is a motive in its own right (some pleasure in a dull
+perspective exercise once she understands it).
 
 ---
 
@@ -343,7 +371,7 @@ near the Silarian masters. **Tiberian is a willing accomplice.**
 **She never reveals herself after a critique**, because the critic cannot unknow it, and the next
 critique would be worthless. Over time the arrangement may become an open secret.
 
-**This is the strongest evidence for Creator → Engineer and against Spirited Competitor.** She gives up
+**This is the strongest evidence for Creator and Engineer, and against Spirited Competitor.** She gives up
 recognition to get honest feedback, and she is not trying to prove herself better than anyone.
 
 > **[AU — her line]** "The bad artists don't paint them because they don't see them. The good ones don't
@@ -431,7 +459,7 @@ characterization: the same Engineer secondary, serving a race in him and a pictu
 himself. But she is an artist, and nothing she can do touches the search. **So she keeps the household
 running, takes the small administrative things off his plate so he can give everything to his parents, and is
 there when he needs her.** She does for Tiberian what Farleen does for Xion at the end of Book 2: **she is still
-there.** Caretaker third, under duress. The help is real and it costs her, and the plot cannot use it.
+there.** Caretaker primary, under duress. The help is real and it costs her, and the plot cannot use it.
 
 *[PROVISIONAL]* Two things that follow:
 - **Her flaw fits the crisis, and it still costs.** Quietly handling things unasked is exactly right in a

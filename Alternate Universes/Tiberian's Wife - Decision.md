@@ -176,6 +176,9 @@ her, and nothing new has been found against her.
    war stories. **Aurelia is the one place in his life where nothing needs solving**, and *"military affairs bore
    me"* is the most restful line anyone speaks to him in the series. The series puts characterization ahead of
    plot.
+   Her stack, revised the same day to **Caretaker → Creator → Engineer**, explains why: Irene is a Merchant
+   who deeply loves her husband, and Aurelia is a Caretaker who deeply loves painting. He is the first person
+   for whom her painting and his happiness are the same thing.
 3. **The marriage cannot drift into an asset (§6a).** Both women help out of love. Irene's help is something the
    plot can use, so every planning session will be tempted to use it; Tiberian's guardrail exists because that
    drift had already started. Aurelia's painting serves no one, so the temptation cannot arise. **They make each
