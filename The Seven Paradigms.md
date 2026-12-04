@@ -93,6 +93,8 @@ Under stress, your dominant paradigms surface.
 
 **Shadow:** Can become ego-driven or zero-sum.
 
+**Motivation, not manifestation.** Proving oneself against worthy opposition is the healthy form of this drive, not a condition of having it. A Competitor who rigs the contest, removes a rival, or cheats at a game with nothing riding on it still wants to win — usually more, not less. What tells against this paradigm is **indifference to the verdict**: wanting the prize, the deference, or the possession, and not caring whether anyone was beaten for it. How a person treats rivals and takes defeat — sportsmanship, grace, pride, sore losing — is character. It sits beside the stack, not inside it. A grandmother who has kept up a friendly baking rivalry with her neighbor for thirty years and a prince who would poison a rival can carry the same drive.
+
 ---
 
 ### 7. Merchant
@@ -235,7 +237,7 @@ Joffrey, from the same source, is often misread as a **Spirited Competitor** bec
 That's the signature of a **Merchant primary** with almost nothing balancing it:
 
 - **Merchant (Primary)**: Pure, unmodulated drive for *more* — more deference, more cruelty he can inflict, more crown, more wine, more whatever's in front of him. No terminal state.
-- **Spirited Competitor (low)**: Avoids genuine contest. Won't fight Robb Stark himself; won't face anyone who might actually beat him. A real Competitor wants worthy opposition; Joffrey wants the opposition disarmed first.
+- **Spirited Competitor (low)**: Avoids genuine contest. Won't fight Robb Stark himself; won't face anyone who might actually beat him. That alone would not place the drive low — a Competitor can dodge a fair fight and still care desperately about winning. What places it low is that winning is not what he is after. Joffrey wants the opposition disarmed first because he wants the result handed to him, and has no interest in having earned it.
 - **Caretaker (near-zero)**: No motivation to protect or nurture anyone.
 - **Founder (low)**: No real interest in the dynasty as an institution — only in *being* king. Tywin has to do all the actual Founder work around him.
 - **Truth Seeker, Engineer, Creator (low)**: None of these drives provide him any pull either.

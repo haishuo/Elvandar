@@ -2870,9 +2870,10 @@ an effective campaign, not evidence of twenty years of futility.
 **Elara ends that viable route without wronging him.** Her return is catastrophic luck for Kalden and the
 succession system functioning correctly at the same time. The news deliberately mirrors the Rending: at
 fifteen he hears public tragedy and discovers private possibility; at thirty-five a joyful messenger brings
-public hope and Kalden hears private catastrophe. His immediate assassination order is the Merchant wound —
-an acquisition assembled for twenty years has become unavailable — overrunning Engineer patience; Founder
-language is the dignified account he gives himself afterward. The Book 3 marriage proposal is the one
+public hope and Kalden hears private catastrophe. His immediate assassination order is the loss —
+a race twenty years in the running, settled against him — overrunning Engineer patience; Founder
+language is the dignified account he gives himself afterward. *(Wording revised 2026-12-04 with his stack;
+see* Kalden is Spirited Competitor primary*, below.)* The Book 3 marriage proposal is the one
 intelligent recovery: self-serving, geopolitically strong, and plausibly the expected dynastic choice for a
 conventionally raised Elara. Her rejection makes the grievance personal and makes Xion useful as rival and,
 later, scapegoat.
@@ -3463,6 +3464,40 @@ won; Belus's fate.
 
 **Flagged, not changed:** the series outline says Book 9 *does not hand the camera back to the Valanars*, which this
 coda qualifies; and Irene's and Elara's sheets, which were updated the same day.
+
+### Kalden is Spirited Competitor primary — author's ruling, 2026-12-04
+
+**Kalden's stack is now Spirited Competitor → Engineer → Merchant → Founder → Creator → Truth Seeker →
+Caretaker**, previously Merchant → Engineer → Spirited Competitor. **Nothing he does changes.** The stack moved
+to describe the man already written: the poisoning, the Compact, the King's Gambit, Silaris, the imaginary Xion,
+the mortgage and the stroke all stand.
+
+**The deciding evidence is the sacrifice hierarchy.** When prosperity and first place collide, he gives up
+prosperity every time, and under duress he pushes harder instead of consolidating. His goal also has a terminal
+state, the throne, which a Merchant's does not. **Merchant stays third** as real appetite and as how he plays.
+Engineer stays second as a motivation, not just a skill: he enjoys building the mechanism. At the King's Gambit
+the Engineer's sound plan is overruled because the victory would have been shared.
+
+**Before the Rending he was mildly competitive, not resentful.** The Rending gave the drive a race. He reads
+Erulius's second place as humiliation only after the fact. **The runner-up speech used in discussion is not
+canon** and must not be staged.
+
+**Two principles came with it, and both bind beyond Kalden.** *Wanting to win and wanting to win fairly are
+different motivations*: cheating or removing a rival does not count against Spirited Competitor, and only
+indifference to the verdict does. Added to `The Seven Paradigms.md` as *Motivation, not manifestation*, with the
+Joffrey bullet's reasoning amended and its quoted phrase kept for Bittek. And *pride and sore losing are
+character flaws beside the stack*: Kalden's sheet carries them in a new *Beside the stack* section, not under any
+paradigm. Caretaker last measures weight, not capacity to love.
+
+**Irene is the contrast.** She is Merchant primary with Spirited Competitor sixth: prosperity, not dominance.
+Kalden sacrifices prosperity in pursuit of dominance.
+
+**Not changed:** Bittek's sheet (settled design). Rosik's sheet still argues against his Spirited Competitor
+partly from his avoiding direct contests; its conclusion stands on the terminal-state argument and was left as
+is.
+
+**Changed:** `People/Kalden Erulius.md` (paradigm analysis and every Merchant-wound reference);
+`The Seven Paradigms.md`; this list's Kalden succession entry.
 
 ## 7. Open questions
 
