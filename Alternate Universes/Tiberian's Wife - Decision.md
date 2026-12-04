@@ -164,7 +164,8 @@ Kemvimore estate. Nobody in the books says so. Xion is just visibly glad she is 
 
 **Aurelia, and no longer narrowly.** The first assessment called it close, at the price of one great scene, the dress, and that ranking was wrong (§4).
 Every objection raised against her since has been answered, most of them in a way that became an argument for
-her, and nothing new has been found against her.
+her. One new consideration has since been found in Irene's favour, the stack complement below. It is real, and
+it does not change the verdict.
 
 **Why, in order of weight:**
 
@@ -176,9 +177,10 @@ her, and nothing new has been found against her.
    war stories. **Aurelia is the one place in his life where nothing needs solving**, and *"military affairs bore
    me"* is the most restful line anyone speaks to him in the series. The series puts characterization ahead of
    plot.
-   Her stack, revised the same day to **Caretaker → Creator → Engineer**, explains why: Irene is a Merchant
-   who deeply loves her husband, and Aurelia is a Caretaker who deeply loves painting. He is the first person
-   for whom her painting and his happiness are the same thing.
+   Her stack, revised the same day to **Caretaker → Creator → Engineer** by the sacrifice test (when caring for
+   the people she loves and painting collide, painting loses), explains why. Irene is a Merchant who deeply loves
+   her husband; Aurelia is a Caretaker who deeply loves painting. **He is the first person for whom her painting
+   and his happiness are the same thing**, and that freedom is the greatest thing he gives her.
 3. **The marriage cannot drift into an asset (§6a).** Both women help out of love. Irene's help is something the
    plot can use, so every planning session will be tempted to use it; Tiberian's guardrail exists because that
    drift had already started. Aurelia's painting serves no one, so the temptation cannot arise. **They make each
@@ -187,6 +189,9 @@ her, and nothing new has been found against her.
    nothing is at stake and costly once everything is, and her deference turns on the man who loved her for
    dropping it. It resolves by changing him, so that he insists, without curing her. **It inverts the price
    quarrel:** there, he decides for her and learns to ask; here, she decides for him, and asking is not enough.
+   **It is structural:** both are Caretaker primary, each giving up what they want for what they assume the
+   other wants. The riding afternoon is that collision, and *he is happy because she is happy* resolves it in
+   both directions.
 5. **She has a defining Book 8 scene of the same weight as Irene's, and the same shape.** Each is a flaw turned
    the other way. Irene's excess of backbone becomes exactly right against Melina. Aurelia, after a stretch of
    hiding her fear, tells her husband the truth (*"You really aren't"*) and, for once, insists on what she wants.
@@ -200,11 +205,21 @@ her, and nothing new has been found against her.
 her. She has a partnership marriage, in which their competence overlaps where people need things. She has work
 entirely her own, and a pride that is sometimes right: she was right about the price.
 
+**The strongest remaining point for Irene: she complements the family's stacks, and Aurelia does not.** Xion,
+Elara, Tiberian, Kess and Nessa are all Caretaker primary, and Merchant sits last for Xion, Elara, Melina,
+Tiberian and Kess. **Irene's primary is the family's shared last**, which is exactly the kind of difference
+CLAUDE.md §3 says makes unwinnable, nobody-is-wrong conflicts: the price quarrel, the reserves he does not think
+in. **Aurelia is one more Caretaker primary in a Caretaker household**, and her friction comes from her flaw,
+not from a clash of drives. She does bring the family's highest Creator. On paradigm grounds Irene is the richer
+pairing, and it is the one point in her favour that is not about plot use. It weighs medium: a marriage can be
+good without being a clash of drives, and the courtship friction already works without one.
+
 **What would still be lost:**
 
 - **Irene herself (the main loss).** A whole person readers would never meet.
 - **Melina's loss (medium).** Nobody takes the secret out of her hands, and Book 8 is one blow lighter for her.
 - **The partnership marriage (real).** It is the one shape of marriage the Aurelia version cannot offer.
+- **The stack complement (medium).** The only Merchant mind in a family of Caretakers.
 - **The dress (low).** First ranked the highest loss, wrongly (§4). Aurelia's own dress beat is the stronger one.
 
 **Rule 4 supports and does not decide.** A Valanar household that lets a daughter-in-law simply be herself is the
