@@ -269,10 +269,13 @@ hours under the tree she cannot believe he is enjoying himself, and says so with
 he has not been watching the painting; he has been watching her: the lip, the frown. He couldn't tell her whether
 the fountain is any good. She ends up flustered, picks up her brush, puts it down again, and can't concentrate.
 **What he loves is the version of her that isn't managing anyone's view of her**, which is what he fell for in the
-garden.
-*[PROVISIONAL] Notes on the draft:* the scene lands on *"now I can't concentrate!"* and should stop there. His
-lines about watching her *be the Crown Princess* versus *simply be Aurelia*, and *nobody else gets to see this
-side of you*, say aloud what the lip and the frown have already shown, and are better cut. *"Her cheeks had turned
+garden. **And he feels honoured to see it.** — [AU, 2026-12-04] Everyone else gets Crown Princess Aurelia. He gets
+the one who frowns, bites her lip and turns pink, and he tells her so. That is the point of his lines about
+watching her be the Crown Princess, *simply be Aurelia*, and *nobody else gets to see this side of you*. They
+stay.
+*[PROVISIONAL] Notes on the draft:* the scene lands on *"now I can't concentrate!"* and should stop there. *(An earlier note here
+wanted his *simply be Aurelia* lines cut as theme stated in dialogue. That was a misreading. They are a man telling
+a woman what he loves about her, and they visibly land on her. CLAUDE.md §6 now says so.)* *"Her cheeks had turned
 an exquisite shade of pink"* breaks her point of view, since she cannot see her own face. The fountain he
 cannot judge sets up the historians' joke well. **If this scene exists, the anniversary line repeats it**, so it
 has to move something: in Silaris it should be **her** teasing, knowing the answer, where here she was anxious.

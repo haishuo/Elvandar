@@ -12723,3 +12723,7 @@ Added `Alternate Universes/Tiberian and Aurelia.md`, a **non-canonical** consoli
 ### 2026-12-04 - Decision document for Tiberian's wife
 
 Added `Alternate Universes/Tiberian's Wife - Decision.md`: the full comparison of Irene and Aurelia, covering what survives, what each costs and gains, the risks, the rule hierarchy, an assessment, and the files a ruling for Aurelia would change. Folded the author's answers into the AU file: Nessa tells Tiberian about the laugh and does not push; Tiberian tells the Silaris story because it is what he is asked; Aurelia's deference is permanent. No ruling made; canon is unchanged.
+
+### 2026-12-04 - House style: what "stating the theme in dialogue" means
+
+On the author's ruling, sharpened CLAUDE.md §6. The ban covers a character voicing the book's meaning for the reader's benefit. It does not cover a character telling another what he sees in her, and the test is whether the line does something to the person who hears it. Prompted by a misapplied note on the Aurelia AU's painting afternoon, now corrected.

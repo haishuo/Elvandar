@@ -307,7 +307,9 @@ claim a change is applied without applying it.
 **Prose:** close third-person limited, clean, not ornate. Sentences that work hard. Emotional
 truth over explanation. The narrator knows only what the POV character knows. Match Book 1.
 
-Avoid: stating the theme in dialogue; summarizing a scene's meaning after the scene; characters
+Avoid: stating the theme in dialogue (a character voicing the book's meaning for the reader's benefit; **not**
+a character telling another what he sees in her: test whether the line does something to the person who
+hears it); summarizing a scene's meaning after the scene; characters
 articulating their own arcs; adverb-propped attribution; on-the-nose symbolism. When a paragraph
 explains what the previous paragraph already did, cut the explanation.
 
