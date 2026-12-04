@@ -425,6 +425,22 @@ characterization: the same Engineer secondary, serving a race in him and a pictu
 
 ---
 
+## 10a. Book 8: what she does when the parents vanish — [AU, 2026-12-04]
+
+**She wants to help, as any loving young wife would.** Her in-laws are missing and her husband is beside
+himself. But she is an artist, and nothing she can do touches the search. **So she keeps the household
+running, takes the small administrative things off his plate so he can give everything to his parents, and is
+there when he needs her.** She does for Tiberian what Farleen does for Xion at the end of Book 2: **she is still
+there.** Caretaker third, under duress. The help is real and it costs her, and the plot cannot use it.
+
+*[PROVISIONAL]* Two things that follow:
+- **Her flaw fits the crisis, and it still costs.** Quietly handling things unasked is exactly right in a
+  crisis. The price is that she will hide her own fear so she does not add to his, and after the courtship he
+  will notice and want to know. One small moment where the friction comes back for a reason, not as a rerun.
+- **Creator under duress makes something new.** She may paint at night when she cannot sleep, for no one.
+
+**The Farleen echo is never pointed at.** It is there for a reader who sees it.
+
 ## 11. Open characterization questions — [OPEN]
 
 1. **Does the laugh ever come up between them?** Nessa tells him and he does not confront her (§5, beat 15).
@@ -436,9 +452,7 @@ characterization: the same Engineer secondary, serving a race in him and a pictu
 4. **Who taught her, and who has seen the private self** before Tiberian? A sister, a maid, a tutor?
 5. **The receptions.** Does she enjoy them (Caretaker, and perhaps one of the unplaced four), or carry them
    for him at a cost?
-6. **Under duress.** If the AU ever runs into Book 8 and Tiberian's parents vanish, what does she do? The
-   framework's Creator *makes something new* under duress. That beat would define her more than any other,
-   and it must not be an investigative function borrowed from Irene.
+6. **Under duress.** *Answered: see §10a.*
 7. **Truth Seeker, Founder, Merchant.** What evidence would place them? Livia Varen is a want of true
    verdicts about her own work, which is close to Truth Seeker. Her indifference to her legacy (the
    historians) bears on Founder. Nothing yet bears on Merchant. Do not settle any of them in passing.

@@ -116,8 +116,9 @@ they go, and nothing load-bearing goes with them.
    by that.
 3. **Her ordinariness as a judgment on others.** Standing guard: the other seventy-two were not dull, and
    Irene is never diminished.
-4. **She is barely on the page.** Books 8–9 need little of her: the send-off, a family in crisis. That is
-   the design, but it means her worth has to come through in Offstage and in small moments.
+4. **She is barely on the page.** *Answered, and reclassified as a strength (§6a).* In Book 8 she keeps the
+   household running, takes the small things off Tiberian's plate, and is there for him. She is still there,
+   as Farleen is for Xion at the end of Book 2. Nothing she does touches the search, and nothing needs to.
 
 **Her flaw is permanent, and that is deliberate.** *(Author, 2026-12-04.)* The Nessa episode is a
 plausible start to Aurelia's growth, which is why the later scene where she *doesn't* laugh matters. But
@@ -125,6 +126,24 @@ she will always be somewhat deferential. As a piece of character design that is 
 a very bad one, and the page should charge her for it.
 
 ---
+
+## 6a. What the marriage is for — author and assessment, 2026-12-04
+
+**Nothing, and that is a strength, not a gap.** Tiberian and Aurelia make *each other* happy, and they mean to
+grow old together. They are getting married, not founding a business. **Both women want to help out of love.**
+In character, Irene's marriage is not "for" anything either: she helps because she loves her husband, and her
+skills happen to be financial. **The difference is not motive. It is that Irene's help is something the plot
+can use and Aurelia's is not.** A banker in a story about hidden money will be called on in every planning
+session, and the record shows it: Irene was created on 2026-11-19 and written into Book 8's plot machinery the
+same day. Tiberian's guardrail against seeing his wife as an asset exists because the planning kept drifting
+that way, and the drift would need guarding indefinitely. **Aurelia is immune to it.** Her painting serves no
+one, Tiberian included (the frustration with perspective, Livia Varen, the asymmetric fountain), so her worth
+cannot become a service to him either. **The marriage lives in small moments because it has no plot to live
+in**, and her near-absence from Books 8–9 stops being a risk.
+
+*Rule 4, supporting, never deciding:* Book 1 is *The Grain Merchant's Son*, about a son his father valued as an
+heir to the business. A Valanar household that lets a daughter-in-law simply be herself is the opposite of the
+Kemvimore estate. Nobody in the books says so. Xion is just visibly glad she is there.
 
 ## 7. The rule hierarchy
 
