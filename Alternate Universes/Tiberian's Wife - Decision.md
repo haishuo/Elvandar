@@ -58,7 +58,8 @@ they go, and nothing load-bearing goes with them.
 
 | Loss | Weight | Why |
 |---|---|---|
-| **The dress sent back at the betrothal** | High | The densest single action in the courtship: revenge, perfect courtesy, Irene borrowing Celestine's own weapon, and timing that keeps it clear of Lucien. |
+| **Irene herself, on the page** | **Highest** | A fully built person, with a sheet, a history and a voice, whom readers never meet. This is the real cost, and it is not a scene. |
+| **The dress sent back at the betrothal** | Low | *(Corrected 2026-12-04; first ranked high.)* Dense on its own terms (revenge, courtesy, Celestine's own weapon, timing clear of Lucien), but that judged it in isolation. **Nothing in the books depends on it**; it is an Offstage beat that never reaches the page. **Most of the dress survives** in the Aurelia version: Celestine's remark, the laugh, Nessa. And **the Aurelia version has the stronger dress beat**: Crown Princess Aurelia, who once laughed, says *the dress looks lovely*. That is a recurrence that changes someone, where the gift-back changes no one. Celestine still gets her sting at the ball. |
 | **The price quarrel** | Medium | Tiberian's urge to step in, in miniature, and the place the Irene courtship teaches him to ask. **Irene was right**: he changed her bargain without asking (author, 2026-12-04). The Aurelia version inverts it (§6, risk 1): there, she decides for him. |
 | **Irene against Melina in Book 8** | Medium | *"If you won't tell him, I will."* The secret is taken out of Melina's hands by a sister-in-law with a ledger. It sits on top of a book that already breaks her control, so the book does not depend on it. **Aurelia has an equivalent scene of her own** (the night her hidden fear comes out: *"You really aren't"*; *"Please, darling. At least give me this"*), with the same shape, a flaw turned the other way. That answers Aurelia's side. **Melina's loss remains:** in the Aurelia version nobody takes the secret out of her hands. |
 | **The Book 9 ledger scene** | Medium | Merchant against Merchant. Elegant, but paid for with a coincidence (§5). |
@@ -161,7 +162,7 @@ Kemvimore estate. Nobody in the books says so. Xion is just visibly glad she is 
 
 ## 8. Which feels like this series — assessment, 2026-12-04 (revised the same day)
 
-**Aurelia, and no longer narrowly.** The first assessment called it close, at the price of one great scene.
+**Aurelia, and no longer narrowly.** The first assessment called it close, at the price of one great scene, the dress, and that ranking was wrong (§4).
 Every objection raised against her since has been answered, most of them in a way that became an argument for
 her, and nothing new has been found against her.
 
@@ -194,14 +195,14 @@ her, and nothing new has been found against her.
 
 **What Irene does better, stated fairly.** Irene is not the lesser character, and none of this is a verdict on
 her. She has a partnership marriage, in which their competence overlaps where people need things. She has work
-entirely her own, and a pride that is sometimes right: she was right about the price. And she has the dress.
+entirely her own, and a pride that is sometimes right: she was right about the price.
 
 **What would still be lost:**
 
-- **The dress (high).** It is the densest action in either courtship. If Aurelia is chosen, check whether
-  Celestine's arc can carry a sting that dense. The reveal at the ball satisfies, but it means less.
+- **Irene herself (the main loss).** A whole person readers would never meet.
 - **Melina's loss (medium).** Nobody takes the secret out of her hands, and Book 8 is one blow lighter for her.
 - **The partnership marriage (real).** It is the one shape of marriage the Aurelia version cannot offer.
+- **The dress (low).** First ranked the highest loss, wrongly (§4). Aurelia's own dress beat is the stronger one.
 
 **Rule 4 supports and does not decide.** A Valanar household that lets a daughter-in-law simply be herself is the
 opposite of the Kemvimore estate, where a son was valued as an heir to the business. Nobody says it.
