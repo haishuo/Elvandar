@@ -240,7 +240,9 @@ fell in love with.**
    The garden recurs, and this time it moves something: she chooses it.* She begins to understand that he
    enjoys being with her, whatever they are doing.
 
-**Her fear is disappointing him, not becoming a burden.** — [AU, 2026-12-04]
+**Her fear is disappointing him, and inconveniencing him is how she imagines doing it.** — [AU, 2026-12-04]
+She does not fear being a burden in general. She fears that he would sit through something for her sake and
+think less of her for it.
 
 **She does not know what she wants.** — [AU, 2026-12-04] Like many people-pleasers, she has spent so long
 working out what everyone around her wants that, asked what *she* wants, she has no ready answer. When she
