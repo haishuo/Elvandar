@@ -411,6 +411,17 @@ the full sentence and then remitting it, in one judgment, in the defendant's hea
 part of the court's own sentence, so remitting the sentence restores him; nothing is taken from the Ruby faculty.
 The powers are in [The Government of Uratha](../Places/Uratha/The%20Government%20of%20Uratha.md#courts-and-sentencing).
 
+**Why the court does both.** *(Author's ruling, 2026-12-04.)* Sapphire is holding two things that cancel out.
+**It thinks it unjust to punish harshly the man who, in effect, saved Uratha.** **And it will not set the precedent
+that a War Provost may upend the Ivory Tower whenever he judges it unfair, simply because he has the army.** So the
+judgment splits them: **the verdict and the full sentence are the precedent**, on the record, saying what the act is
+worth whoever does it next; **the remission is the exception, and it attaches to the man, not the act.** That is why
+the form is pronounce-then-remit rather than a lighter sentence: a lighter sentence would put a lighter price on the
+act. *(The author's comparison: the submariner who breaks orders to save the boat and says* bust me on the
+surface. *Belus did the thing and came up to be busted; the court busts him, and then lets him go.)* The court's
+findings may say, in a court's words, that the act is not lawful whatever its outcome; they do not explain the
+balance, and nobody names the precedent as a theme.
+
 **Constraints.**
 - **He does not know.** No hint, no rumour of leniency, no counsel who reads the bench. His submission is not a
   calculation.

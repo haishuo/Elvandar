@@ -12815,3 +12815,7 @@ On the author's design, Book 9 ends with Belus's own judgment. `book9_outline.md
 ### 2026-12-04 - Rule 1 is a contradiction check
 
 On the author's ruling, `CLAUDE.md` §1: rule 1 rewritten from "If something becomes logically incoherent, the plot changes" to a plot-hole rule (a direct contradiction with what is written means stop and discuss, and either side may change), with a new entry, *Rule 1 is a contradiction check, not a documentation check*: a gap in the canon is room to build, never a finding or a prohibition.
+
+### 2026-12-04 - Why Sapphire convicts and remits
+
+On the author's ruling, `book9_outline.md`, *The Judgment of Kandor Belus*: new paragraph *Why the court does both*. Sapphire will not punish harshly the man who in effect saved Uratha, and will not set the precedent that a War Provost may upend the Ivory Tower because he has the army; the verdict and full sentence are the precedent, the remission is the exception and attaches to the man, which is why the form is pronounce-then-remit rather than a lighter sentence. The author's comparison, *bust me on the surface*, recorded as a note.
