@@ -79,7 +79,6 @@ Water Magic draws its name from the flowing nature of time—like a river that c
 - **Temporal Perception**: Glimpsing past or future events
 - **Time Dilation**: Slowing or accelerating time in small areas
 - **Duration Extension**: Making effects last longer than normal
-- **Temporal Scrying**: Viewing distant events as they happen
 - **Memory Enhancement**: Accessing forgotten experiences
 - **Prophetic Insight**: Intuiting likely future outcomes
 - **Temporal Anchoring**: Preventing time-based magical intrusions
@@ -102,25 +101,26 @@ Hauren's Destiny Engine represents the only known successful alteration of estab
 
 ### Air Magic: The Domain of Space
 
-**True Nature**: Spatial manipulation and dimensional travel
+**True Nature**: Spatial manipulation
 **Common Name**: Air Magic
 **Governs**: Distance, location, spatial boundaries, dimensional perception
 
-Air Magic governs space itself—the distances between objects, the nature of location, and the possibilities of movement through dimensions. Like Water Magic, its name is purely allegorical and has nothing to do with atmospheric air.
+Air Magic governs space itself—the distances between objects and the nature of location. It bends space where the mage stands; it does not carry anyone or anything across distance. Like Water Magic, its name is purely allegorical and has nothing to do with atmospheric air.
 
 #### Applications of Air Magic:
 - **Spatial Compression**: Making spaces larger inside than outside
 - **Dimensional Perception**: Sensing other planes of existence
 - **Distance Manipulation**: Making far seem near (or vice versa)
-- **Spatial Anchoring**: Preventing unwanted teleportation or dimensional intrusion
-- **Scrying Networks**: Creating magical communication across vast distances
-- **Spatial Folding**: Bringing distant points closer together
+- **Spatial Anchoring**: Preventing dimensional intrusion
 
-#### Combination Requirements:
-Air Magic alone cannot create lasting effects like teleportation or portals. These require combination with other schools:
-- **Portals**: Air + Water (spatial opening + temporal duration)
-- **Teleportation**: Air + Fire (spatial movement + kinetic energy)
-- **Scrying**: Air + Water (spatial perception + temporal viewing)
+#### What Air Magic cannot do — author's ruling, 2026-12-04:
+**Information is instant; people aren't.** The world can have the equivalent of a telephone. It cannot have a
+teleporter. **There are no portals and no teleportation anywhere in Elvandar**: no school or combination of schools
+moves a person or an object across distance, and travel takes the time the road takes. **Arcane magic does not carry
+messages or sights across distance either** (no scrying, no communication networks), because the instant line the
+world does have is **Hauren's relay**, which is technology rather than arcane magic and reaches only as far as its
+stations do (`Places/Kaha'an/Hauren_ The Lost City of Gears.md`, *The Relay*). Before the relay, word moved at the
+speed of a rider, and Books 3 and 4 depend on that.
 
 #### Complexity and Risks:
 - **Navigation Challenges**: Spatial magic requires precise knowledge of destinations
@@ -130,9 +130,9 @@ Air Magic alone cannot create lasting effects like teleportation or portals. The
 - **Temporal Components**: Lasting spatial effects need Water Magic to maintain duration
 
 #### Regional Variations:
-- **Gunastran**: Improving transportation, enhancing communication networks
-- **Uratha**: Expanding library spaces, connecting distant research facilities
-- **Balisha**: Desert navigation, connecting remote outposts
+- **Gunastran**: Spatial compression in freight and storage
+- **Uratha**: Expanding library spaces
+- **Balisha**: Desert navigation
 - **Terinok**: Military applications, strategic positioning
 
 ## Combinations and Interactions
@@ -155,11 +155,8 @@ Most advanced magical effects require combinations of multiple schools working i
 
 ### Advanced Combinations
 
-#### Air + Water: Portal Creation
-- **Spatial Doorways**: Air Magic creates the dimensional opening
-- **Temporal Duration**: Water Magic ensures the portal remains stable over time
-- **Scrying Gates**: Viewing distant locations through spatial-temporal windows
-- **Communication Networks**: Long-distance connections maintained through time
+#### Air + Water: Lasting Space
+- **Stable Compression**: Air Magic makes a space larger inside than out, and Water Magic holds it that way over time
 
 #### Fire + Earth: Animation Magic
 - **Golems**: Earth Magic shapes the construct, Fire Magic provides animation energy
@@ -204,7 +201,6 @@ The massive gear door beneath Kaha'an represents triple-school mastery:
 - Desert survival combining all four schools
 - Water production using Earth + Water techniques
 - Temperature control through Fire + Air combinations
-- Communication networks across vast distances
 
 ### The Challenge of Multi-School Casting
 
@@ -218,7 +214,7 @@ The massive gear door beneath Kaha'an represents triple-school mastery:
 - Considered the pinnacle of magical achievement for most practitioners
 - Requires exceptional talent and decades of dedicated study
 - Enables the powerful combinations that define expert spellcasters
-- Examples: Fire + Earth combat specialists, Air + Water portal mages
+- Examples: Fire + Earth combat specialists, Fire + Air shaped-energy casters
 - Highly sought after for military, construction, and research roles
 
 #### Three-School Mastery (True Masters)
@@ -270,16 +266,13 @@ All mages draw first on their own life force, with natural recovery limits deter
 ### The Reality of Magical Costs
 Magic is never free. Every spell has a price, every effect has a duration tied to its power source:
 
-- **Portal Duration**: Air + Water portals last only as long as their energy source—when the crystal depletes, the portal closes
+- **Lasting Space**: Air + Water compressions hold only as long as their energy source—when the crystal depletes, the space returns to its true size
 - **Golem Animation**: Fire + Earth constructs cease functioning when their power runs out
 - **Enhanced Materials**: Earth Magic improvements may revert when energy fades
-- **Scrying Networks**: Require constant power to maintain connections across distances
 
 ### Practical Limitations
 These energy constraints create significant strategic considerations:
 
-- **Location Memory**: You can only create portals to places you've physically been
-- **Environmental Changes**: Portals may open into walls built since your last visit
 - **Resource Planning**: Military campaigns must account for magical supply lines
 - **Backup Preparations**: What happens when power sources fail mid-operation?
 - **Energy Management**: Effective mages prioritize efficiency over raw power

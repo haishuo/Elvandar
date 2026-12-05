@@ -49,7 +49,7 @@ Day-to-day governance occurs through a vast bureaucratic system:
 - Regular efficiency evaluations determine advancement or demotion, conducted with truth-detecting charms  
 - Decision-making follows standardized protocols developed by the councils and recorded in self-updating manuals  
 - Governance viewed as engineering problem rather than political exercise  
-- Local implementation coordinated through Production Nodes in each district, connected by enchanted communication networks  
+- Local implementation coordinated through Production Nodes in each district, connected by courier and signal networks  
 - Dispute resolution handled by specialized arbitration engineers using magical verification tools  
 - All governance processes documented in technical manuals subject to regular revision, bound in covers that cannot be opened without proper authorization
 

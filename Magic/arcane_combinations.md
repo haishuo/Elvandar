@@ -26,7 +26,6 @@
 **Additional Applications:**
 - **Plasma Containment**: Air Magic creates containment fields while Fire Magic generates plasma
 - **Directed Energy**: Air Magic focuses Fire Magic into precise beams
-- **Energy Teleportation**: Air Magic redirects Fire Magic through spatial folding
 - **Atmospheric Combustion**: Fire Magic ignites specific air compositions shaped by Air Magic
 - **Kinetic Redirection**: Air Magic changes spatial relationship of Fire Magic's force vectors
 
@@ -45,9 +44,7 @@
 - **Space Compression**: Air Magic reduces the spatial distance between molecules while Earth Magic maintains molecular integrity - making objects incredibly dense without changing their composition
 - **Spatial Expansion**: Air Magic increases space between atoms while Earth Magic prevents structural collapse - creating materials lighter than air while retaining strength
 - **Selective Density**: Air Magic creates spatial fields while Earth Magic applies them to specific materials - making armor heavy against impacts but light to wear
-- **Matter Teleportation**: Air Magic relocates the spaces between atoms while Earth Magic moves the atoms themselves through those spaces
 - **Gravitational Manipulation**: Earth Magic provides mass while Air Magic controls the spatial distribution of that mass, effectively manipulating local gravity
-- **Phase Shifting**: Air Magic creates dimensional pockets while Earth Magic guides matter into and out of them
 - **Structural Impossibilities**: Air Magic enables impossible spatial configurations while Earth Magic keeps the materials stable within them
 
 ### Earth + Water: Temporal Matter
@@ -59,12 +56,10 @@
 - **Metamorphic Control**: Water Magic adjusts temporal flow while Earth Magic guides transformation
 
 ### Air + Water: Temporal Space
-**Known Applications:**
-- Portal Creation (Air opens spatial doorways, Water maintains them over time)
-- Scrying Gates (viewing distant locations through spatial-temporal windows)
-- Communication Networks (long-distance connections maintained through time)
+*No portals, scrying or long-distance communication: author's ruling, 2026-12-04, in `arcane_magic_system.md`.*
 
-**Additional Applications:**
+**Applications:**
+- **Stable Compression**: Air Magic makes a space larger inside than out while Water Magic holds it over time
 - **Temporal Mapping**: Water Magic views different times while Air Magic reveals spatial relationships
 - **Dimensional Archaeology**: Air Magic accesses other planes while Water Magic examines their histories
 - **Causal Networks**: Water Magic traces cause-and-effect while Air Magic shows spatial connections
@@ -138,7 +133,6 @@ The Engine represents not just advanced technology, but the work of someone who 
 
 ### Balisha: Infrastructure Magic
 - Desert survival using all available schools
-- Communication networks spanning vast distances
 - Resource generation through combination techniques
 - Architectural applications maintaining structures in harsh environments
 

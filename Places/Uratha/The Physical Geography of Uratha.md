@@ -178,10 +178,9 @@ Uratha maintains extensive transportation systems:
 - **River Barges** \- Water transportation along major rivers, particularly the Scholar's River  
 - **Coastal Vessels** \- Ships connecting Empirica with other coastal settlements  
 - **Carriage Services** \- Regular transportation between academic centers  
-- **Portal Network** \- Limited magical transportation between major institutions, restricted to high-ranking scholars  
-- **Messenger Services** \- Both conventional and magical communication methods
+- **Messenger Services** \- Couriers on the Scholar's Roads, with remounts at the way-stations
 
-These networks are designed primarily to facilitate scholarly exchange rather than commerce, with access to faster methods restricted by academic rank.
+These networks are designed primarily to facilitate scholarly exchange rather than commerce, with access to the fastest couriers restricted by academic rank.
 
 ### Water Management
 

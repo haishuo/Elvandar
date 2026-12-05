@@ -3465,10 +3465,23 @@ won; Belus's fate.
 **Flagged, not changed:** the series outline says Book 9 *does not hand the camera back to the Valanars*, which this
 coda qualifies; and Irene's and Elara's sheets, which were updated the same day.
 
+### Information is instant, people aren't — no portals or teleportation, author's ruling, 2026-12-04
+
+**The world may have the equivalent of a telephone; it may not have a teleporter.** No magic moves a person or an
+object across distance. Arcane magic does not carry messages or sights across distance either: **Hauren's relay is
+the only instant line**, and before it word moved at a rider's speed (Books 3 and 4 depend on that). Stated in
+`Magic/arcane_magic_system.md`, *What Air Magic cannot do*. **Do not reintroduce portals, teleportation, scrying or
+arcane communication networks.** Hauren's own scrying (its Observatory and the dead scrying pools in `Hauren_ Physical
+Layout and Geography.md`) is Hauren technology and was left standing.
+
+**Open, not ruled:** Gunastran's *truth-detecting charms* and *magical verification tools*
+(`Gunastran_ The Land of Magi-Tech.md`) belong to the same family as mind-reading. They are untouched pending the
+author.
+
 ### No mind-reading in Uratha — author's ruling, 2026-12-04
 
 **Nobody in the series reads minds.** The Ilhamori's Questioners interrogate with patience, records and pressure.
-The struck clause (*"particularly skilled in mind-reading magics"*, `Places/Uratha/The Government of Uratha.md`) was
+Uratha's *Thought Projection* (mind-to-mind communication) was struck the same day. The struck clause (*"particularly skilled in mind-reading magics"*, `Places/Uratha/The Government of Uratha.md`) was
 an orphan from the initial commit, and the magic system's four arcane schools offer no basis for it. **What depends
 on its absence:** Book 8's captivity, which lasts only while Xion's refusal holds; Harkim's underground, the Orb
 Weaver and Nessa's cover, which survive only if an arrested person can stay silent. **Do not reintroduce it.** The

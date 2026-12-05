@@ -328,8 +328,6 @@ Urathan mages specialize in preservation, information retrieval, and enhancement
 - **Bibliomancy** — Magic related to books and written knowledge
 - **Mnemonic Enhancement** — Spells that improve memory and recall
 - **Preservation Thaumaturgy** — Magic that maintains artifacts and texts
-- **Scryfication** — Remote viewing techniques for research purposes
-- **Thought Projection** — Communication of complex ideas directly mind-to-mind
 
 While not as industrially focused as Gunastran, Uratha has developed significant technological innovations: advanced printing and duplication methods, sophisticated architecture incorporating magical reinforcement, preservation technologies allowing texts to survive for centuries, mechanical calculation devices, water purification systems, and agricultural innovations developed through the Emerald Tower. These technologies often incorporate subtle magical elements, blurring the line between science and thaumaturgy — to the Topaz Tower's quiet satisfaction and the Amethyst Tower's studied indifference.
 
