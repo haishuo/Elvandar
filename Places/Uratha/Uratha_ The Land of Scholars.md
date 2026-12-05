@@ -211,13 +211,13 @@ Every Urathan takes the High Exam at sixteen. About three in ten pass and enter 
 
 ## The Globehall: Uratha's Abomination
 
-In place of the Scholar's Crown's wisdom, the Provosts have created an abomination beneath the Ivory Tower — the Globehall, sometimes referred to in hushed whispers as the "Ebony Tower." This hidden basement level of the Ivory Tower officially does not exist. No such structure appears on any documents or blueprints. Merely knowing of it can warrant execution.
+In place of the Scholar's Crown's wisdom, a faction among the Provosts created an abomination beneath the Ivory Tower — the Globehall, sometimes referred to in hushed whispers as the "Ebony Tower." This hidden basement level of the Ivory Tower officially does not exist. No such structure appears on any documents or blueprints. Merely knowing of it can warrant execution.
 
 The Globehall's walls are lined with thousands of crystal spheres, each containing an extracted human mind. These fractured consciousnesses exist in a state of perpetual agony — some driven mad, all enraged. A mind was never meant to survive in such a state, separated from its body and trapped for eternity.
 
-This is Uratha's new source of knowledge. Unable to meet the Crown's standard of worthiness through legitimate scholarship, the Provosts created their own alternative — one with no standards, no judgment of worthiness. They extract minds from those they deem expendable: exceptional *bakarn*, travelers who ask too many questions, even the occasional scholar who strays too far from orthodoxy.
+This is Uratha's new source of knowledge. Unable to meet the Crown's standard of worthiness through legitimate scholarship, that faction created its own alternative — one with no standards, no judgment of worthiness. They extract minds from those they deem expendable: exceptional *bakarn*, travelers who ask too many questions, even the occasional scholar who strays too far from orthodoxy.
 
-The Provosts know how fundamentally wrong the Globehall is. Their decision to hide it underground and refuse to acknowledge its existence betrays their own understanding of its moral abhorrence. Knowledge of the Globehall is restricted to the highest levels of Urathan society. Those who learn of it face two possible fates: immediate execution or becoming the newest addition to the collection.
+Those who keep it know how fundamentally wrong the Globehall is. Their decision to hide it underground and refuse to acknowledge its existence betrays their own understanding of its moral abhorrence. Knowledge of the Globehall is restricted to the highest levels of Urathan society. Those who learn of it face two possible fates: immediate execution or becoming the newest addition to the collection.
 
 The Globehall is not an aberration of Uratha's values. It is those values followed to their logical conclusion. A system that decided the bakarn were intellectually inferior, that their failure was a reflection of their lesser worth as humans, eventually had to answer the question: *how lesser?* The Globehall is the answer. The extraction is framed, by those who authorized it, as giving the bakarn's existence meaning — their minds, which failed to contribute to Uratha through scholarship, now contribute to Uratha through communion. The rationalization is perfect and monstrous in equal measure.
 

@@ -3495,6 +3495,19 @@ Layout and Geography.md`) is Hauren technology and was left standing.
 (`Gunastran_ The Land of Magi-Tech.md`) belong to the same family as mind-reading. They are untouched pending the
 author.
 
+### The Globehall was built by a faction, not the Council — author's ruling, 2026-12-04
+
+**Two secrets, two circles.** *The Crown's silence* is every Provost's secret, and the Council's panic at it was
+the whole Council's. **The Globehall is a faction's**: built in the decades after the silence, from the
+Scholar-King's office, Onyx's concealment and Amethyst's magic, and never put to the Council. Emerald was
+pointedly left out (already canon). **Its secret passes through people, not seats** — the Scholar-King's office,
+a standing cadre of Onyx and Ilhamori guardians, the Amethyst mages who keep the spheres — so whether any given
+Provost was told depends on the person. **The other Towers profited without knowing**: the output reached their
+scholarship through Ivory and Amethyst, and they took it for their own. This is why Book 9's five can be horrified
+and still not clean. Applied in `book8_outline.md` (the origin, the *implicated Provosts* note, *The Crown's
+silence*) and `Uratha_ The Land of Scholars.md`. **The build date is deliberately unfixed**: "in the decades after
+the silence" covers both "nearly a century" and "trapped for decades".
+
 ### Venn's hunger is cut — author's ruling, 2026-12-04
 
 **B3 ch12 had a second unease-thread beside Draskin's easiness: High Provost Venn's hunger**, the bottom of her
