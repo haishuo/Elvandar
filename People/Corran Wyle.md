@@ -63,8 +63,8 @@ from opposite sides of the table:
 *"Believe me, Princess, I have."*
 
 **He delivers the closure himself**: his own government's centre will not answer him either. **He stays at his post**,
-isolated and still honest. When the Crown Prince withdraws from court, he reports it honestly, because it is what he
-sees.
+isolated and still honest. If he reports the Crown Prince away from court, the report goes by rider and arrives behind
+him.
 
 ---
 

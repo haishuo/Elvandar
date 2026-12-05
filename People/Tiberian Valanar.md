@@ -206,8 +206,8 @@ to rescue or translate him. *The march was about getting them back; this is abou
 **For the rescue he takes about twenty of his own household guard**, picked from the several hundred sworn to him, and
 Kess comes because she always does, and Kai because he always does. Not the army: war is reserved, and the target is an ally. At Silaris he charged
 against his parents' wishes and learned that the charge makes its own casualties; **here his force is the opening for
-Melina's plan, not the plan.** At home the cover is his withdrawal from court, which everyone who saw him answer *My
-mother* believes. **He asks Melina to stay and deputes her to hold the chair**, in a fit of uncharacteristic
+Melina's plan, not the plan.** **There is no cover**: when the plan is finished he rides hard for the border, unannounced,
+because he answers to no one in Uratha, and the strike is quick because it has to be. **He asks Melina to stay and deputes her to hold the chair**, in a fit of uncharacteristic
 foresight: Founder is sixth in him, and saying *if I don't come back, someone has to sit in that chair* is admitting
 he might not. She wants to come; he tells her this part is what he is good at, and that there is no one in the world
 he trusts more. **He carries out her plan without being able to ask her anything**, because word from Uratha takes
