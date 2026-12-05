@@ -160,15 +160,8 @@ Orb Weaver's foreign payments on a sound footing. **The rescue is paid for by th
 is making the Crown's money invisible to Uratha, through the Orb Weaver's channels, which she now keeps. None of it is
 Umberlow money. Full placement in `Book 8 - Shattered Mirror/book8_outline.md`, *The Ledger*.
 
-**She carries the commission while the twins are in Uratha.** *(Author's ruling, 2026-12-04; placement in the Book 8
-outline, *The Rescue*.)* Tiberian deputes her for the ordinary business of the realm; war, treaty and the Crown stay
-reserved. She has to stay anyway, because the rescue's money runs through the Orb Weaver channels she keeps, and it is
-her stack at work: making room for trouble before it arrives, keeping something running without the family at the
-table. She presides "while His Highness is away from court", which is true; she declines to say where, and she does
-not lie. **The page charges her for it**: House Umberlow's restoration stalls (guardrail 1); her title makes every
-favour harder to read, and she refuses anything touching Umberlow's trade (guardrails 3 and 8), which some will take
-for ingratitude; and the old houses resent a paper lord's daughter a few months married in the chair. Nobody says
-what it means that the man she would not lie to left her his seat.
+**She stays in Kaha'an through the rescue** because its money runs through the channels she keeps. She does not hold
+the chair; Melina does.
 
 **What it costs her is Melina.** A few months into the family, she defies the most dangerous woman in the
 palace when the family most needs to hold together. She does it because she hates hypocrisy, because the

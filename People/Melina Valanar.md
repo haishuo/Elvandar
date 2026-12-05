@@ -208,7 +208,14 @@ When their parents don't return from Uratha, Melina's response is the inverse of
 
 But then the Engineer reasserts itself. Melina begins a campaign to discover what happened — a spy thriller investigation, piecing together fragments of truth about the Globehall, slowly learning that her parents are alive but imprisoned. This is her engineering drive at its finest: systematic investigation under desperate emotional pressure, the analytical mind serving the Caretaker heart.
 
-When the twins reach their parents, they face the impossible question: what to do with the Globehall — thousands of minds trapped in crystalline agony, some for decades. Destroying it might kill everyone inside. Preserving it perpetuates horror. The final confrontation forces the next generation to make the impossible choice their parents couldn't: how to end the horror without becoming monsters themselves.
+**She plans the rescue and does not go on it.** *(Author's ruling, 2026-12-04; placement in the Book 8 outline, *The
+Rescue*.)* Tiberian asks her to stay and hold the chair, deputing her under the commission, because if he does not
+come back someone has to sit in it and there is no one he trusts more. She wants to go, and staying is the cost: her
+Caretaker broke through when they vanished, and now it has to wait. **Once he is in Uratha she cannot steer him**:
+word takes days each way, so the plan has to be finished before he leaves. Her thread in Part 3 is the wait in Kaha'an,
+always days behind the news. He hands her own *That's the plan* back to her, and she hears it.
+
+When Tiberian reaches their parents, the three of them face the impossible question what to do with the Globehall — thousands of minds trapped in crystalline agony, some for decades. Destroying it might kill everyone inside. Preserving it perpetuates horror. **She is not in the room for it.** Her rigor is there only as the plan that got them there, and her absence is felt, not patched.
 
 ---
 

@@ -207,10 +207,13 @@ to rescue or translate him. *The march was about getting them back; this is abou
 Kess comes because she always does. Not the army: war is reserved, and the target is an ally. At Silaris he charged
 against his parents' wishes and learned that the charge makes its own casualties; **here his force is the opening for
 Melina's plan, not the plan.** At home the cover is his withdrawal from court, which everyone who saw him answer *My
-mother* believes, and **he deputes Irene to carry the commission while he is gone** — his decision, and the seat he
-leaves to the woman who would not lie to him.
+mother* believes. **He asks Melina to stay and deputes her to hold the chair**, in a fit of uncharacteristic
+foresight: Founder is sixth in him, and saying *if I don't come back, someone has to sit in that chair* is admitting
+he might not. She wants to come; he tells her this part is what he is good at, and that there is no one in the world
+he trusts more. **He carries out her plan without being able to ask her anything**, because word from Uratha takes
+days. At the Globehall he is one of the three who decide; she is not there.
 
-She's not wrong. Tiberian's compassion-fury, the defining synthesis of his character, is precisely what the Provosts should be afraid of. But the rescue requires Melina's intelligence work to locate their parents — spy thriller investigation, piecing together the truth about the Globehall — and when the twins finally reach Xion and Elara, they face the same impossible choice: how to end the horror of the Globehall without becoming monsters themselves.
+She's not wrong. Tiberian's compassion-fury, the defining synthesis of his character, is precisely what the Provosts should be afraid of. But the rescue requires Melina's intelligence work to locate their parents — spy thriller investigation, piecing together the truth about the Globehall — and when Tiberian reaches Xion and Elara, the three of them face the same impossible choice: how to end the horror of the Globehall without becoming monsters themselves.
 
 **He learns about the Orb Weaver in Book 8, from his wife.** Irene finds it, refuses Melina's request to keep
 it from him, and tells him, because they vowed at their wedding to keep no secrets. He also learns that
