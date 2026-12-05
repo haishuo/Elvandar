@@ -12819,3 +12819,7 @@ On the author's ruling, `CLAUDE.md` §1: rule 1 rewritten from "If something bec
 ### 2026-12-04 - Why Sapphire convicts and remits
 
 On the author's ruling, `book9_outline.md`, *The Judgment of Kandor Belus*: new paragraph *Why the court does both*. Sapphire will not punish harshly the man who in effect saved Uratha, and will not set the precedent that a War Provost may upend the Ivory Tower because he has the army; the verdict and full sentence are the precedent, the remission is the exception and attaches to the man, which is why the form is pronounce-then-remit rather than a lighter sentence. The author's comparison, *bust me on the surface*, recorded as a note.
+
+### 2026-12-04 - The judgment is jurisprudence
+
+On the author's ruling, `book9_outline.md`, *The Judgment of Kandor Belus*: *Why the court does both* rewritten as jurisprudence, not only drama. Belus's war is also what put Draskin before the court; the court cannot reward him without rewarding the act, so it punishes the act and rewards the later acts and they cancel; **both halves are stated outright and recorded**: the forcible removal was illegal, and the remission is extended to Belus specifically, with no promise to a future War Provost; Sapphire records everything, so the record is the precedent. The constraint on the verdict now allows the court to state both halves.

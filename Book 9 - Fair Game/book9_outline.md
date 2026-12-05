@@ -411,22 +411,32 @@ the full sentence and then remitting it, in one judgment, in the defendant's hea
 part of the court's own sentence, so remitting the sentence restores him; nothing is taken from the Ruby faculty.
 The powers are in [The Government of Uratha](../Places/Uratha/The%20Government%20of%20Uratha.md#courts-and-sentencing).
 
-**Why the court does both.** *(Author's ruling, 2026-12-04.)* Sapphire is holding two things that cancel out.
-**It thinks it unjust to punish harshly the man who, in effect, saved Uratha.** **And it will not set the precedent
-that a War Provost may upend the Ivory Tower whenever he judges it unfair, simply because he has the army.** So the
-judgment splits them: **the verdict and the full sentence are the precedent**, on the record, saying what the act is
-worth whoever does it next; **the remission is the exception, and it attaches to the man, not the act.** That is why
-the form is pronounce-then-remit rather than a lighter sentence: a lighter sentence would put a lighter price on the
-act. *(The author's comparison: the submariner who breaks orders to save the boat and says* bust me on the
-surface. *Belus did the thing and came up to be busted; the court busts him, and then lets him go.)* The court's
-findings may say, in a court's words, that the act is not lawful whatever its outcome; they do not explain the
-balance, and nobody names the precedent as a theme.
+**Why the court does both: this is jurisprudence, not only drama.** *(Author's ruling, 2026-12-04.)* Sapphire is
+holding two things that cancel out. **It cannot let a War Provost execute a coup whenever he is unhappy with a
+Scholar-King**, simply because he has the army; that precedent would be extraordinarily dangerous. **And it thinks it
+unjust to imprison the man who in effect saved all of them**, and whose war is what put Draskin before this court to
+be tried and convicted at all. **It cannot simply reward him either**, because a reward would read as rewarding the
+illegal act too. So it punishes the act and rewards the later acts, the two cancel, and nothing happens to him.
+
+**Both halves must be stated outright and both must be recorded.** The judgment says plainly that the attempt to
+remove Draskin by force was illegal, and says plainly that the remission is extended **to Kandor Belus
+specifically**: a future War Provost who does the same may not be shown the same courtesy. **Sapphire records
+everything**, so the record is the point as much as the courtroom is: the precedent the next man reads is the
+conviction and the full sentence, with the exception written beside it and bounded to one name. That is why the form
+is pronounce-then-remit rather than a lighter sentence, which would put a lighter price on the act. *(The author's
+comparison: the submariner who breaks orders to save the boat and says* bust me on the surface. *Belus did the thing
+and came up to be busted; the court busts him, then lets him go.)*
+
+**Stating both halves is the court doing its job, not the book stating its theme.** The judgment may say in a
+court's words that the act is unlawful whatever its outcome and that the remission is personal and sets no
+precedent. It does not reach past that: no reflection on what the war meant, and nobody draws the comparison with
+Draskin.
 
 **Constraints.**
 - **He does not know.** No hint, no rumour of leniency, no counsel who reads the bench. His submission is not a
   calculation.
-- **The verdict is not a speech.** The court gives its findings and its reasons, as a court does, and does not
-  explain the book.
+- **The verdict is not a speech.** The court gives its findings, its reasons and both halves of its judgment, as
+  a court does, and does not explain the book.
 - **Nobody compares him with Draskin**, not the court, not Belus, not the narration. The reader holds both
   sentences; the death sentence has already arrived as news.
 - **It is one emotion**: the reversal, and the satisfaction of it. Rule 3. Nothing about the dead, the war or
