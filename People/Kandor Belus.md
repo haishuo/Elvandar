@@ -15,8 +15,7 @@ calls *both true and embarrassing* (`Places/Uratha/Uratha_ The Land of Scholars.
 better what a civil war would cost, because nobody knows better how badly Uratha fights.
 
 *(Sheet created 2026-11-21 on the author's ruling. The events are recorded in
-[The Failed Vote Against Draskin](../Offstage/The%20Failed%20Vote%20Against%20Draskin.md) and in
-[Book 9's outline](../Book%209%20-%20Fair%20Game/book9_outline.md); this sheet carries what they mean for him.)*
+[Book 9's outline](../Book%209%20-%20Fair%20Game/book9_outline.md), from the vote onward; this sheet carries what they mean for him.)*
 
 ---
 

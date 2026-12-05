@@ -5,8 +5,8 @@
 Leowin Draskin is the Scholar-King of Uratha, elected from the Department of Cosmological Studies. He took
 office as a compromise candidate, about five years into his first ten-year term when the series begins, and
 by Book 8 he is serving an almost unheard-of third term (`Offstage/Draskin's Three Terms.md`). **He sits at
-the center of the Globehall**, in which Ivory is deeply implicated (`Offstage/The Failed Vote Against
-Draskin.md`), and his government held the Empress of Balisha and her Emperor Consort prisoner.
+the center of the Globehall**, in which Ivory is deeply implicated (`Book 9 - Fair Game/book9_outline.md`,
+*The Opening: The Vote*), and his government held the Empress of Balisha and her Emperor Consort prisoner.
 
 **After Book 8, everything he does is driven by one fear: execution.** *(Author's ruling, 2026-11-21.)* He
 enjoys politics, and he likes the office. Both are true and neither is the reason. **The reason is that if he

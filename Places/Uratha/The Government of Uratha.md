@@ -76,7 +76,7 @@ If the motion fails, no further motion of no confidence may be brought against t
 
 A Scholar-King who learns privately that five colleagues will vote for removal has good reason to step down before the session. A public announcement of a return to scholarship gives the incumbent a dignified departure and can spare the Provosts a formal breach with a colleague.
 
-The [failed vote after Book 8](../../Offstage/The%20Failed%20Vote%20Against%20Draskin.md) records how Draskin uses the scheduling power, quorum, and waiting period to retain office despite five Towers seeking his removal.
+The [failed vote after Book 8](../../Book%209%20-%20Fair%20Game/book9_outline.md), which opens Book 9, shows how Draskin uses the scheduling power, quorum, and waiting period to retain office despite five Towers seeking his removal.
 
 #### Criminal immunity while in office
 

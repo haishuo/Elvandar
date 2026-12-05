@@ -11,7 +11,7 @@ in rebellion. **The man who wanted to avoid war is the one who starts it.**
 **POV:** Mainly Kandor Belus (`People/Kandor Belus.md`), on the model of Book 4, which is told entirely from
 Harkim's. Whether it is strictly single-POV or carries a secondary thread is open.
 
-**Timeline:** Begins after Book 8, following the failed vote. Length not set. The saga measures in months.
+**Timeline:** Begins after Book 8, with the vote to remove Draskin. Length not set. The saga measures in months.
 
 **Core Theme:** *Not yet set.* The title points at it: whether a contest can be fair when one side keeps every
 rule and rigs the result.
@@ -20,8 +20,8 @@ rule and rigs the result.
 
 ## WHY THIS BOOK EXISTS
 
-**The material was already there.** [The Failed Vote Against Draskin](../Offstage/The%20Failed%20Vote%20Against%20Draskin.md)
-ended on a powder keg: four votes to remove Draskin and none to keep him, and he stays; the Ilhamori sent to
+**The material was already there.** The failed vote (*The Opening*, below; first recorded in `Offstage/`)
+ends on a powder keg: four votes to remove Draskin and none to keep him, and he stays; the Ilhamori sent to
 Belus; an amendment Draskin cannot pass. Either that is a book or it is a large loose end.
 
 **It is Uratha's book, not the Valanars'.** Book 8 stays the end of the Valanar story: *the torch passes* is
@@ -31,11 +31,71 @@ through its War Provost.
 
 ---
 
-## THE OPENING: THE STRIKE ON THE IVORY TOWER
+## THE OPENING: THE VOTE
+
+*(Author's ruling, 2026-12-04. Moved here from `Offstage/The Failed Vote Against Draskin.md`, which is deleted: the
+vote is too important to the book not to be shown on the page. The strike made the same move on 2026-11-21.)*
+
+**After Book 8, once Elara and Xion are rescued and the Globehall is exposed and ended**, a sitting Scholar-King stands
+accused of involvement in its use and concealment, and in the false imprisonment of the Empress of Balisha and her
+Emperor Consort. His immunity from prosecution for conduct under claimed official authority means that while he holds
+office he cannot be tried in a Urathan court ([The Government of Uratha](../Places/Uratha/The%20Government%20of%20Uratha.md#criminal-immunity-while-in-office)).
+
+**Responsibility is uneven.** Ivory is deeply implicated, with Draskin at the center. Amethyst is heavily implicated by
+the advanced magic the Globehall depended on; its Provost and senior magical scholars face scrutiny, though not every
+individual's knowledge is established. Onyx went further than knowing: its intelligence apparatus and implicated Ilhamori
+officers silenced people who discovered the Globehall. That does not establish that every Onyx scholar or Ilhamori
+officer knew. **Pearl, Topaz, Emerald, Sapphire and Ruby seek Draskin's removal**, variously uninvolved or horrified.
+Sapphire's custody of law and records means the inquiry may reach its own scholars, and neither their knowledge nor any
+scholar's complicity is settled; the Tower still supports removal, distinguishing the political judgment that Draskin
+should go from criminal findings that must be proved in court.
+
+**All five sponsor a motion of no confidence. Kandor Belus proposes it, and the other four join him** *(author's
+ruling, 2026-11-21)*. **Sapphire's Provost is away**, personally overseeing the preservation and examination of evidence
+for the prosecutions to come. **Draskin schedules the vote for that absence**, giving the required formal notice while
+knowing the Provost cannot return in time. The constitution permits no proxy and no advance written ballot, so
+Sapphire's sponsorship cannot be counted as its vote.
+
+| Tower | Attendance and vote |
+|---|---|
+| Pearl | Present; votes to remove Draskin. |
+| Topaz | Present; votes to remove Draskin. |
+| Emerald | Present; votes to remove Draskin. |
+| Ruby — Kandor Belus | Present; votes to remove Draskin. |
+| Sapphire | Absent while overseeing the evidence work; casts no vote. |
+| Amethyst | Present but recuses because of its implication in the affair; casts no vote. |
+| Onyx | Absent without explanation; casts no vote. Its leadership judges that appearing would only expose it further. |
+| Ivory — Leowin Draskin | Has no vote on his own removal and does not count toward the quorum. |
+
+**Amethyst's presence supplies the fifth Provost a valid proceeding needs.** Whether its Provost meant to help Draskin
+by supplying that quorum is not established, and the page does not settle it. Four votes are cast for removal and none
+against. **The motion fails**, because removal needs five affirmative votes of the full seven seats. **No one has voted
+to keep Draskin**, and the valid failed vote still starts the two-year bar on another motion against him.
+
+**On the page this is Belus's.** He proposed the motion, he is in the chamber, and the lawful route and its failure are
+both his. He can name no rule Draskin broke and can see that the contest was never fair: lawful notice, timed for a
+known absence, with no proxy permitted. The narration does not explain the arithmetic to him or to the reader; the
+table above is the outline's, not the chapter's.
+
+**Balisha's reaction is off this page.** Tiberian Valanar is incensed: the procedure has protected the man implicated in
+his parents' imprisonment and the Globehall without anyone defending his fitness to rule. Melina restrains him. She
+shares his judgment of Draskin but sees how foreign intervention could divide the five Towers or hand Draskin a national
+emergency to rally around. Belus sees none of this except as it reaches him from Balisha (*Balisha*, below).
+
+**Open, and to settle before the scene is drafted:**
+
+- **Where the book opens**: on the sponsorship, the notice, or the day of the vote. Not on the Globehall, which is Book 8's.
+- **Why Sapphire's Provost is *away*.** The Globehall is beneath the Ivory Tower, in the capital. If he is away
+  overseeing evidence, the evidence he oversees is somewhere else: where the minds were taken from, Onyx records held
+  outside the capital, or elsewhere. On the page somebody will ask (rule 1).
+
+---
+
+## THE STRIKE ON THE IVORY TOWER
 
 *(Author's ruling, 2026-11-21. Moved here from `Offstage/` once the book existed to stage it.)*
 
-**What comes before it is Offstage.** The vote has failed and the two-year prohibition bars another motion.
+**What comes before it is the vote** (*The Opening*, above). The two-year prohibition bars another motion.
 **Belus proposed that motion**, and the other four Towers joined him, so the lawful route was his and so was its
 failure. Draskin has begun moving toward an amendment requiring all seven Provosts to vote for removal.
 
@@ -98,7 +158,7 @@ established, and none is to be added unless the author places one.
 - **A real treason.** He no longer needs to manufacture the accusations a purge would have required.
 - **A divided opposition.** The four other Towers that voted to remove him must now choose between him and a
   Provost who attacked the seat of government. **This is exactly what Melina feared foreign intervention would
-  cause** (Failed Vote), and Belus does it himself.
+  cause** (*The Opening*), and Belus does it himself.
 
 **Whether the declaration is itself lawful is contested.** The constitution gives the Scholar-King emergency
 military authority, but suspension of a Provost belongs to the Council, recall to the Tower's faculty, and the

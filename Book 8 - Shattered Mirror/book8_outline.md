@@ -230,7 +230,7 @@ The Globehall is resolved — however the impossible choice plays out, the horro
 
 The Valanars return to Balisha. The empire is whole. Kalden is dead, Rosik is dead, the cartels are dismantled, the Warrens transformed, and now Uratha's secret is exposed and the atrocity ended. The world is changed. The next generation has proven themselves.
 
-Ending the Globehall does not itself remove Draskin from office or complete Uratha's political reconstruction. The constitutional crisis following the book is recorded in [Offstage — The Failed Vote Against Draskin](../Offstage/The%20Failed%20Vote%20Against%20Draskin.md), outside the family's final adventure, and what comes of it is Book 9's, told from Uratha ([book9_outline.md](../Book%209%20-%20Fair%20Game/book9_outline.md)).
+Ending the Globehall does not itself remove Draskin from office or complete Uratha's political reconstruction. The constitutional crisis following the book, beginning with the failed vote to remove Draskin, is outside the family's final adventure; it is Book 9's, told from Uratha ([book9_outline.md](../Book%209%20-%20Fair%20Game/book9_outline.md)).
 
 **For Harkim:** The war that started in Book 4 is over. Not the Continental War — that ended in six months. *Harkim's* war. The private one, fought against a system he once believed in, then doubted, then quietly mapped from the inside for years. The notebook became a network. The network helped break open the worst secret on the continent. And Lira — his sister, the woman he hid out of love and not conviction — can finally live in a world where no one needs to hide what they are.
 
@@ -244,7 +244,7 @@ The family's story. Beginning, middle, end. Done.
 
 ## Structural Notes
 
-**The implicated Provosts:** References to the Provosts concealing or defending the Globehall concern the implicated inner circle, not every Tower or every member of the Council. The distribution of responsibility and the five Towers seeking removal are established in [Offstage](../Offstage/The%20Failed%20Vote%20Against%20Draskin.md). Draskin holds office during this book through his [third election victory](../Offstage/Draskin%27s%20Three%20Terms.md); his continued tenure is not an extension of his original term.
+**The implicated Provosts:** References to the Provosts concealing or defending the Globehall concern the implicated inner circle, not every Tower or every member of the Council. The distribution of responsibility and the five Towers seeking removal are established in [Book 9's outline](../Book%209%20-%20Fair%20Game/book9_outline.md), *The Opening: The Vote*. Draskin holds office during this book through his [third election victory](../Offstage/Draskin%27s%20Three%20Terms.md); his continued tenure is not an extension of his original term.
 
 **Irene in Book 8:** She was created after this outline was first written, and the book now has to carry her. **She is introduced on the page** at the opening morning, not planted in Book 7. Her contribution is her own instrument: the return arrangements in *The Silence*, the Orb Weaver's foreign money in *The Ledger*, and the quiet funding of the rescue. **She is not at the rescue, does not brake Tiberian (that is Melina's), and has no investigative breakthrough.** Her price is Melina: she refuses to keep the Orb Weaver from her husband, and tells him. After the book she keeps the Orb Weaver's books without being an active member, and keeps it strictly apart from House Umberlow. See `People/Irene Umberlow.md`.
 

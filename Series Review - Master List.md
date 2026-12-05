@@ -151,7 +151,7 @@ observed, and nothing a Balishan character could point at. → **B8: the Globeha
 arrive already knowing what this institution does to a mind it finds interesting. **The thread is the study,
 not the object.** Full ruling in `Places/Uratha/Uratha_ The Land of Scholars.md`, "What ch13 does to them."
 
-**Draskin's wartime standing and continued tenure.** B4's Continental War supplies the reason colleagues ask him to seek a second term. He volunteers for a third without an invitation and wins through initial support sufficient to survive elimination and subsequent transfers. By B8 he is in that third term. The Globehall's exposure leads to the post-book removal crisis, not an automatic vacancy. [Three terms](Offstage/Draskin%27s%20Three%20Terms.md) · [Failed removal](Offstage/The%20Failed%20Vote%20Against%20Draskin.md)
+**Draskin's wartime standing and continued tenure.** B4's Continental War supplies the reason colleagues ask him to seek a second term. He volunteers for a third without an invitation and wins through initial support sufficient to survive elimination and subsequent transfers. By B8 he is in that third term. The Globehall's exposure leads to the post-book removal crisis, not an automatic vacancy. [Three terms](Offstage/Draskin%27s%20Three%20Terms.md) · [Failed removal](Book%209%20-%20Fair%20Game/book9_outline.md)
 
 **The empty Grain chair.** B2 ch16–19: Rosik exiled, the cartel broken, Melina Kemvimore dead. → **B3 ch1,
 already written and doing the whole job**: *"The first was Grain. There was no one to send… the thing that
@@ -1287,7 +1287,7 @@ The [Council's casting-vote rule](Places/Uratha/The%20Government%20of%20Uratha.m
 
 **Uratha's post-Book 8 constitutional crisis (2026-11-19).** The Scholar-King schedules duly notified votes; Council ballots require personal attendance. Five Provosts constitute a no-confidence quorum, including an attending Provost who recuses; the Scholar-King does not count. Criminal immunity for acts undertaken under claimed official authority lasts while the office is held, permits evidence gathering and prosecution of other participants, and ends on departure from office. The Ilhamori are accountable to the Council collectively and ordinarily receive operational orders through the Scholar-King. Constitutional amendments require Council assent, not an executive decree. [Government rules](Places/Uratha/The%20Government%20of%20Uratha.md)
 
-Draskin enjoys politics. An ordinary first election is followed by an invited second candidacy based on wartime service, then an uninvited third candidacy won through the ranked ballot. Second terms are rare and third terms almost unheard of, but legally permitted. [Offstage](Offstage/Draskin%27s%20Three%20Terms.md) owns that history. [The failed vote and its aftermath](Offstage/The%20Failed%20Vote%20Against%20Draskin.md) own the four-to-zero result, the five Towers' opposition, the uneven implication of the Towers, the approach to Belus, and the proposed unanimity amendment. The amendment has not passed; no subsequent outcome is established. Book 8 ends the Globehall, not every ensuing constitutional dispute.
+Draskin enjoys politics. An ordinary first election is followed by an invited second candidacy based on wartime service, then an uninvited third candidacy won through the ranked ballot. Second terms are rare and third terms almost unheard of, but legally permitted. [Offstage](Offstage/Draskin%27s%20Three%20Terms.md) owns that history. [Book 9's outline](Book%209%20-%20Fair%20Game/book9_outline.md) owns the failed vote (*The Opening: The Vote*, moved out of Offstage 2026-12-04) and its aftermath: the four-to-zero result, the five Towers' opposition, the uneven implication of the Towers, the approach to Belus, and the proposed unanimity amendment. The amendment has not passed; no subsequent outcome is established. Book 8 ends the Globehall, not every ensuing constitutional dispute.
 
 Decided. Retained so they are not reopened or re-flagged.
 
@@ -3377,7 +3377,7 @@ no-confidence motion** and the other four Towers joined him. **He wants to avoid
 country that fights badly, that is expertise. **The Uratha he remembers is its civic culture, which was real**;
 what he cannot recognise is Draskin governing through the Ilhamori in the open.
 
-**The strike** (now in `Book 9 - Fair Game/book9_outline.md`, *The Opening*; first recorded in `Offstage/` and moved the same day): with every lawful route closed and a purge in
+**The strike** (now in `Book 9 - Fair Game/book9_outline.md`, *The Strike on the Ivory Tower*; first recorded in `Offstage/` and moved the same day): with every lawful route closed and a purge in
 prospect, he sends a small, fast Ruby force to take Draskin into custody, knowing he exceeds his office and
 expecting to lose his seat. **The Ilhamori fight it off**, on their own ground, in the close fighting they train
 for; no leak is needed. **Draskin declares him in rebellion**, which gives him emergency authority, a real
@@ -3391,7 +3391,7 @@ Creator → Merchant, checked against his decisions. The author may reorder it. 
 unset.
 
 **Changed:** new `People/Kandor Belus.md`; new `Offstage/The Strike on the Ivory Tower.md` (since moved into Book 9's outline and deleted) and the Offstage
-index; the Failed Vote account (Belus proposed the motion; the ending points to the strike); a sheet link in
+index; the Failed Vote account (since moved into Book 9's outline; Belus proposed the motion; the ending points to the strike); a sheet link in
 *The Government of Uratha*; a row in `Names.md`.
 
 ### Nine books, and the Ruby Tower is a war college — author's ruling, 2026-11-21
@@ -3416,7 +3416,7 @@ Book 9 outline; Belus's sheet.
 
 **Draskin, by Ilhamori courier:** *Do you reaffirm your loyalty to the Scholar-King Leowin Draskin?* **Belus:**
 *The Ruby Tower will answer to the Council of Provosts, as it always has.* Exact words, in `book9_outline.md`,
-*The Opening*, which is their one source. Both are deniable, both men know what was said, and **the narration
+*The Strike on the Ivory Tower*, which is their one source. Both are deniable, both men know what was said, and **the narration
 never decodes them**. **Loyalty, singular**: the Failed Vote account, Belus's sheet and the series outline
 said *loyalties* and were corrected.
 
@@ -3431,7 +3431,7 @@ the amendment and the purge all extend the office's protections, and a purged Co
 **He is a bureaucrat, not a general.** The declaration is a warrant to him. **The Ilhamori go to arrest Belus and
 Ruby soldiers stop them**, on Ruby's strength (holding fortified positions). That is where the civil war starts,
 and the first time Draskin understands he has lost control. It mirrors Belus's mistake; nobody points at it.
-Recorded in `book9_outline.md`, *The Opening*.
+Recorded in `book9_outline.md`, *The Strike on the Ivory Tower*.
 
 **Draskin's stack is proposed, not ruled**: Merchant → Spirited Competitor → Founder → Engineer → Truth Seeker →
 Creator → Caretaker, checked against B3 ch12. Physical presence unset.
@@ -3464,6 +3464,17 @@ won; Belus's fate.
 
 **Flagged, not changed:** the series outline says Book 9 *does not hand the camera back to the Valanars*, which this
 coda qualifies; and Irene's and Elara's sheets, which were updated the same day.
+
+### The failed vote is on the page — Book 9 opens with it, author's ruling, 2026-12-04
+
+**The no-confidence vote against Draskin is too important not to show**, so it moved out of `Offstage/` into
+`Book 9 - Fair Game/book9_outline.md` as *The Opening: The Vote*, and the Offstage file was deleted, the same move the
+strike made on 2026-11-21. The strike's section is now *The Strike on the Ivory Tower*. **The account is unchanged**:
+Belus proposes, five Towers sponsor, Sapphire's Provost is away, Amethyst recuses and supplies the quorum, Onyx stays
+away, four to none, the motion fails and the two-year bar starts. The scene is Belus's; Balisha's reaction is recorded
+there as off his page. **Open, in the Book 9 outline:** where the book opens, and **why Sapphire's Provost is away** when
+the Globehall is in the capital (rule 1). Links repointed in the Book 8 outline, the Belus and Draskin sheets, *The
+Government of Uratha*, the Story Timeline and this file.
 
 ### Information is instant, people aren't — no portals or teleportation, author's ruling, 2026-12-04
 
