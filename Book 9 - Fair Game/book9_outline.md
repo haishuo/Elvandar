@@ -40,8 +40,8 @@ vote is too important to the book not to be shown on the page. The strike made t
 Scholar-King rests on three grounds *(author's ruling, 2026-12-04)*: **involvement in the Globehall's use and
 concealment; the false imprisonment of the Empress of Balisha and her Emperor Consort; and closing the Ivory Tower to
 every inquiry about them, the Council's included, without a Council decree.** The third is the grey one: nothing in the
-constitution expressly permits or forbids it, and whether that charge could stick is a real legal question. *(Book 8's
-outline does not yet record the closure; it belongs to the Book 8 progression still under review.)* His immunity from prosecution for conduct under claimed official authority means that while he holds
+constitution expressly permits or forbids it, and whether that charge could stick is a real legal question. *(Book 8: `book8_outline.md`,
+*The Closure*.)* His immunity from prosecution for conduct under claimed official authority means that while he holds
 office he cannot be tried in a Urathan court ([The Government of Uratha](../Places/Uratha/The%20Government%20of%20Uratha.md#criminal-immunity-while-in-office)).
 
 **Responsibility is uneven.** Ivory is deeply implicated, with Draskin at the center. Amethyst is heavily implicated by
