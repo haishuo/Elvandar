@@ -116,7 +116,17 @@ The Warrens descent gives Kai his most operationally complex work to date. The i
 
 Kai handles logistics for Tiberian's column when it rides out to engage Kalden's mercenary force. The Tiger Prince commands; the Iron Boar runs the supply lines, the rear guard, the lines of communication that connect the column to Melina's central command in Kaha'an. This is exactly the work Kai has spent his life preparing to do, and it is exactly the work Tiberian could not do himself — Tiberian's mind does not stay in logistics for long; Kai's mind is at home there.
 
-The Book 7 outline does not specify Kai's fate during the engagement. What is clear is that his role is *the role that makes the campaign work* — the steady operational presence that lets the Tiger Prince's charge land on infrastructure rather than vacuum.
+The Book 7 outline does not detail Kai's part in the engagement. **He survives it**: he is in Book 8. What is clear is that his role is *the role that makes the campaign work* — the steady operational presence that lets the Tiger Prince's charge land on infrastructure rather than vacuum.
+
+### Book 8: Shattered Mirror
+
+*(Author's ruling, 2026-12-04. Placement: `Book 8 - Shattered Mirror/book8_outline.md`, *The Rescue*.)* **He goes to
+Uratha with Tiberian.** He is to Tiberian what Nessa is to Melina, and there was never a version of the rescue in which
+he stays home. **His part is the operation's machinery**: getting about twenty of Tiberian's household guard into a
+foreign capital in twos and threes without anyone counting them, keeping them housed and fed, and holding the way back
+out. It is the Book 7 work in the most hostile setting he has had, and it is his greatest fear answered the only way he
+knows: he is there. **Do not re-run his Silaris line** (*let me make sure we don't burn the wrong half*); Book 5 spent
+it.
 
 ---
 

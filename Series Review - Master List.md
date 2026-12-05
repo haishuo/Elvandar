@@ -3507,7 +3507,7 @@ broadcast goes silent out of Ivory. **The cover story is improvised** at the fir
 always reported speech, never her hand; **the closure is where the patching runs out**: the Ivory Tower refuses every
 inquiry about them, grey, with the Council still sitting weekly; **no motion and no vote in Book 8**. **Governance**: a
 commission to Tiberian, war, treaty and the Crown reserved; the Hauren lever; *"My mother."* **Corran Wyle**, honest and
-managed. **The rescue**: about twenty of Tiberian's household guard plus Kess; the withdrawal-to-the-country cover; Melina deputed to hold the chair (Irene's
+managed. **The rescue**: about twenty of Tiberian's household guard plus Kess and Kai (Kai's Book 7 survival is settled by this); the withdrawal-to-the-country cover; Melina deputed to hold the chair (Irene's
 deputation, ruled the same morning, was withdrawn: the author found Melina does not have to go); Onyx first, then the parents turn it back through the passage to the Globehall,
 guarded by the classified Ilhamori unit; Draskin absent. Lie-detection, mind-reading and portals, all struck the same
 day, are why none of this can be shortcut.
