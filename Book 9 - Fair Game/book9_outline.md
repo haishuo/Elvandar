@@ -427,6 +427,10 @@ is pronounce-then-remit rather than a lighter sentence, which would put a lighte
 comparison: the submariner who breaks orders to save the boat and says* bust me on the surface. *Belus did the thing
 and came up to be busted; the court busts him, then lets him go.)*
 
+**This is Sapphire being what it is for.** Its law is supposed to mean justice, not the letter for its own sake
+(`Places/Uratha/Uratha_ The Land of Scholars.md`, *The Sapphire Tower*): the conviction is the law, the remission is
+the justice, and a merely lawful-neutral court would have stopped at the first half.
+
 **Stating both halves is the court doing its job, not the book stating its theme.** The judgment may say in a
 court's words that the act is unlawful whatever its outcome and that the remission is personal and sets no
 precedent. It does not reach past that: no reflection on what the war meant, and nobody draws the comparison with

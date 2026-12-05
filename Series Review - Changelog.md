@@ -12823,3 +12823,7 @@ On the author's ruling, `book9_outline.md`, *The Judgment of Kandor Belus*: new 
 ### 2026-12-04 - The judgment is jurisprudence
 
 On the author's ruling, `book9_outline.md`, *The Judgment of Kandor Belus*: *Why the court does both* rewritten as jurisprudence, not only drama. Belus's war is also what put Draskin before the court; the court cannot reward him without rewarding the act, so it punishes the act and rewards the later acts and they cancel; **both halves are stated outright and recorded**: the forcible removal was illegal, and the remission is extended to Belus specifically, with no promise to a future War Provost; Sapphire records everything, so the record is the precedent. The constraint on the verdict now allows the court to state both halves.
+
+### 2026-12-04 - Sapphire's law means justice
+
+On the author's ruling, `Places/Uratha/Uratha_ The Land of Scholars.md`, *The Sapphire Tower*: new paragraph. Its law is supposed to mean justice; it is not lawful neutral. The administrators' habit of not asking and the courts' purpose sit side by side, and the books use both (Corran Wyle in Book 8, the Belus judgment in Book 9). `book9_outline.md`, *The Judgment of Kandor Belus*: a paragraph tying the conviction to the law and the remission to the justice.

@@ -113,6 +113,8 @@ Blue for clarity, precision, and the cold light of documentation. The Sapphire T
 
 The Sapphire Tower is the kingdom's bureaucracy elevated to a scholarly discipline. Its graduates staff the administrative organs of every department. They are thorough, procedurally meticulous, and extremely good at knowing exactly which question not to ask. The official history of Uratha is a Sapphire Tower product, which tells you something about the official history of Uratha.
 
+**Its law is supposed to mean justice.** *(Author's ruling, 2026-12-04.)* Sapphire is not the Tower of rules for their own sake. Law sits in its portfolio beside history and literature because the law exists to serve justice, and a Sapphire magistrate who applied the letter to an unjust end would be failing the discipline, not practising it. **In D&D terms it is not lawful neutral.** The habit of not asking described above is what its administrators learn in other departments' service; its courts are where the purpose lives. The two sit side by side in the Tower, and the books use both: Corran Wyle's training breaking against a wall in Book 8, and the judgment of Kandor Belus in Book 9, where the court convicts the act and remits the man because justice requires both.
+
 Prestige: high, in a slightly fusty way. Other towers respect the Sapphire scholars the way you respect a well-organized filing system — acknowledging its necessity while finding it slightly dull.
 
 ### The Ruby Tower
