@@ -3497,6 +3497,14 @@ Magi-Tech.md`, which arrived whole in a 2026-05-12 worldbuilding drop (commit `4
 message) and was never cited by any chapter, draft or sheet. **No magic in Elvandar detects a lie.** Finding one is
 work: records, comparison, pressure, a Kaleidoscope.
 
+### Tiberian's household guard is several hundred — author's ruling, 2026-12-04
+
+**Several hundred men sworn to the Crown Prince personally**, from which he picks whom he takes. "Small by
+definition" stands: small against an army, the Thermopylae framing Book 5's Silaris deployment is built on. Written
+into `book5_outline.md` (*How he legally leaves*) and `People/Tiberian Valanar.md`. Book 8 relies on it: he takes
+about twenty to Uratha, and the rest staying home is part of the absence cover (still in review, not yet in the Book 8
+outline).
+
 ### The Globehall was built by a faction, not the Council — author's ruling, 2026-12-04
 
 **Two secrets, two circles.** *The Crown's silence* is every Provost's secret, and the Council's panic at it was

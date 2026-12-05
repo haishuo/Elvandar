@@ -12764,3 +12764,7 @@ On the author's ruling, `Book 8 - Shattered Mirror/book8_outline.md` no longer h
 
 On the author's ruling, struck the two lie-detection clauses from `Places/Gunastran/Gunastran_ The Land of Magi-Tech.md` (*The Technical Bureaucracy*): efficiency evaluations are no longer "conducted with truth-detecting charms", and arbitration engineers no longer use "magical verification tools". Origin traced: the file arrived whole on 2026-05-12 in commit `4a1fe68`, a bulk worldbuilding drop under a Vartonne commit message, and nothing in the books cited either clause. No other lie-detection magic exists in the repository. The master list's open item becomes a ruling.
 
+### 2026-12-04 - Tiberian's household guard sized
+
+On the author's ruling, Tiberian's household guard is several hundred men sworn to him personally, from which he picks whom he takes. Added to `Book 5 - Walled Garden/book5_outline.md` (*How he legally leaves*, keeping "small by definition and by design") and to the Book 5 force paragraph in `People/Tiberian Valanar.md`. Master list ruling added. Book 8's use of it (about twenty for Uratha, the rest at home as part of the absence cover) is still in review and not yet in the Book 8 outline.
+

@@ -124,7 +124,7 @@ Against his parents' initial wishes, Tiberian leads a small force to Silaris. Th
 
 **The force is lawfully his, in two parts, and neither part is the imperial army.**
 
-- **His household guard.** The Crown Prince's own retinue, sworn to him personally, small by definition and by design. Deploying it commits nothing of the crown's. This is the load-bearing half: it is the reason there is no charge to bring.
+- **His household guard.** The Crown Prince's own retinue, sworn to him personally, small by definition and by design: **several hundred men** *(author's ruling, 2026-12-04)*, a prince's company rather than an army, from which he picks whom he takes. Deploying it commits nothing of the crown's. This is the load-bearing half: it is the reason there is no charge to bring.
 - **The Iron contingent, raised through Kai, as volunteers under private arrangement.** Iron has kept its own armed security since Book 1 and its own supplier houses; those men are not the crown's to withhold either. **What must not happen is Sa Ko Ren committing her cartel** — a cartel head arming the heir against the Empress's declared position is the Coterie's ghost walking, and it is a far larger event than this book wants. It is Kai's family connection into Iron territory doing the work, and the men come because Kai asks and because Tiberian is who he is.
 
 **So the deployment is lawful in the letter and unmistakably a defiance in the spirit**, and that is exactly the register a first independent action should sit in. Elara's bar was real; Tiberian did not break it; he went around it with things that were never covered by it.
