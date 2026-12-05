@@ -296,7 +296,8 @@ own sake. Never write the handover as easy, and never let anyone, including her,
 **The handover is her second restraint in Book 9, not her first.** *(Author's ruling, 2026-12-04; account in
 [The Letter from the War Provost](../Offstage/The%20Letter%20from%20the%20War%20Provost.md).)* When Belus writes
 begging Balisha not to invade, she wants the war more than Tiberian does, and she decides against it: she leaves the
-man who imprisoned her in office and unsays her own *Uratha burns*. **She does not answer the letter**, because a
+man who imprisoned her in office and unsays her own *Uratha burns*. **Uratha burns anyway**, in its own civil war
+and by no Balishan hand; her line comes true in a way she did not mean, and nobody points at it. **She does not answer the letter**, because a
 reply would put the puppet charge in his hand as well as hers. Off the page, always.
 
 ---

@@ -12847,3 +12847,7 @@ On the author's ruling, `book9_outline.md`, *Balisha*: the twins'-argument parag
 ### 2026-12-04 - Offstage: The Letter from the War Provost
 
 On the author's ruling, new `Offstage/The Letter from the War Provost.md`: the Kaha'an end of Belus's letter, never on the page. Tiberian presses for war and Elara wants it more; the letter comes through the Orb Weaver, so Melina has it first; Elara reads its cost as its proof, decides against invasion (leaving Draskin in office, unsaying *Uratha burns*), and does not answer, so Belus's not knowing is her choice; Melina reads it to Tiberian, who sees the logic; the first of Elara's two Book 9 restraints. Listed in `Offstage/README.md`. `book9_outline.md`, *The Letter*: the off-page paragraph now points at it and the Elara open note is closed. Pointers in the Elara (new paragraph), Tiberian, Melina and Belus sheets; Master List updated.
+
+### 2026-12-04 - Uratha burns anyway
+
+On the author's ruling, `Offstage/The Letter from the War Provost.md`: Elara keeps Balisha from setting the fire, not Uratha from burning; Uratha burns anyway in its civil war, by no Balishan hand, so her *you've just guaranteed Uratha burns* comes true in a way she did not mean. Unpointed. `People/Elara Valanar.md` follows.

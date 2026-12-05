@@ -34,8 +34,12 @@ war that reaches her, and it comes from the man fighting it. **She reads what it
 commander refusing the quickest way to win, and putting the puppet charge in his own hand to do it.
 
 **Balisha does not invade.** It costs her twice. She leaves the man who imprisoned her in office, through a war she
-could have ended, on a stranger's word about his own country. And she unsays her own threat: the woman who promised
-the Provosts that Uratha would burn is the one who keeps it from burning.
+could have ended, on a stranger's word about his own country. And she unsays her own threat: the woman who promised the Provosts that Uratha would burn is the one who keeps
+Balisha from setting the fire.
+
+**Uratha burns anyway.** *(Author's ruling, 2026-12-04.)* The civil war costs thousands of lives, and not one of
+them by her hand or her son's. Her line was true in a way she did not mean: the Provosts did guarantee it, by what
+they did, and the burning came from inside. **Nobody points at it**, in Kaha'an or on the page; it is the reader's.
 
 **She does not answer him.** Any reply would put the puppet charge in both their hands if the Ilhamori ever read it,
 and she knows what writing the first letter cost him. So **his never learning whether it arrived is her choice, not
