@@ -395,7 +395,7 @@ The author's sketch, exploratory and not final prose:
 > Provost. Your actions constituted a grave breach of the laws and constitutional order of Uratha. / Neither your
 > objections to the conduct of the former Scholar-King nor the subsequent outcome of the conflict absolves you of
 > responsibility for that decision. / It is therefore the judgment of the Sapphire Tower that you be stripped of
-> your title as Provost of the Ruby Tower and sentenced to no less than forty years of incarceration."* / Belus
+> your title as Provost of the Ruby Tower and sentenced to forty years of incarceration."* / Belus
 > nodded. / He had known what he was doing when he gave the order. He had known what it might cost him. / He had
 > nothing to say. / *"However, this court also recognizes your subsequent service to the people of Uratha, your
 > instrumental role in the restoration of its constitutional government, and your voluntary submission to the
@@ -449,8 +449,7 @@ Draskin.
   Do not write past it.
 
 **Belus is 52 at the end of the book** *(author's ruling, 2026-12-04)*, so forty years runs to 92: the rest of his
-life, and the nod means it. **Still to fix in the sketch:** *no less than
-forty years* reads as a statute's minimum, where a court passing sentence would say *forty years*.
+life, and the nod means it.
 
 ---
 

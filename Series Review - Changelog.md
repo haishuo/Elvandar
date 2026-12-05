@@ -12835,3 +12835,7 @@ On the author's instruction, after a proposed eighth Tower of law was weighed an
 ### 2026-12-04 - Belus's age
 
 On the author's ruling, Kandor Belus is 52 at the end of Book 9, so the forty years he accepts is the rest of his life. Recorded in `People/Kandor Belus.md`, *Physical Presence*; the owed item cleared in `book9_outline.md`, *The Judgment of Kandor Belus*, and in the Master List.
+
+### 2026-12-04 - Forty years
+
+On the author's instruction, the judgment sketch in `book9_outline.md` now reads *sentenced to forty years of incarceration* (was *no less than forty years*); the flag on it is removed.
