@@ -46,11 +46,11 @@ Day-to-day governance occurs through a vast bureaucratic system:
 
 - Organized by technical specialty rather than geographic jurisdiction  
 - Positions earned through demonstrated technical knowledge and magical aptitude  
-- Regular efficiency evaluations determine advancement or demotion, conducted with truth-detecting charms  
+- Regular efficiency evaluations determine advancement or demotion  
 - Decision-making follows standardized protocols developed by the councils and recorded in self-updating manuals  
 - Governance viewed as engineering problem rather than political exercise  
 - Local implementation coordinated through Production Nodes in each district, connected by courier and signal networks  
-- Dispute resolution handled by specialized arbitration engineers using magical verification tools  
+- Dispute resolution handled by specialized arbitration engineers  
 - All governance processes documented in technical manuals subject to regular revision, bound in covers that cannot be opened without proper authorization
 
 This system prizes consistency and predictability, with governance treated as another industrial process to be optimized rather than a separate sphere of human activity. The intricate bureaucracy functions with mechanical precision, aided by organizational magic that would impress even Urathan theorists.

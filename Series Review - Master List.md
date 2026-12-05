@@ -3491,9 +3491,11 @@ the only instant line**, and before it word moved at a rider's speed (Books 3 an
 arcane communication networks.** Hauren's own scrying (its Observatory and the dead scrying pools in `Hauren_ Physical
 Layout and Geography.md`) is Hauren technology and was left standing.
 
-**Open, not ruled:** Gunastran's *truth-detecting charms* and *magical verification tools*
-(`Gunastran_ The Land of Magi-Tech.md`) belong to the same family as mind-reading. They are untouched pending the
-author.
+**Gunastran's *truth-detecting charms* and *magical verification tools* are struck too** *(author's ruling,
+2026-12-04)*, as the same family as mind-reading. Both were bullet-list clauses in `Gunastran_ The Land of
+Magi-Tech.md`, which arrived whole in a 2026-05-12 worldbuilding drop (commit `4a1fe68`, filed under a Vartonne
+message) and was never cited by any chapter, draft or sheet. **No magic in Elvandar detects a lie.** Finding one is
+work: records, comparison, pressure, a Kaleidoscope.
 
 ### The Globehall was built by a faction, not the Council — author's ruling, 2026-12-04
 
