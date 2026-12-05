@@ -12,6 +12,96 @@ than as stupidity. It is also where the last entry in his ledger lives; see `Peo
 
 ---
 
+## The scene
+
+*(Added 2026-12-04 under `Offstage/README.md`'s* Form*. The analysis that follows it is binding guidance and
+stays.)*
+
+The Amber Palace could no longer be heated past the second floor, so Kalden received him in the small library,
+where the fire still drew and the shelves had been sold.
+
+Rosik Kemvimore was older than Kalden had pictured him, and thinner. He sat when he was asked to and not before, and he did not
+look at the empty shelves, which Kalden noticed and approved of. A man who had lost a city knew better than to
+take an inventory of another man's house.
+
+Salvian brought the wine. Two glasses. Rosik did not touch his.
+
+"You came a long way to sit by my fire," Kalden said.
+
+"I came to make you a proposal. I'll be brief with it." Rosik folded his hands. "I have insider knowledge of
+Kaha'an."
+
+He let that sit. Kalden let it sit too, because a prince did not leap at things, but he felt it go into him like
+warmth. *Insider knowledge.* Twenty years he had been looking at that city from the outside: its walls, its
+gates, its reports, its maps drawn by men who had never been inside the palace. And here was a man who had run
+half of it.
+
+"Go on."
+
+"You have attempted this before," Rosik said, "and you are one of the very few with the boldness to."
+
+Kalden turned the glass in his hand. Most men, when they mentioned the war, did it carefully, as though it were an
+illness in the family. Rosik said it the way one officer mentions another's old campaign. As a fact. As a thing
+that had happened to a man worth its happening to.
+
+"I was betrayed in that war," Kalden said. "The Compact left me in front of those walls."
+
+Rosik said nothing. It was not disagreement. It had the feel of a man declining to quarrel with what was already
+known.
+
+"With your forces and my knowledge," Rosik said, "Kaha'an falls, and Xion answers for it." A pause, small and
+exact. "We both of us hate him."
+
+There it was. Kalden put the glass down because his hand wanted to do something else with it.
+
+The healer. The *nobody*. The back-room dispenser of poultices who had walked into a palace and been handed an
+empress and an army and a continent, while Kalden, who had been bred and trained and had waited, was left to stand
+outside the wall. He had said the man's name aloud in this room perhaps a thousand times. He had never once said it
+to anyone who had known him.
+
+"His father," Kalden said, and laughed, once. "His own father."
+
+"Yes."
+
+He could see it. He did not have to be shown it; he had been building it for twenty years in front of the glass in
+his dressing room. The gates, opened from inside by men who knew which gates. The palace corridors that Rosik knew
+as well as his own hand. The Emperor-Consort brought out in front of the city that had been told he was its savior.
+He began to say some of it, the gate on the river side, the timing, how long the Arol Batae could hold a palace
+whose rotations were known, and Rosik listened with his hands folded and did not correct a word of it. When
+Kalden stopped, Rosik asked only:
+
+"How many men can you field?"
+
+That was confidence. A man who doubted the plan would have argued the plan.
+
+Kalden told him. The number was smaller than he wanted it to be, and he heard it come out of his own mouth
+smaller still.
+
+"If the funds are the difficulty," Rosik said, "surely a man of your stature is not stopped by anything so
+pedestrian."
+
+The fire popped. Salvian, at the sideboard, was very still.
+
+Kalden looked at the shelves that had held his grandfather's books, and at the window, past which lay the hills
+and the northern mines and the Amber Palace itself, all the things that were still his because he had not yet
+been forced to decide what they were for.
+
+*Pedestrian.* Yes. There was no answer to that which was not an admission. A smaller man counted his coins. A
+prince who had once stood at the walls of Kaha'an did not tell the man who could open them that he could not afford
+the door.
+
+"The principality has assets," Kalden said slowly. "The mines. The estates in the north. The palace itself, if it
+came to that. Credit can be raised against all of them."
+
+He heard his own voice making the case, and it sounded right. It sounded like a man who had finally stopped
+waiting.
+
+Rosik inclined his head a fraction. It was not agreement. It was the next page.
+
+"What are the northern mines carrying at present?" he said. "Exactly."
+
+---
+
 ## What Rosik proposed
 
 Four claims, made to a man drinking in a palace he could no longer heat properly. **Every one of them is

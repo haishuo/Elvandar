@@ -3,59 +3,110 @@
 **When:** Between Book 6 and Book 7, during the population of the Green Cities.
 **Who:** Tiberian Valanar, Kess Ashwood, Melina Valanar, the last of the Slavers.
 
-The relocation was underway and going well, which is what made it dangerous. Sixty thousand people were
-being moved out of the failing tunnels into cities built on reclaimed desert, and the men who had run the
-Warrens under Ronas Dermir were watching the one asset they had ever possessed — a captive population, and
-a monopoly on what that population needed to live — being carried off in wagons a district at a time.
-What was left of the Slavers made one last grab at the power they had lost when Ronas went down.
+*(Rewritten as account and scene, 2026-12-04, under `Offstage/README.md`'s* Form*. The notes below the scene are
+guidance and stay binding.)*
 
-They used the Crown Prince's own habit against him. Tiberian inspected the construction personally, and
-made a point of being seen doing it: walking the sites, in front of the people being rehoused, in the open,
-often. It was not vanity. He believed the people being moved should be able to look at the man moving them.
+## What happened
 
-Kess Ashwood was not there. She still went off for stretches, to wherever it was she went, and Tiberian
-still never asked and never sent anyone after her. He was simply certain she would come back.
+The relocation was underway and going well, which is what made it dangerous. Sixty thousand people were being
+moved out of the failing tunnels into cities built on reclaimed desert, and the men who had run the Warrens under
+Ronas Dermir were watching the one asset they had ever possessed, a captive population and a monopoly on what it
+needed to live, carried off in wagons a district at a time. What was left of the Slavers made one last grab at the
+power they had lost when Ronas went down.
 
-They took him in a tight space, which was the only sort of ground on which it could have worked. He fought.
-It did not matter.
+They used the Crown Prince's own habit against him. Tiberian inspected the construction personally and made a
+point of being seen doing it, in the open, in front of the people being rehoused. He believed they should be able to
+look at the man moving them. They took him in a tight space, the only sort of ground on which it could have worked.
+He fought, and it did not matter. The demand was the Slavers restored to what they had been, in exchange for the
+prince.
 
-The demand was the Slavers restored to what they had been, in exchange for the prince.
+Kess Ashwood was away on one of her absences. She still went off for stretches, and Tiberian still never asked
+where and never sent anyone after her.
 
-**Kess came back, found him gone, and left again inside the hour.** She told nobody where she was going,
-because she never did. **She was gone before the crown had finished drafting its answer**, which is worth
-being precise about: she did not hear the offer Melina eventually made — *return him unharmed and you will
-be imprisoned rather than executed* — and she was not defying it. She was simply not there for it, and had
-never been a party to anything the crown promised on its own behalf.
+## The scene
 
-**A number of people concluded she had run for good.** It was the obvious reading. It was the reading her
-entire manner had invited for two years, and it was the one thing everybody knew about her: that she stayed
-only as long as she chose to, and that she had never once said she would stay longer. **The single person
-who would not have believed it was the man in the cellar**, and he was in no position to say so.
+The palace was the wrong loudness.
 
-She had his scent. The Green Cities were half-built — raw structures, unfamiliar ground, no settled patterns
-of movement, and a great deal of dark. It is difficult to think of terrain that suits a timber wolf better
-or a group of surface criminals worse.
+Kess knew it from the gate. Not more noise; different noise. Clerks walking fast in corridors where clerks walked
+slow. Two guards on a door that had one. A smell of lamp oil burned all night, and under it, everywhere she went,
+the smell of people who had not slept and were trying not to look it.
 
-**She did not go out of her way to kill any of them. She did not go out of her way not to.** The distinction
-mattered to nobody present. If any of them tried to hold the crown's terms up in front of her — and it is
-not certain anyone had the time — the answer available to her was five words long: *do I look royal to you?*
+His scent was in the east corridor, where it always was. It was two days old.
 
-**The crown was still negotiating when it was already over.**
+She did not ask anyone what had happened. She walked until she heard it. A room off the council wing, the door
+half open, men's voices and a woman's over them, and the word *terms*, and the word *prince*, and a man saying
+that the Green Cities site office had been empty when the guard got there, and somebody asking whether that was the
+third site or the fourth.
 
-**What it did to Kess is the reason this entry exists, and it is not the rescue.** Somewhere in the going
-— and she would not be able to say when — she worked out two things in an order that mattered. The first
-was that she could leave. Right then, with him in somebody's cellar, she could have turned around and gone,
-and he could not have stopped her and would not have tried. The second was that **this had been true every
-single day since he cut her out of the pit.** Nobody had ever contested it. The freedom she had been
-holding in reserve, the thing the distance was for, had never once been under threat.
+The fourth. She knew that one. Half a quarter of walls with no roofs, and the cellars dug before anything above
+them.
 
-And the day it finally cost something was a day she had not been there. On a watch nobody had ever assigned
-her, that she had never agreed to keep, and that she was therefore the only person who could be held to.
-
-She decided it would not happen again — and had already acted on it before she finished having the thought,
-which is the correct order for her and should stay that way.
+Nobody in the room looked up. She was gone before the woman's voice finished the sentence it was on.
 
 ---
+
+The Green Cities at night were the best ground she had ever been given.
+
+Raw stone, raw timber, lime still wet in the joints. No paths worn in yet, no streets that went where streets were
+meant to go, nothing a man could have learned well enough to hide in. A man had to walk it the way it was. A man
+left himself on every wall he touched.
+
+His was on the site-office doorframe, high, where a shoulder had hit it hard. Blood under it, not much. Then
+four others, and they had been carrying him, because his scent stopped at the doorframe and went on at the height
+of a load.
+
+She followed it through a street that was only footings. Across a yard where they had set him down and argued.
+Into a row of shells with the cellars already cut under them, and the trail went down into one of those, and
+something in her that was not thinking stopped her on the lip of it, in the dark.
+
+*You could go.*
+
+It arrived whole, the way the important ones did. Nobody knew she was here. Nobody would come after her if she
+turned round. He was in a hole in the ground, and he could not stop her, and he would not have tried. He had not
+tried once. She could walk out of these unfinished streets and into the desert and be nobody's by morning.
+
+And then the second thing, under the first, the one that made her hands go cold.
+
+It had been true the whole time. Every day since he cut the pit open and told her she was free and to go. She had
+kept her distance like a door she might need, and nobody had ever tried to shut it. He had never asked where she
+went. He had never once asked her to stay. The thing she had been guarding had never been under any threat at
+all.
+
+And the one day it had cost anything, she had not been there. On a watch nobody had set her. That she had never
+agreed to keep.
+
+She was already on the cellar stairs. She had decided on the second step and noticed on the fourth.
+
+---
+
+There were five of them, and a lamp, and the first one turned round with his hand going to his belt and his mouth
+going to something about the crown's word, about terms, about what the princess had promised.
+
+"Do I look royal to you?"
+
+She did not go out of her way to kill any of them. She did not go out of her way not to. It did not take long, and
+she did not count, and whether any of them got up again afterward was a matter for them.
+
+He was in the back room, on the floor, tied to a post with somebody's belt. One eye closed. He had been working at
+the knot with two fingers and had got it about a quarter of the way.
+
+He looked at her. He looked past her at the doorway, and at what was beyond it, and at her hands.
+
+He did not ask where she had been. He did not ask how she had found him, or what had happened in the other room.
+He held his wrists up so she could reach the belt.
+
+She cut it. He got up on the second try, and she put his arm over her shoulder without asking either, and they
+went up the stairs together into the dark.
+
+---
+
+## Notes
+
+**The crown was still negotiating when it was already over.** Kess was gone before it had finished drafting its
+answer, so she never heard the offer Melina made, *return him unharmed and you will be imprisoned rather than
+executed*, and was not defying it. She had never been a party to anything the crown promised on its own behalf.
+**A number of people concluded she had run for good**, the obvious reading of her whole manner; the one person who
+would not have believed it was the man in the cellar.
 
 **On what this is not.** It is not gratitude and it must never be written as gratitude. She is not rescued
 into loyalty — she was rescued twice already and it produced a woman who ran and then shadowed. **She is

@@ -103,52 +103,108 @@ noticed her, because she never came looking for him.
 
 ## The harbor
 
+*(Rewritten as scene, 2026-12-04, under `Offstage/README.md`'s* Form*, as are* The dinner *and* The price*.)*
+
 By the thirteenth ball he needed an evening off. A berth on the Maulom quay, below Vessel Street, was still
-reserved for military use and could be returned to civilian traffic. It was a real matter, and it did not
-need the crown prince: Kai, a junior officer or the harbor office could have settled it. Tiberian presented
-it as though it did, and his mother, who knew perfectly well what it was, let him go. He had earned one
-evening. **He was not looking for anyone. He was getting away from looking.**
+reserved for military use and could be returned to civilian traffic. It was a real matter, and it did not need the
+crown prince: Kai, a junior officer or the harbor office could have settled it. Tiberian presented it as though it
+did, and his mother, who knew perfectly well what it was, let him go. **He was not looking for anyone. He was
+getting away from looking.**
 
-Irene was there about a delayed cargo from Port Valen. She had a buyer for part of the lot and could have carts there that afternoon. She offered the
-seller less than he wanted and showed him what he would save by getting the goods out of the warehouse
-before he owed another day's storage. Tiberian was there long enough to hear him take the offer.
+---
 
-He noticed first that she was beautiful, which by then did not distinguish her from anybody. What held him
-was the rest. She was quick and clever and plainly good at this, she had seen the seller's problem before the
-seller had, and she was enjoying herself. **She had no reason to perform anything for him.** She was doing
-business, and he was seeing who she was without a ballroom in the way.
+The berth was exactly as dull as he had hoped. Tiberian read the harbor office's note twice, agreed with it, and
+was looking for a reason not to go back up the hill yet when he heard a woman at the next warehouse door say, "No.
+Listen to the number again."
 
-Irene knew who he was. Everybody on the quay did. She nodded to him and went back to her carts. **He did not
-know who she was**: not her name, not her house or whether she had one, not where she lived or whether she
-was married. He did not remember her from the balls; she had never come near him there.
+She was perhaps his age, in a plain dark coat with the cuffs turned back for work, standing with a ledger open on
+one arm in front of a merchant who looked as though he had been losing for some time.
+
+"Port Valen," she said. "Delayed nine days. You've paid storage on every one of them, and you'll pay it again
+tonight, and tomorrow night, until somebody takes the lot off your hands. I have a buyer for half of it and carts
+here this afternoon. That's my offer."
+
+"It's less than it's worth."
+
+"It's less than it was worth nine days ago." She turned the ledger round so he could see the column. "This is what
+you'll owe the warehouse by the end of the month if you wait for a better one. I've done the sum for you. You're
+welcome to check it."
+
+He checked it. Tiberian watched him check it, watched his face go through the sum and arrive where she had
+already been standing, and found that he had stopped pretending to read the harbor note.
+
+"Fine," the merchant said. "Fine. This afternoon."
+
+"This afternoon," she agreed, and wrote something in the ledger, and smiled at it. Not at the merchant, not at
+anyone. At the page. She had seen the man's problem before the man had, and she had enjoyed solving it, and she was
+not performing any of it for anybody.
+
+She was beautiful, and by then that did not distinguish her from anyone; he had danced with beautiful for twelve
+evenings running. It was the rest of it that held him.
+
+She looked up and saw him. Everybody on the quay knew who he was, and plainly so did she. She nodded to him,
+civil and brief, the way one nods to a man one has no business with, and went back to her carts.
+
+He did not know her name. He did not know her house, or whether she had one, or where she lived, or whether she was
+married. He stood on the quay with a note about a berth in his hand and realized he would have to come back.
+
+---
 
 **He went back.** The berth was the only place he had ever seen her, so he found more reasons to inspect it.
-Sometimes she was there and sometimes she was not. The man who had led soldiers through a war could not make
-himself walk up to her, because for the first time he cared what the answer would be. He looked at papers he
-had no need to look at, and left. The quay noticed.
+Sometimes she was there and sometimes she was not. The man who had led soldiers through a war could not make himself
+walk up to her, because for the first time he cared what the answer would be. He looked at papers he had no need to
+look at, and left. The quay noticed.
 
-**The dockmaster took pity on him.** He had worked out which berth the prince kept inspecting, and for whom.
-One morning he told Tiberian that Lady Umberlow was not in today, and discovered that the prince did not
-know her name. He gave it to him and told him she came down on market days, so he might come back in two
-days and perhaps try speaking to her. **He gave the name and nothing else.** Tiberian still did not know she
-was a baron's daughter.
+On the fifth or sixth morning the dockmaster came out of his office and stood beside him for a while, looking at
+the same empty stretch of stone.
+
+"Lady Umberlow's not in today, Highness."
+
+Tiberian kept looking at the stone. "Who?"
+
+The dockmaster looked at him for a long moment, and the prince understood that he had just told the whole Maulom
+quay something.
+
+"Lady Umberlow," the dockmaster said. "Comes down on market days. That's two days from now. You might try
+speaking to her." He went back into his office. **He gave the name and nothing else.**
 
 ## The dinner
 
-That evening, at a family dinner with his parents, Melina and Nessa, Tiberian raised a woman of his own
-accord for the first time, while trying very hard to seem not to. He asked his father, as though idly,
-whether he had heard of House Umberlow. Xion had: an old banking house, much reduced since the Rending.
-Tiberian learned at the table that the house was baronial, and his questions moved from the house to the
-baron's children and then to whether the baron's daughter was seeing anyone. Elara, who had sat through
-twelve balls' worth of *no, Mother*, put it together aloud. Nessa, who had known for some time whom he kept
-going down to the harbor to look at, supplied the berth. He protested that he had not properly met her,
-which was true and did not help. Melina watched and ate her dinner.
+The family ate together that night: his parents, Melina, Nessa. Tiberian let the soup go round and the talk go
+twice round the table before he said, as idly as he could manage, "Father, have you heard of House Umberlow?"
+
+His father looked up. "The Umberlows? An old banking house. The richest in the city, once. The Paper Lords.
+They lost nearly everything in the Rending." He went back to his bread. "Baronial now, I think."
+
+"Baronial," Tiberian said. "Right." He ate something. "Does the baron have children?"
+
+"A daughter, I believe," said his father, who was beginning to listen to the question rather than answer it.
+"Why?"
+
+"No reason. And is she, do you know, is the baron's daughter seeing anyone, or—"
+
+"Tiberian," said his mother.
+
+"Mother."
+
+"Twelve balls," Elara said. "Twelve. *No, Mother. Fine, Mother. Not particularly, Mother.* And now you want to
+know whether a baron's daughter is seeing anyone."
+
+"I'm asking about a bank."
+
+"She's at the Maulom quay," Nessa said, to her plate. "The berth below Vessel Street. On market days."
+
+He turned and stared at her. Nessa buttered a piece of bread with great care.
+
+"I haven't properly met her," Tiberian said, which was true and did not help at all.
+
+His mother had both hands over her mouth. His father had given up on the bread. Melina, alone at the table, went
+on eating her dinner, and watched him, and said nothing whatsoever.
 
 **His parents were delighted, and nothing more yet.** They did not know Irene, and nobody treated her as a
-daughter-in-law. What mattered was that their son had finally found someone he wanted to know.
-
-**Melina knew too, and said nothing.** Whom her brother married was his business. She would have stepped in
-for a real danger, and a baron's daughter with a business of her own was not one.
+daughter-in-law. What mattered was that their son had finally found someone he wanted to know. **Melina knew too,
+and said nothing.** Whom her brother married was his business. She would have stepped in for a real danger, and a
+baron's daughter with a business of her own was not one.
 
 ## Courting her
 
@@ -164,20 +220,47 @@ have to sell.
 
 ## The price
 
-Early in the courtship Irene complained to Tiberian in private about a price she had been quoted by a
-merchant she expected to deal with again. She was blowing off steam. Tiberian went to see the man and
-came back pleased with himself. The merchant had agreed to give her the price she wanted.
+Early in the courtship Irene complained to him, in private, about a price a merchant had quoted her, a man she
+expected to deal with again. She was blowing off steam. She forgot about it by the next morning.
 
-Irene was furious. The next time she went to that merchant, how was she supposed to know whether he
-was quoting the price he was willing to take or the one he thought the crown prince expected? She had been
-building a business on the strength of her own bargains, and Tiberian had changed one without asking
-her. They were alone, and she raised her voice. She still thought he would tire of her and go back to
-the daughters of wealthier houses. She saw little reason to swallow her anger for a marriage she
-could scarcely imagine him offering.
+---
 
-A few days later he brought her flowers and apologized. He told her she was right and that he should
-have asked. Irene had expected him to lose interest after the argument. When he came back having
-thought about what she had said, she began to take his courtship seriously.
+He came to the counting room three days later looking pleased with himself, and Irene knew before he opened his
+mouth that something had gone wrong.
+
+"The tallow man," he said. "The one you were telling me about. I went and had a word. He'll do it at your price."
+
+She set her pen down. "You went and had a word."
+
+"It was nothing. He was perfectly reasonable about it."
+
+"Of course he was reasonable about it. The Crown Prince of Balisha walked into his shop." She stood up, because
+she could not say the next part sitting down. "And the next time I go in there, what is he quoting me? The price
+he'll take? Or the price he thinks **you** expect him to give me?"
+
+He opened his mouth and closed it.
+
+"I can't know. I'll never know again, with him. And he'll tell the next man, and that one will tell the next." She
+heard her voice rising and let it. They were alone, and she was too angry to be careful, and she did not think she
+had much to be careful of: he would tire of her soon enough and go back to the daughters of houses that could afford
+more than one good dress. "Every bargain I have, I made. That is the whole of what House Umberlow is now. And you
+changed one without asking me."
+
+He stood there and took it. He did not argue. He did not tell her she was overreacting, or that he had meant well,
+though he plainly had. When she had finished he said, "I see," quietly, and then, "I'm sorry," and went.
+
+She sat back down and looked at the ledger without seeing it, and decided that that was that.
+
+---
+
+A few days later he came back with flowers. He stood in the counting-room doorway holding them as though he did not
+know what one did with flowers either.
+
+"You were right," he said. "I should have asked. I've been thinking about it, and I won't do it again."
+
+Irene had been certain the argument was the end of it. She had not expected him to come back, and she had
+certainly not expected him to come back having thought about what she said. **That was when she began to take his
+courtship seriously.**
 
 ## At a ball
 

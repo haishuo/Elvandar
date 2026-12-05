@@ -12863,3 +12863,10 @@ On the author's ruling, `Offstage/README.md` *Form*: there is no prohibition on 
 ### 2026-12-04 - The Tripartite Alliance's terms
 
 On the author's acceptance, `Places/International Relations of Elvandar.md`, *Key Alliance Blocks*: new *The Tripartite Alliance (from Book 3)*. Mutual defence with pre-agreed protocols (B3 ch21); no unilateral deployment (B5); the Alliance binds states, not office-holders, so a partner government that wrongs a member is in breach and owed nothing, but the breach does not make war on the partner lawful and the third member has a say; a civil war is not an attack. `book9_outline.md`, *Balisha*: the proposed breach reading replaced with the settled one, and the Open item closed. `Offstage/The Letter from the War Provost.md`: the Silaris line now says the paper points both ways.
+
+### 2026-12-04 - Three Offstage entries rewritten as scenes
+
+On the author's instruction, under the new *Form* rule:
+- `Offstage/The Taking of the Tiger Prince.md`: a short account (*What happened*), then a Kess-POV scene (the palace at the wrong loudness, the hunt through the Green Cities by scent, the realisation on the cellar stairs, *do I look royal to you?*, Tiberian not asking); the old guidance kept under *Notes*, with the crown-still-negotiating facts moved there.
+- `Offstage/The Recruitment of Kalden Erulius.md`: a Kalden-POV scene of Rosik's four-claim pitch in the Amber Palace's small library, with Kalden supplying the siege and the mortgage himself and Rosik answering with the next practical question; the analysis, Salvian Ostrus and *What depends on this* unchanged after it.
+- `Offstage/The Marriage of the Tiger Prince.md`: *The harbor* (with the dockmaster), *The dinner* and *The price* rewritten as scenes; the other sections unchanged.
