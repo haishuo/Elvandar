@@ -204,7 +204,7 @@ parents never come home, and he says so in the room. He presides, so his refusal
 to rescue or translate him. *The march was about getting them back; this is about refusing to give them up.*
 
 **For the rescue he takes about twenty of his own household guard**, picked from the several hundred sworn to him, and
-Kess comes because she always does. Not the army: war is reserved, and the target is an ally. At Silaris he charged
+Kess comes because she always does, and Kai because he always does. Not the army: war is reserved, and the target is an ally. At Silaris he charged
 against his parents' wishes and learned that the charge makes its own casualties; **here his force is the opening for
 Melina's plan, not the plan.** At home the cover is his withdrawal from court, which everyone who saw him answer *My
 mother* believes. **He asks Melina to stay and deputes her to hold the chair**, in a fit of uncharacteristic
