@@ -12807,3 +12807,7 @@ On the author's ruling, the Scholar-King's declaration of a Provost in rebellion
 ### 2026-12-04 - Draskin treats the declaration as settled
 
 On the author's ruling: Draskin treats the unconfirmed declaration as settled, in every order and proclamation, while everyone knows it is far from settled law. Added to `book9_outline.md`, *The Strike on the Ivory Tower* (with the author's analogy of a "military action" that avoids asking the legislature for a declaration of war), and to `People/Leowin Draskin.md`, *A Politician, Not a General*.
+
+### 2026-12-04 - The judgment of Kandor Belus
+
+On the author's design, Book 9 ends with Belus's own judgment. `book9_outline.md`: new section *The Judgment of Kandor Belus* (his voluntary submission, the charge of exceeding his authority, the verdict standing, the author's exploratory sketch, the nod as the scene, the constraints, and what is owed: his age, and *forty years* for *no less than forty years*); *Whose eyes* now settles the return to Belus, with Draskin's sentence arriving as news; the rule-4 observation replaced; Open updated (Sapphire's answer settled: it sides with Belus in law only and does not fight; the ending settled apart from how the war is won). `Places/Uratha/The Government of Uratha.md`: new *Courts and sentencing* (removal from office as part of a sentence for exceeding an office's authority; remitting or suspending a sentence in the same judgment; time held counts). `People/Kandor Belus.md`, *Book 9*, and the Master List follow.

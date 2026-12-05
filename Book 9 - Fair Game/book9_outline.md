@@ -222,9 +222,8 @@ hand over (`People/Leowin Draskin.md`, *In Escaping Execution, He Guarantees It*
 *Proposed, not ruled:* in a Belus-POV book, Draskin's end most likely happens off the page or reaches Belus as
 report. That suits him: the man who never told anyone what he expected goes out without the reader seeing it.
 
-*Observation, not a beat (rule 4):* Belus expected to pay for the strike and may face the same courts; if he does, the charge is exceeding his authority, not treason, which was never confirmed. If both men
-answer to Sapphire, the book holds one man who accepted his price in advance and one who refused his and watched
-it grow. Nobody says it. Whether Belus is tried is open.
+**Both men answer to Sapphire, and Belus is tried too**: placed as the book's last scene, *The Judgment of Kandor
+Belus*, below. One man accepted his price in advance and one refused his and watched it grow. Nobody says it.
 
 ---
 
@@ -369,9 +368,63 @@ this book (his guardrail 6). The reader already knows what *Umberlow* means.
 **It must not take the war's ending from Belus.** The war ends on his side of the book. The ledger is what
 follows it, and it is short. Played straight, for inevitability, never with a wink, because thousands are dead.
 
-*Proposed, not ruled:* the book pulls away to Irene's ledger and then **returns to Belus** for the verdict or its
-news, so the last beat is his: the man who accepted his price in advance, watching the man who refused his
-finally pay it. Apply the end-sooner test; the verdict may be enough.
+**Then the book returns to Belus, and the last scene is his own judgment.** *(Author's ruling, 2026-12-04.)*
+Draskin's trial and sentence reach him as news, off the page, so the book does not hold two courtrooms in a row
+and land twice. The last beat is not Belus watching Draskin pay; it is Belus paying.
+
+### The Judgment of Kandor Belus
+
+*(Author's design, 2026-12-04.)* **After the war Belus submits himself to a Sapphire court.** Nobody makes him. He
+won, he commands the force that won it, and he has the practical power to refuse. He knew the strike exceeded his
+authority as War Provost (*The Strike on the Ivory Tower*), and winning does not, in his reckoning, erase it. **He
+does not seek immunity, threaten the court, invoke the army or ask for consideration on account of the victory.**
+He is held from his surrender to his judgment, which is what makes *time served* mean something.
+
+**The charge is exceeding his authority, not treason.** The declaration of rebellion was provisional and was never
+confirmed, so no treason is before the court, and no conviction vacates his seat by law. **The guilty verdict
+stands**; the outcome of the war does not legalise the strike.
+
+**Sapphire is a court, not a party to the war.** *(Author's ruling, 2026-12-04.)* It was on Belus's side only in
+law: it held that Draskin overstepped. It is the Tower of law, history and literature, not of war, and it fought
+no one. That is what lets its judgment of the man it agreed with read as independent.
+
+The author's sketch, exploratory and not final prose:
+
+> *"Would the accused please rise."* / Belus rose. / *"Kandor Belus, the court finds that, in authorizing and
+> conducting an armed assault upon the Ivory Tower, you knowingly exceeded the authority vested in you as War
+> Provost. Your actions constituted a grave breach of the laws and constitutional order of Uratha. / Neither your
+> objections to the conduct of the former Scholar-King nor the subsequent outcome of the conflict absolves you of
+> responsibility for that decision. / It is therefore the judgment of the Sapphire Tower that you be stripped of
+> your title as Provost of the Ruby Tower and sentenced to no less than forty years of incarceration."* / Belus
+> nodded. / He had known what he was doing when he gave the order. He had known what it might cost him. / He had
+> nothing to say. / *"However, this court also recognizes your subsequent service to the people of Uratha, your
+> instrumental role in the restoration of its constitutional government, and your voluntary submission to the
+> jurisdiction of this court when you possessed the means to refuse it. / In consideration of these services, the
+> Sapphire Tower hereby commutes your sentence to time served and reinstates you as Provost of the Ruby Tower,
+> with all the rights, privileges and responsibilities pertaining thereto."* / Belus stared at the magistrate. /
+> *"This court is adjourned."*
+
+**The nod is the scene.** He accepts forty years before he knows there is a second half to the judgment. His sheet
+has him expecting to lose his seat, not the rest of his life, so the nod is a man absorbing a price larger than
+the one he counted, and taking it anyway. **It is real sentencing, not a trick on the reader**: a court passing
+the full sentence and then remitting it, in one judgment, in the defendant's hearing. The removal from office was
+part of the court's own sentence, so remitting the sentence restores him; nothing is taken from the Ruby faculty.
+The powers are in [The Government of Uratha](../Places/Uratha/The%20Government%20of%20Uratha.md#courts-and-sentencing).
+
+**Constraints.**
+- **He does not know.** No hint, no rumour of leniency, no counsel who reads the bench. His submission is not a
+  calculation.
+- **The verdict is not a speech.** The court gives its findings and its reasons, as a court does, and does not
+  explain the book.
+- **Nobody compares him with Draskin**, not the court, not Belus, not the narration. The reader holds both
+  sentences; the death sentence has already arrived as news.
+- **It is one emotion**: the reversal, and the satisfaction of it. Rule 3. Nothing about the dead, the war or
+  what comes next is let in.
+- **It lands once.** *Belus stared at the magistrate* is the weight; *This court is adjourned* is the flat line.
+  Do not write past it.
+
+**Owed before it is drafted.** Belus's age, which must make forty years the rest of his life; and *no less than
+forty years* reads as a statute's minimum, where a court passing sentence would say *forty years*.
 
 ---
 
@@ -401,15 +454,17 @@ finally pay it. Apply the end-sooner test; the verdict may be enough.
 - **Whom the officers obey.** Draskin's emergency authority lets him order the army without the Council, and
   Uratha's officers are Ruby-trained. When the Scholar-King orders the army and its War College refuses, the
   answer is probably the book's central military question.
-- **How the other four Towers answer** the declaration.
+- **How the other four Towers answer** the declaration. **Sapphire's answer is settled** *(author's ruling,
+  2026-12-04)*: it sides with Belus only in law, holding that Draskin overstepped, and takes no part in the
+  fighting; it is the Tower of law, history and literature, not of war.
 - **What Balisha does**, and whether the Alliance's terms bear on it.
 - **Strict single POV or a secondary thread.** Book 4's strictness is the leaning; a Melina thread would bring
   back the Orb Weaver and Irene from inside, at the cost of what makes the book distinctive.
 - **The twins' long conversation** (`book8_outline.md`, *The Ledger*): paid here, in Book 8's close, or in
   `Offstage/`. A strict Belus POV cannot show it.
 - **Belus's stack** is proposed on his sheet, not ruled; his physical presence and voice are unset.
-- **How it ends**, beyond what *The Ending* settles: what happens to Belus and whether he is tried; how the war
-  itself is won; whether the last beat returns to him.
+- **How the war itself is won.** What happens to Belus, and the last beat, are settled: *The Judgment of Kandor
+  Belus*.
 
 ---
 

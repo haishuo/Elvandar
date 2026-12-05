@@ -3517,6 +3517,16 @@ day, are why none of this can be shortcut.
 network in `Places/Uratha/The Physical Geography of Uratha.md`; Irene (she stays for the money), Kess (*Book 8: Uratha*),
 Tiberian (the governance scene, the rescue force), Draskin (*Book 8: The Patches*). The Story Timeline's Book 8 intervals followed the same day. **Nothing from the review is still owed.** *(The open item on which royal house Tiberian withdrew to was closed the same day: the author struck the cover entirely.)*
 
+### Book 9 ends with the judgment of Kandor Belus — author's design, 2026-12-04
+
+**After the war Belus submits himself to a Sapphire court** when he has the means to refuse it, and is convicted of
+**exceeding his authority**, not treason, which was never confirmed. Sentenced to removal and forty years, **he nods**,
+not knowing the court will remit the sentence to time served in the same judgment, which leaves him Provost. Draskin's
+death sentence reaches him as news first, so the book has one courtroom and lands once; nobody compares the two men.
+Placed in `book9_outline.md`, *The Judgment of Kandor Belus*, with the author's sketch; the sentencing powers are in
+`Places/Uratha/The Government of Uratha.md`, *Courts and sentencing*. **Sapphire sides with Belus only in law** and
+takes no part in the war. **Owed before drafting:** Belus's age.
+
 ### Melina never finds the Globehall — author's ruling, 2026-12-04
 
 **The Onyx Tower is Uratha's espionage service, home and abroad, and Melina is very good but not that good.** What she

@@ -110,6 +110,12 @@ He did exceed his authority, and he knows it.
 book opens with the strike. Its plan, the title's meanings and what is still open are in
 `Book 9 - Fair Game/book9_outline.md`; this sheet does not restate them.
 
+**It ends with his own judgment.** *(Author's design, 2026-12-04; the scene is in the outline, *The Judgment of
+Kandor Belus*.)* After the war he submits himself to a Sapphire court when he has the means to refuse it, and he
+accepts a sentence of forty years before he knows it will be remitted. **That is guardrail 3 carried to its end**:
+he priced the strike himself, and he pays more than he priced without bargaining. The charge is exceeding his
+authority; the treason was never confirmed.
+
 ---
 
 ## Guardrails

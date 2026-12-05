@@ -98,6 +98,10 @@ Local service officials can spend the funds already appropriated to their servic
 
 Sapphire-trained magistrates hear petitions concerning the application of existing law. A scholar held by the Ilhamori for unlicensed research can produce the license in question. If it covers the work, the magistrate can order the scholar's release.
 
+### Courts and sentencing
+
+Criminal cases are tried before Sapphire courts. *(Author's ruling, 2026-12-04.)* On a conviction for abusing or exceeding the authority of a public office, a court may include **removal from that office** in its sentence; a conviction for treason vacates a Provost's seat by law, whatever the sentence. **A court may remit or suspend any sentence it passes, in whole or in part**, in light of the defendant's conduct, and it may do so in the same judgment, after pronouncing the full sentence. Remitting a removal leaves the officer in office. Time held before judgment counts toward the sentence. [Book 9's last scene](../../Book%209%20-%20Fair%20Game/book9_outline.md) turns on these powers.
+
 The law gives *bakarn* few rights. A worker assigned to a labor detail under another person's name can petition a magistrate directly. The magistrate can order the clerk to correct the roll. The assignment center still decides where the petitioner works, and the curfew applies on the way home. Changing the rules of classification requires the Council's assent.
 
 ---
