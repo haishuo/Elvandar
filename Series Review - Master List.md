@@ -3475,8 +3475,10 @@ away, four to none, the motion fails and the two-year bar starts. The scene is B
 there as off his page. **Same day, two further rulings:** the motion rests on three grounds, the Globehall, the false
 imprisonment of Elara and Xion, and the Ivory Tower's closure to inquiry without a Council decree (constitutionally
 grey); and **Sapphire's Provost is at the Onyx Tower**, where the evidence of Onyx's part is and where Onyx frustrates
-his examination, so the rule-1 question of why he is "away" is answered. **Open, in the Book 9 outline:** where the book
-opens, and whether the Onyx door is Provost-only. **Book 8's outline does not yet carry the closure**, which Book 9 now
+his examination, so the rule-1 question of why he is "away" is answered. **Further ruling, same day:** Onyx gives him the
+run-around (rooms unavailable, evidence lost in storage), and **Draskin deliberately times the summons to miss him**:
+lawful notice, technically enough time, served while he is known to be inside Onyx. Onyx supplied the Globehall's
+security and the material and people that held Elara and Xion. **Open, in the Book 9 outline:** where the book opens. **Book 8's outline does not yet carry the closure**, which Book 9 now
 cites; it lands with the Book 8 progression under review. Links repointed in the Book 8 outline, the Belus and Draskin sheets, *The
 Government of Uratha*, the Story Timeline and this file.
 

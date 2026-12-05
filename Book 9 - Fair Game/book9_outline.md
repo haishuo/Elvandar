@@ -46,8 +46,9 @@ office he cannot be tried in a Urathan court ([The Government of Uratha](../Plac
 
 **Responsibility is uneven.** Ivory is deeply implicated, with Draskin at the center. Amethyst is heavily implicated by
 the advanced magic the Globehall depended on; its Provost and senior magical scholars face scrutiny, though not every
-individual's knowledge is established. Onyx went further than knowing: its intelligence apparatus and implicated Ilhamori
-officers silenced people who discovered the Globehall. That does not establish that every Onyx scholar or Ilhamori
+individual's knowledge is established. Onyx went further than knowing: it supplied the Globehall's security and the material and
+people that held Elara and Xion, and its intelligence apparatus and implicated Ilhamori officers silenced people who
+discovered the Globehall. That does not establish that every Onyx scholar or Ilhamori
 officer knew. **Pearl, Topaz, Emerald, Sapphire and Ruby seek Draskin's removal**, variously uninvolved or horrified.
 Sapphire's custody of law and records means the inquiry may reach its own scholars, and neither their knowledge nor any
 scholar's complicity is settled; the Tower still supports removal, distinguishing the political judgment that Draskin
@@ -55,13 +56,13 @@ should go from criminal findings that must be proved in court.
 
 **All five sponsor a motion of no confidence. Kandor Belus proposes it, and the other four join him** *(author's
 ruling, 2026-11-21)*. **Sapphire's Provost is at the Onyx Tower** *(author's ruling, 2026-12-04)*. The physical evidence of
-Onyx's part is inside it: where Elara and Xion were held, the custody records, the Ilhamori's orders. **Onyx is
-frustrating every attempt to examine it**, and the examination needs the Provost in person; *proposed, not ruled:* Onyx
-will admit no one below a Provost to its restricted floors, so a deputy cannot hold the door, and access lapses when he
-leaves. If he leaves, Onyx has the night. **Draskin schedules the vote for that standoff**, giving the required formal
-notice. **Sapphire's Provost chooses the evidence.** The constitution permits no proxy and no advance written ballot, so
-Sapphire's sponsorship cannot be counted as its vote. Whether Onyx's obstruction and Draskin's date were arranged
-together is not established, and the page does not settle it.
+Onyx's part is inside it, and **Onyx is giving him the run-around**: the rooms where Elara and Xion were held are not
+yet available to him, material evidence is lost in a storage room, the officer who signs for a floor is away. Ordinary
+bureaucratic delay, every piece of it deniable, and the Tower is a building he has to walk through. **Draskin times the
+summons to miss him**, deliberately. The required formal notice is given and **technically there was enough time**, but
+it is served when Draskin knows the Provost is inside the Onyx Tower, the way you call someone when you know he is at
+work. The Provost does not decline to come; he is already somewhere else, and the vote is over before he is back. The
+constitution permits no proxy and no advance written ballot, so Sapphire's sponsorship cannot be counted as its vote.
 
 | Tower | Attendance and vote |
 |---|---|
@@ -69,9 +70,9 @@ together is not established, and the page does not settle it.
 | Topaz | Present; votes to remove Draskin. |
 | Emerald | Present; votes to remove Draskin. |
 | Ruby — Kandor Belus | Present; votes to remove Draskin. |
-| Sapphire | Absent: at the Onyx Tower, holding the examination of the evidence; casts no vote. |
+| Sapphire | Absent: inside the Onyx Tower, being given the run-around over the evidence; the summons misses him. Casts no vote. |
 | Amethyst | Present but recuses because of its implication in the affair; casts no vote. |
-| Onyx | Absent without explanation; casts no vote. Its Provost is at his own Tower, where Sapphire's examination is being frustrated, and its leadership judges that appearing would only expose it further. |
+| Onyx | Absent without explanation; casts no vote. Its leadership judges that appearing would only expose it further. |
 | Ivory — Leowin Draskin | Has no vote on his own removal and does not count toward the quorum. |
 
 **Amethyst's presence supplies the fifth Provost a valid proceeding needs.** Whether its Provost meant to help Draskin
@@ -80,8 +81,8 @@ against. **The motion fails**, because removal needs five affirmative votes of t
 to keep Draskin**, and the valid failed vote still starts the two-year bar on another motion against him.
 
 **On the page this is Belus's.** He proposed the motion, he is in the chamber, and the lawful route and its failure are
-both his. He can name no rule Draskin broke and can see that the contest was never fair: lawful notice, timed for a
-standoff Sapphire could not walk away from, with no proxy permitted. The narration does not explain the arithmetic to him or to the reader; the
+both his. He can name no rule Draskin broke and can see that the contest was never fair: lawful notice, timed to miss
+Sapphire's Provost while Onyx kept him busy, with no proxy permitted. The narration does not explain the arithmetic to him or to the reader; the
 table above is the outline's, not the chapter's.
 
 **Balisha's reaction is off this page.** Tiberian Valanar is incensed: the procedure has protected the man implicated in
@@ -92,7 +93,6 @@ emergency to rally around. Belus sees none of this except as it reaches him from
 **Open, and to settle before the scene is drafted:**
 
 - **Where the book opens**: on the sponsorship, the notice, or the day of the vote. Not on the Globehall, which is Book 8's.
-- **Whether the Onyx door is Provost-only** (proposed above), or some other reason a deputy cannot hold it.
 
 ---
 
