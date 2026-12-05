@@ -3505,7 +3505,7 @@ an unnamed new captain, household and couriers at the delegation hall; Ivory adm
 and Elara overrules him. **Onyx holds them**, moved underground the night of the discovery, never past the door; the
 broadcast goes silent out of Ivory. **The cover story is improvised** at the first question, patched each time, and
 always reported speech, never her hand; **the closure is where the patching runs out**: the Ivory Tower refuses every
-inquiry about them, grey, with the Council still sitting weekly; **no motion and no vote in Book 8**. **Governance**: a
+inquiry about them, grey, with the Council still sitting weekly; **no motion, no vote and no formal investigation in Book 8**: the five are concerned, but the motion is hard on purpose (four sponsors, five votes, a two-year bar after failure) and they hold it until the Globehall blows open, when calling for his head is the natural thing (author's ruling, 2026-12-04). **Governance**: a
 commission to Tiberian, war, treaty and the Crown reserved; the Hauren lever; *"My mother."* **Corran Wyle**, honest and
 managed. **The rescue**: about twenty of Tiberian's household guard plus Kess and Kai (Kai's Book 7 survival is settled by this); no cover story (months of planning, then a hard, unannounced ride and a strike of days); Melina deputed to hold the chair (Irene's
 deputation, ruled the same morning, was withdrawn: the author found Melina does not have to go); Melina gets them to a floor of Onyx and never finds the Globehall (see the ruling below); Kess finds the room; Onyx first, then the parents tell Tiberian what is under Ivory and turn it back through the passage to the Globehall,
