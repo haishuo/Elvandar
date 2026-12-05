@@ -3515,8 +3515,7 @@ day, are why none of this can be shortcut.
 **Carried into the sheets and place files the same day:** `People/Corran Wyle.md` (new); the relay's reach in
 `Places/Kaha'an/Hauren_ The Lost City of Gears.md` (*Where it reaches, and where it stops*) and Uratha's unfinished
 network in `Places/Uratha/The Physical Geography of Uratha.md`; Irene (the commission), Kess (*Book 8: Uratha*),
-Tiberian (the governance scene, the rescue force), Draskin (*Book 8: The Patches*). **Still owed:** the Story
-Timeline's Book 8 intervals. **Open:**
+Tiberian (the governance scene, the rescue force), Draskin (*Book 8: The Patches*). The Story Timeline's Book 8 intervals followed the same day. **Nothing from the review is still owed.** **Open:**
 which royal house the twins withdraw to; whether Onyx checks it (a line at most).
 
 ### Tiberian's household guard is several hundred — author's ruling, 2026-12-04
