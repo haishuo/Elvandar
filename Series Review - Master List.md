@@ -3495,6 +3495,20 @@ Layout and Geography.md`) is Hauren technology and was left standing.
 (`Gunastran_ The Land of Magi-Tech.md`) belong to the same family as mind-reading. They are untouched pending the
 author.
 
+### Venn's hunger is cut — author's ruling, 2026-12-04
+
+**B3 ch12 had a second unease-thread beside Draskin's easiness: High Provost Venn's hunger**, the bottom of her
+wanting that Xion could not find, her restraint "under instruction", and her release when only the chamber was
+excluded. **It was never paid.** The Book 3 skeleton and Book 8's outline pointed it at the Globehall, which made
+Venn read as a co-author of it; canon puts Draskin at the centre, and her own knowledge is unsettled. **Cut from
+the prose, the beat draft, the skeleton and the Book 8 payoff list.** Ch12 now ends on one thread: *They walked.* /
+*"So we watch."* (5466 words, from 5,938).
+
+**Venn herself stays**: High Provost, Amethyst's Provost, at the table in ch12 and at the rail in ch13, where her
+shock is the Urathans' shock at the Crown, a thread that stands. **Do not rebuild a reading of her in ch12.** What
+she knew of the Globehall is open and is Book 8's to settle, if it needs settling at all; Book 9's ambiguity about
+Amethyst rests on its magic, not on her.
+
 ### No mind-reading in Uratha — author's ruling, 2026-12-04
 
 **Nobody in the series reads minds.** The Ilhamori's Questioners interrogate with patience, records and pressure.

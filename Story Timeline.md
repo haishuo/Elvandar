@@ -169,7 +169,7 @@ derived from the timing lines in the beat drafts and `book3_chapter_skeleton.md`
 | Ch21 First Strike | Wk 34 | |
 
 **One long gap is left, and it is load-bearing.** Ch12→ch13 is the Crown physically travelling from the
-Ivory Tower, which ch12 beat 22 makes explicit — *Draskin did not presume to bring it.* Compress it and
+Ivory Tower, which ch12 beat 23 makes explicit — *Draskin did not presume to bring it.* Compress it and
 something on the page breaks.
 
 **The other gap used to be ch5→ch6, and as of 2026-08-03 it is a chapter.** The continental return and

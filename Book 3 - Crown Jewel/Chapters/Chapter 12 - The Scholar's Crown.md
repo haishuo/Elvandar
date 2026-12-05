@@ -240,12 +240,6 @@ It is the oldest move there is and it works for two reasons, and one of them is 
 
 Draskin listened without a flicker. He had used the same move himself in the spring.
 
-Venn listened differently.
-
-When Xion said *expanded and exclusive*, something in her attention came up half a degree — not at the words, he thought, but at the joint underneath them, the way a carpenter's eye goes to a joint while a room is being praised. It was gone as fast as it arrived.
-
-He filed it and kept talking.
-
 ---
 
 The first term was sovereignty and it was not negotiable and he said so.
@@ -266,13 +260,9 @@ He did not know which this was. He wrote the clause down and went on to artifact
 
 ---
 
-Artifacts took longer, and Venn came into it.
+Artifacts took longer.
 
 Anything found in Hauren — object, text, material, mechanism — remained under Balishan jurisdiction. Urathan scholars could study, catalogue, copy, publish. They could remove nothing from the city without the Empress's written approval, given case by case.
-
-Venn wanted to push. Xion saw the whole of it arrive in her and saw her decline to let it out — the small settling of a person putting something back down — and what she said instead was a technical question about the classification of copies, which he answered, and which she accepted.
-
-That restraint told him more than anything she had said. She was working under instruction and the instruction was: *do not lose this over the small things.*
 
 He went on to exclusivity braced for the hardest part of the morning.
 
@@ -316,10 +306,6 @@ It was the part that nobody outside a room like that one has ever cared about an
 
 Draskin did it himself. He did not delegate to Venn and he did not defer to her, and he was very good at it — precise, unhurried, entirely without vanity, conceding small things quickly and holding the two or three that mattered until he had something for them.
 
-Venn came in twice, both times on academic classification, both times in language so exact and so undramatic that Xion granted her what she asked before he had finished noticing that she had asked for anything.
-
-He thought about that afterward. At the time he only registered that she knew precisely what she wanted and described it in terms that made it easy to give her, which is a thing you learn by wanting it for a very long time.
-
 ---
 
 Then he raised the chamber, because Draskin had not.
@@ -334,7 +320,7 @@ Xion closed it.
 
 The room got very quiet.
 
-Draskin did not flinch and did not look at Venn, and Xion watched him price the thing in real time, which took perhaps three seconds and was the most interesting three seconds of the morning.
+Draskin did not flinch, and Xion watched him price the thing in real time, which took perhaps three seconds and was the most interesting three seconds of the morning.
 
 "Accepted," Draskin said.
 
@@ -343,14 +329,6 @@ No counter. No request for the exclusion's boundary to be defined in metres, whi
 There was a disturbance in him. It was very small and Xion caught it only because he had spent the whole morning waiting for something to catch: the particular flatness of a man who came to a table expecting to have something to bargain with and has discovered the line was drawn before he arrived in the country.
 
 It did not stop him. It changed the temperature of the room by about a degree, and the degree stayed changed.
-
-And beside him, Venn's shoulders came down.
-
-Not much. Not relief that the chamber had been excluded — Xion had been ready to read that and it was not what he read. It was the release of somebody who has been braced for a bill and has just been handed a smaller one.
-
-*She was expecting the Empress to close off something larger.*
-
-He had no idea what. He wrote the clause in and did not look at her again.
 
 ---
 
@@ -445,18 +423,6 @@ Elara did not say anything.
 "I think," he said, "that I am the only man alive who saw both. Every other Balishan in that chamber missed the pen. I checked afterwards. I asked two of them separately and neither of them had seen anything at all."
 
 They walked.
-
-"There's a second thing," he said. "Smaller. The Provost."
-
-"Venn."
-
-"She wants Hauren the way a nation of scholars would want it, and that reading covers everything she did today, and I believe it." He turned it over as he said it, checking the join. "But I could not find the bottom of her. With most people who want something badly, you get there eventually — you can see the whole of what they want and roughly what they would pay, and after that they're legible. I never got there with her. It kept going back."
-
-"Back into what?"
-
-"I don't know. That's the difficulty. It isn't that she was hiding it. It's that it went further than academic appetite goes, and I don't have anywhere to put an observation like that."
-
-He had the two of them side by side now, the easiness and the Provost, and no folder to put them in and no name for the folder.
 
 "So we watch," Elara said.
 

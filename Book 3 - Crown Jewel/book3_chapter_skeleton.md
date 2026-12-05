@@ -331,7 +331,7 @@ The shape of the beat: **the lease-houses come to the crown.** In ch1 Xion expla
 
 **Keep it small and let nobody be pleased about it.** Xion has spent the book being told what the crown cannot afford, and the reversal is not a triumph — it is a man noticing that the same street which would not see him in the spring is asking for an appointment, on the strength of a city full of dead people. **No speech, no scene of relief, and nobody says *we're saved*.** One paragraph, and Act III never mentions money again.
 
-Xion notes the Urathans' hunger — Provost Venn's intensity, the Scholar-King's eagerness to finalize terms. He reads it as academic ambition — the opportunity of a millennium for a nation of scholars. A reasonable interpretation. The correct one would be unthinkable.
+Xion notes the Scholar-King's ease: the Crown conceded without friction by the same man whose body let go when Balisha renounced it in the spring. Those two do not fit in one person, and Xion is the only man who saw both. He cannot frame it. The correct frame would be unthinkable. *(Venn's hunger, once a second thread here, was struck on the author's ruling, 2026-12-04.)*
 
 **Sets up:** The Crown ceremony, Gunastran's panic, the Compact formation.
 
@@ -574,5 +574,5 @@ Book 4 will show what that war costs. Not from the throne room, but from the gro
 **Seeds for future books:**
 - **Book 4:** Compact War begins, Uratha attacked
 - **Book 5:** Kalden's post-war decline (reparations, Silaris gambit)
-- **Book 8:** Urathan desperation over the Crown's silence (why they gave it back so easily), the Globehall (seeded by Provost Venn's hunger and the Crown's activation)
+- **Book 8:** Urathan desperation over the Crown's silence (why they gave it back so easily), the Globehall (seeded by Draskin's easiness and the Crown's activation)
 - **Destiny Engine:** Long-term mystery, not resolved here. Sealed in Ch 11, still down there. Its existence is known to the scholars who witnessed the sealing — which means Uratha knows.

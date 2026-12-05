@@ -267,7 +267,7 @@ The Provosts are different. They are the culmination of the series' deepest them
 **The torch passes:** After Book 8, the Valanar story is complete. Xion and Elara's active role in history ends. Tiberian and Melina have proven they can lead. The world is changed. **Book 9 (*Fair Game*) is Uratha's book**, told mainly from Kandor Belus on Book 4's model; it must not reopen the family's story, and this book's ending must not be softened to set it up.
 
 **Seeds and payoffs resolved:**
-- **Book 3:** The Urathans' strange eagerness. The Crown ceremony shock. Provost Venn's hunger. All of it explained.
+- **Book 3:** The Urathans' strange eagerness. The Crown ceremony shock. All of it explained.
 - **Book 4:** The bakarn reforms were real but built on a lie. The system changed on the surface. Underneath, something worse was growing. And Harkim — the true believer who watched the reforms fail — started the notebook that became the underground that made the rescue possible.
 - **Book 4 → Book 8:** Harkim's War never ended. The title of Book 4 pays off here: the Continental War lasted six months, but Harkim's personal war — against the system, against comfortable lies, against the institution that consumed his people — lasted years and concludes in this book. The war is won when the Globehall is broken open.
 - **Book 3:** The Destiny Engine's horror — mass sacrifice for the greater good — finds its dark mirror in the Globehall. The Haureni chose their sacrifice. The Globehall's victims did not.
