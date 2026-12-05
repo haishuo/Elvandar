@@ -98,7 +98,9 @@ implicated too and might retaliate even if he succeeded. He hoped the speed of t
 under arrest before they could react. **He did not know how it would play out in the courts**, and he knew he
 was exceeding his office. He believed he was acting as a patriot, and if it cost him his career, so be it.
 
-**It failed.** The Ilhamori fought the Ruby force off, and Draskin declared Belus in rebellion.
+**It failed.** The Ilhamori fought the Ruby force off, and Draskin declared Belus in rebellion. **The declaration was
+provisional and the Council never confirmed it** *(author's ruling, 2026-12-04)*, so Belus is never legally a traitor.
+He did exceed his authority, and he knows it.
 
 ---
 

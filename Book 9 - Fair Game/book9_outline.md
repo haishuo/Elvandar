@@ -160,17 +160,22 @@ established, and none is to be added unless the author places one.
 
 - **A military emergency.** An armed assault on the Ivory Tower lets the Scholar-King issue temporary orders on
   military service on the authority of the office, without a Council vote.
-- **A real treason.** He no longer needs to manufacture the accusations a purge would have required.
+- **A rebel, provisionally.** He no longer needs to manufacture the accusations a purge would have required.
 - **A divided opposition.** The four other Towers that voted to remove him must now choose between him and a
   Provost who attacked the seat of government. **This is exactly what Melina feared foreign intervention would
   cause** (*The Opening*), and Belus does it himself.
 
-**Whether the declaration is itself lawful is contested.** The constitution gives the Scholar-King emergency
-military authority, but suspension of a Provost belongs to the Council, recall to the Tower's faculty, and the
-vacating of a seat to a treason conviction. Nothing in it lets the Scholar-King alone declare a sitting Provost
-a rebel. **Both sides can claim the constitution, and neither has clean hands.** That is what makes it a civil
-war rather than a suppression. And the immunity covers *conduct undertaken under claimed official authority*,
-so every emergency order Draskin gives is shielded too, and raises the price of ever leaving office.
+**The declaration is provisional, and it never sticks.** *(Author's ruling, 2026-12-04.)* The Scholar-King may
+declare a sitting Provost in rebellion on his own authority, but only provisionally: to stick, it must be confirmed
+by the Council, five of the seven Provosts. **That vote never happens.** Draskin sets the dates of Council votes and
+never puts it, because he cannot count five: Onyx and Amethyst are his, and the other three would have to come from
+the Towers that just voted to remove him. A confirmation vote he lost would end the declaration in public. Then the
+war overtakes it. **So Belus is never legally a
+traitor, and he did exceed his authority**; both are true, and neither cancels the other. Both sides can still
+claim the constitution: Draskin's declaration is lawful while it stands, and Belus's side can say it was never
+confirmed. **Neither has clean hands.** That is what makes it a civil war rather than a suppression. And the
+immunity covers *conduct undertaken under claimed official authority*, so every emergency order Draskin gives is
+shielded too, and raises the price of ever leaving office.
 [The Government of Uratha](../Places/Uratha/The%20Government%20of%20Uratha.md)
 
 ### Why Draskin will not give up
@@ -214,7 +219,7 @@ hand over (`People/Leowin Draskin.md`, *In Escaping Execution, He Guarantees It*
 *Proposed, not ruled:* in a Belus-POV book, Draskin's end most likely happens off the page or reaches Belus as
 report. That suits him: the man who never told anyone what he expected goes out without the reader seeing it.
 
-*Observation, not a beat (rule 4):* Belus expected to pay for the strike and may face the same courts. If both men
+*Observation, not a beat (rule 4):* Belus expected to pay for the strike and may face the same courts; if he does, the charge is exceeding his authority, not treason, which was never confirmed. If both men
 answer to Sapphire, the book holds one man who accepted his price in advance and one who refused his and watched
 it grow. Nobody says it. Whether Belus is tried is open.
 
@@ -260,7 +265,7 @@ checked**, and should be before anything rests on this.
 
 **So the real choices are three**, and none is clean:
 
-- **Back Belus**: a man with a real treason on his record, whose strike split the coalition that might have
+- **Back Belus**: a man who attacked the seat of government and stands declared in rebellion, though never confirmed, whose strike split the coalition that might have
   removed Draskin lawfully.
 - **Stand aside**: Draskin purges his way to permanent office and permanent immunity.
 - **Back the Council, not the man**: the four Towers and the constitution against both of them. The hardest

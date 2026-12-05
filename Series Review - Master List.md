@@ -3381,7 +3381,7 @@ what he cannot recognise is Draskin governing through the Ilhamori in the open.
 prospect, he sends a small, fast Ruby force to take Draskin into custody, knowing he exceeds his office and
 expecting to lose his seat. **The Ilhamori fight it off**, on their own ground, in the close fighting they train
 for; no leak is needed. **Draskin declares him in rebellion**, which gives him emergency authority, a real
-treason and a split opposition. Whether the declaration is itself lawful is contested.
+rebel, provisionally, and a split opposition. **The declaration is provisional and needs five Provosts to confirm it; Draskin never calls the vote**, so Belus is never legally a traitor, though he did exceed his authority (author's ruling, 2026-12-04; rule in `Places/Uratha/The Government of Uratha.md`).
 
 **The title's three meanings**, if *Fair Game* is used: a fair contest (what Belus thought he was owed), a
 legitimate target (what he becomes), and a game at all (Draskin *enjoys politics*). Nobody states it.
