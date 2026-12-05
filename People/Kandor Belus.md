@@ -166,8 +166,11 @@ voted to remove Draskin, and now they must choose between him and a man who atta
 
 ### Balisha
 
-He has no relationship with the Valanars to speak of. If Book 9 is written from his side, what Balisha does is
-a foreign power's choice, seen from outside.
+He has no relationship with the Valanars to speak of, except **one letter**. *(Author's ruling, 2026-12-04;
+`book9_outline.md`, *The Letter*.)* When Tiberian makes rumblings of war in the west, Belus writes secretly to the
+Empress, begging Balisha to stay its hand: an invasion would make Draskin Uratha's defender and Belus either his
+soldier or a foreign puppet. He sends it through a broker he cannot identify, the Orb Weaver, and he never learns
+whether it arrived. What Balisha does is otherwise a foreign power's choice, seen from outside.
 
 ---
 

@@ -328,6 +328,13 @@ time, and the instrument is spent and survives; nothing is burned.** Account in 
 she reaches for is her own, not one she inherited *(author's ruling, 2026-11-02)*. See `book8_outline.md`,
 Part 2.
 
+### What it does in Book 9
+
+**It carries Kandor Belus's letter.** *(Author's ruling, 2026-12-04; `book9_outline.md`, *The Letter*.)* Belus has
+bought information from it without knowing whose it is, and when he needs a channel west that no Urathan can read,
+it is the one he has. **Melina explains the letter to Tiberian**, off the page, and he sees the logic. She is the
+one who reads it to him, not the one restraining him; do not write it as their old argument.
+
 ---
 
 ## Relationships

@@ -12839,3 +12839,7 @@ On the author's ruling, Kandor Belus is 52 at the end of Book 9, so the forty ye
 ### 2026-12-04 - Forty years
 
 On the author's instruction, the judgment sketch in `book9_outline.md` now reads *sentenced to forty years of incarceration* (was *no less than forty years*); the flag on it is removed.
+
+### 2026-12-04 - Belus's letter
+
+On the author's ruling, `book9_outline.md`, *Balisha*: the twins'-argument paragraph now says the old premise is overtaken but a new one survives, stated by Belus; new section *The Letter* (Tiberian's rumblings; Belus foresees Draskin withdrawing the unconfirmed declaration to make him defend Uratha, or painting him a puppet; the secret letter to the Empress, priced; carried by the Orb Weaver; Belus never learns it arrived; off the page Tiberian sees the logic when Melina explains, and Balisha does not invade; Elara's response open). *Available, not placed*: the Orb Weaver placed once. *Open*: Balisha's non-invasion settled. Sheets: `People/Kandor Belus.md` (*Balisha*), `People/Tiberian Valanar.md`, `People/Melina Valanar.md` (*What it does in Book 9*). Master List ruling added.

@@ -213,6 +213,13 @@ he might not. She wants to come; he tells her this part is what he is good at, a
 he trusts more. **He carries out her plan without being able to ask her anything**, because word from Uratha takes
 days. At the Globehall he is one of the three who decide; she is not there.
 
+**In Book 9 he makes rumblings of war, and does not make it.** *(Author's ruling, 2026-12-04; `book9_outline.md`,
+*The Letter*.)* With Draskin surviving the vote and Uratha sliding into civil war, he presses for an invasion; his
+cause is excellent, and nobody blames him for wanting it. Belus's secret letter to the Empress, carried by the Orb
+Weaver, asks Balisha to stay its hand. **Tiberian is annoyed and sees the logic**, especially once Melina explains
+it: an invasion would hand Draskin the perfect emergency and make Belus a foreign puppet. It happens off the page,
+and it is not the twins' argument again: the restraint is Belus's, and Tiberian does not fight it.
+
 She's not wrong. Tiberian's compassion-fury, the defining synthesis of his character, is precisely what the Provosts should be afraid of. But the rescue requires Melina's intelligence work to locate their parents — spy thriller investigation, piecing together the truth about the Globehall — and when Tiberian reaches Xion and Elara, the three of them face the same impossible choice: how to end the horror of the Globehall without becoming monsters themselves.
 
 **He learns about the Orb Weaver in Book 8, from his wife.** Irene finds it, refuses Melina's request to keep

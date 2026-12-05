@@ -278,9 +278,48 @@ Balisha's decision on Uratha is formally hers. *Proposed, not ruled:* if the twi
 parent, that is somewhere this family has never been. It must survive rule 2 against Elara's sheet first.
 
 **The twins' old argument must not re-run.** *Tiberian charges, Melina restrains* has already played at Silaris
-(Book 5), at *march on Uratha* (Book 8) and after the failed vote. Its premise was that intervention would split
-the Towers and hand Draskin an emergency; **Belus has now done both**, so that argument is overtaken. If the
+(Book 5), at *march on Uratha* (Book 8) and after the failed vote. Its old premise, that intervention would split
+the Towers and hand Draskin an emergency, is overtaken, because Belus has done both. **A new premise survives it,
+and it is Belus who states it** (*The Letter*, below): an invasion now would reunite Uratha behind Draskin. If the
 twins appear, they are somewhere new.
+
+### The Letter
+
+*(Author's ruling, 2026-12-04.)* **After the failed strike and the blocked arrest, with civil war all but certain,
+Belus learns that Tiberian Valanar is making rumblings in the west.** It makes sense to him. Tiberian has been
+following Uratha closely; his parents were just held unjustly, and the man he holds responsible has survived a vote
+to remove him. **Belus understands it completely.** In Tiberian's shoes he would be furious, and in his own he is.
+The prince has every reason and an excellent cause for war. **And it would be a disaster.**
+
+**What he foresees.** A foreign invasion makes Draskin the defender of Uratha. The declaration of rebellion was
+never confirmed, so Draskin can withdraw it, and he would: the War Provost pardoned, on condition that he does his
+office and defends Uratha from invasion. **Belus would feel obliged to obey**, because defending Uratha is what his
+office is. And if he did not, Draskin would paint him as a foreign puppet, the rebel who brought Balisha in. Either
+way the war he is fighting is lost the moment Balisha crosses the border.
+
+**So he writes to Kaha'an, secretly, begging them to stay their hand.** It is addressed to the Empress, because he
+is a correct man and the decision is hers, not the prince's: Tiberian's commission ended when his mother came home,
+and his *rumblings* are a prince pressing for war at court, not an army on the march. **The letter costs Belus,
+and the page charges him for it**: a War Provost's secret correspondence with a foreign throne is the puppet charge
+in his own hand if the Ilhamori ever read it. He knows that when he writes it. **It is also his Founder and
+Caretaker together**: a Balishan army is the quickest way to win his war, and he refuses it, because the Uratha he
+is fighting for has to mend itself, and because a second war on top of the first is a cost in lives he will not
+buy.
+
+**The Orb Weaver carries it.** It is the broker he has bought information from without knowing whose it is (*from
+outside*, below): when he needs a channel west that no Urathan can read, it is the one he has. **The reader knows
+exactly whose hands the letter passes through; Belus never does.** Nobody points at it.
+
+**He never learns whether it arrived.** The camera stays on him, and the book does not cut to Kaha'an for this.
+What he sees is only what does not happen: no army comes.
+
+**Canonically it arrives, off the page.** The Valanars receive it. **Tiberian is annoyed and sees the logic**,
+especially once Melina explains it to him: nobody blames him for wanting to, but an invasion would hand Draskin the
+perfect emergency and make Belus a foreign puppet. **Do not stage it as the twins' argument**; the restraint is
+Belus's, carried by Melina's network and read in Melina's voice, and Tiberian does not fight it. **Balisha does not
+invade.** *(Open: how Elara, who told the Provosts* you've just guaranteed Uratha burns*, takes the letter and
+prices her own restraint. Her sheet already charges her for handing Draskin over; this is a second restraint, and
+it must not be written as free.)*
 
 ---
 
@@ -460,7 +499,8 @@ life, and the nod means it.
 - **Book 4's people.** Harkim and his network, Perrin Halmore, and above all **Neth**, the Ilhamori enforcer
   who turned. A war against the Ilhamori has obvious uses for someone who knows them from inside.
 - **The Orb Weaver, from outside.** In this book it is no longer a secret from Tiberian. From Belus's side it
-  could be a broker he buys information from and cannot identify, with the reader knowing exactly who it is.
+  is a broker he buys information from and cannot identify, with the reader knowing exactly who it is. **Placed
+  once**: it carries *The Letter* (above). Any further use is still open.
 - **Irene's channels.** Uratha has no banking houses of international reach, and a civil war there is in part
   a war about how money moves. Money could reach Belus by routes he never sees. (Her part in the ending is
   placed: *The Ending*, above.)
@@ -482,7 +522,9 @@ life, and the nod means it.
 - **How the other four Towers answer** the declaration. **Sapphire's answer is settled** *(author's ruling,
   2026-12-04)*: it sides with Belus only in law, holding that Draskin overstepped, and takes no part in the
   fighting; it is the Tower of law, history and literature, not of war.
-- **What Balisha does**, and whether the Alliance's terms bear on it.
+- **What Balisha does**, and whether the Alliance's terms bear on it. **Settled in part**: it does not invade
+  (*The Letter*). Whether it backs the Council, stands aside, or helps in some way short of an army is open, and
+  so is how Elara takes the letter.
 - **Strict single POV or a secondary thread.** Book 4's strictness is the leaning; a Melina thread would bring
   back the Orb Weaver and Irene from inside, at the cost of what makes the book distinctive.
 - **The twins' long conversation** (`book8_outline.md`, *The Ledger*): paid here, in Book 8's close, or in
