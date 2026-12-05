@@ -5,7 +5,7 @@ Things that happened in this world and are not shown in any book.
 **These are canon.** Not drafts, not speculation, not maybes — settled authorial history that happened
 in Elvandar and is not in any of the nine novels. The nearest comparison is the way a legendarium sits
 underneath the novels written from it: this is the material the books stand on, told as account, as scene,
-or both. A book may later take any of it onto its own pages, and until then a contradiction with what is written here is a **bug**, on the same
+as a full chapter, or a mix. A book may later take any of it onto its own pages, and until then a contradiction with what is written here is a **bug**, on the same
 terms as a contradiction with a character sheet.
 
 ## What belongs here
@@ -23,11 +23,14 @@ Three tests. An entry needs all three, and the third is the one that decides it.
 the consequence for that character; book outlines carry only what that book needs. Do not restate an
 entry in three places — that is how the ch8 beat draft came to describe a chapter that no longer existed.
 
-**Form: whatever tells it best.** *(Author's ruling, 2026-12-04; replaces "chronicle, not scene".)* An entry
-can be an account, a scene, or both, and a scene is often the more compact and the more useful. **The point of the
-folder is that it happened in Elvandar, canonically, and for whatever reason it is not in one of the nine novels.**
-The form does not change that. A scene here is canon on the same terms as an account, and it follows house style.
-If a book later takes the event onto its own pages, the book becomes the source and the entry points at it.
+**Form: whatever tells it best, up to a full chapter.** *(Author's rulings, 2026-12-04; replace "chronicle, not
+scene".)* **There is no prohibition on scenes or full chapters here.** An entry can be an account, a scene, a full
+chapter, or a mix, and some entries *should* be scenes or chapters. Not all of them: choose by judgement, entry by
+entry. An account suits history that matters for its consequences; a scene or chapter suits an event whose weight is
+in how it happened and what was said. **The point of the folder is that it happened in Elvandar, canonically, and for
+whatever reason it is not in one of the nine novels.** The form does not change that. Prose here is canon on the same
+terms as an account, and it follows house style. If a book later takes the event onto its own pages, the book becomes
+the source and the entry points at it.
 
 ---
 

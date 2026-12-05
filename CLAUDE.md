@@ -310,7 +310,7 @@ reader trusts it and cuts good material. C-6 pointed at the best passage in ch25
 it deleted.
 
 **`Offstage/` is canon that is not in any of the nine novels.** Settled authorial history — the taking of
-the Tiger Prince between Books 6 and 7, and whatever follows it — told as account, as scene, or both, **one
+the Tiger Prince between Books 6 and 7, and whatever follows it — told as account, scene or full chapter as judgement suggests, **one
 file per story**, with the entry tests in `Offstage/README.md`. **It binds
 on the same terms as a character sheet:** a contradiction with it is a bug, not an alternative reading. An
 entry earns its place only if something in the books depends on it being true; if nothing downstream rests
@@ -479,7 +479,7 @@ Templates/           document patterns
 Tools/               royalroad_export.py — regenerates every Royal Road/ folder
                      sync_art.sh — moves images between the repo and Backblaze B2
 Character Art/       Structured visual archive. README tracked; raster files live in B2. See below.
-Offstage/            canon that never got a scene, one file per story — see below
+Offstage/            canon not in the nine novels, one file per story — see below
 Alternate Universes/ NON-CANON. Explicit what-ifs the author is developing; never cited as canon
 Names.md                     the cast register — every named person, Books 1-9; check before coining
 Story Timeline.md            in-series chronology (authoritative on timing)

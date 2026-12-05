@@ -12855,3 +12855,7 @@ On the author's ruling, `Offstage/The Letter from the War Provost.md`: Elara kee
 ### 2026-12-04 - Offstage may hold scenes; The Western Border
 
 On the author's ruling, `Offstage/README.md` *Register* (chronicle, not scene) replaced by *Form: whatever tells it best*: an entry may be an account, a scene or both, because the point of the folder is that it happened canonically and is not in the nine novels; the opening paragraph and CLAUDE.md §5's Offstage entry reworded to match. New `Offstage/The Western Border.md`: Elara gives Tiberian a new commission commanding the border with Uratha; the policy is a hard line both ways with an open hand, which Draskin cannot use; it is Elara's only answer to Belus; Tiberian's order in the author's words. `book9_outline.md`: a fourth option under *Balisha*, what Belus sees in *The Letter*, and Open settled. Pointers in the Letter entry, the README list, and the Tiberian, Elara and Belus sheets; Master List updated.
+
+### 2026-12-04 - Offstage: no prohibition on scenes or chapters
+
+On the author's ruling, `Offstage/README.md` *Form*: there is no prohibition on scenes or full chapters; some entries should be scenes or chapters, chosen by judgement (an account for history that matters for its consequences, a scene or chapter for an event whose weight is in how it happened). Opening paragraph and CLAUDE.md §5 and §7 (layout line, which still said "canon that never got a scene") reworded to match.
