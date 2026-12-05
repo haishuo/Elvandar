@@ -12870,3 +12870,7 @@ On the author's instruction, under the new *Form* rule:
 - `Offstage/The Taking of the Tiger Prince.md`: a short account (*What happened*), then a Kess-POV scene (the palace at the wrong loudness, the hunt through the Green Cities by scent, the realisation on the cellar stairs, *do I look royal to you?*, Tiberian not asking); the old guidance kept under *Notes*, with the crown-still-negotiating facts moved there.
 - `Offstage/The Recruitment of Kalden Erulius.md`: a Kalden-POV scene of Rosik's four-claim pitch in the Amber Palace's small library, with Kalden supplying the siege and the mortgage himself and Rosik answering with the next practical question; the analysis, Salvian Ostrus and *What depends on this* unchanged after it.
 - `Offstage/The Marriage of the Tiger Prince.md`: *The harbor* (with the dockmaster), *The dinner* and *The price* rewritten as scenes; the other sections unchanged.
+
+### 2026-12-04 - The tallow quarrel and the apology six years later
+
+On the author's ruling, `Offstage/The Marriage of the Tiger Prince.md`, *The price*: Irene's overreaction kept and named as the Umberlow pride (right about the favour, wrong about him); Tiberian leaves with "I see" only; two days in Irene's POV in the author's words; he returns with flowers and apologizes, and **she does not**. New section *Six years later*: the author's sketch of her apology after Book 9, ending *I don't know*. `People/Irene Umberlow.md`: the pride added under her Merchant shadow as a real cost. `People/Tiberian Valanar.md`: the quarrel line updated.

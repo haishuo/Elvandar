@@ -24,6 +24,15 @@ takes longer for her to notice when turning one down does the same thing. She ca
 the amount she thinks the family needs in reserve. Every obligation she can now afford to meet
 makes her aware of one more she might have to meet next season.
 
+**The Umberlow pride is in her, and it can genuinely hurt her.** *(Author's ruling, 2026-12-04.)* She has her
+father's independence with less of his rigidity, not none of it. The tallow quarrel is the example: Tiberian was only
+trying to help, and she shouted at him as though he had meant to humiliate her, because a favour from the Crown was
+the thing her house had refused for a generation. **She was right about the favour and wrong about him**, and she
+knew it within a day. He came back with flowers and apologized; **she did not, for six years.** The apology comes
+after Book 9, and when he asks why she never said it, she says *I don't know*. Full account:
+[The Marriage of the Tiger Prince](../Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md), *The price* and
+*Six years later*. **Write her pride as a real cost, never as a charming flaw.**
+
 ### Caretaker (Secondary)
 
 Irene wants the people she loves to be able to lose a day's work, fall ill or make an ordinary

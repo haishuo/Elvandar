@@ -300,8 +300,8 @@ an asset. It is why her talk of holding a cargo for a better offer interests him
 
 **The price quarrel is his intervention shadow in miniature**: someone is overcharging her, so he goes
 and stops it. With Kess he extends freedom without being told. With Irene he has to be told, because her
-bargaining looks to him like a fight he can win on her behalf. He hears it, comes back with a specific
-apology, and before the wedding gives his word to leave the restoration of House Umberlow in her hands.
+bargaining looks to him like a fight he can win on her behalf. He hears it, stays away two days thinking, comes back with a
+specific apology, and never notices that she does not return it; she does, six years later. Before the wedding gives his word to leave the restoration of House Umberlow in her hands.
 **He keeps it.** Do not write the Crown's custom drifting her way, or anyone arranging it for him. See
 [The Marriage of the Tiger Prince](../Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md) and Irene's sheet.
 

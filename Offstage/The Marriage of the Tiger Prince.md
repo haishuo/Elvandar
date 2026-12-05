@@ -247,20 +247,53 @@ more than one good dress. "Every bargain I have, I made. That is the whole of wh
 changed one without asking me."
 
 He stood there and took it. He did not argue. He did not tell her she was overreacting, or that he had meant well,
-though he plainly had. When she had finished he said, "I see," quietly, and then, "I'm sorry," and went.
+though he plainly had. When she had finished he said, "I see," and nothing else, and went.
 
-She sat back down and looked at the ledger without seeing it, and decided that that was that.
+She sat back down and looked at the ledger without seeing it.
+
+**She was right about the favour and wrong about him.** *(Author's ruling, 2026-12-04.)* He had only been trying
+to help, and she had shouted at him as though he had done it on purpose to humiliate her. It was the Umberlow pride,
+the same pride that kept her father out of every cartel's pocket, Sa Ko Ren's included, when Sa Ko's offer was a
+good one: a favour from the Crown Prince was the very thing her house had spent a generation refusing, the house put
+under someone else's power. **That was what she was shouting at**, and he was standing in front of it.
 
 ---
 
-A few days later he came back with flowers. He stood in the counting-room doorway holding them as though he did not
+He did not come to the harbor the following day.
+
+Nor the day after that.
+
+Irene told herself that this was hardly surprising.
+
+A crown prince could have his choice of almost any young woman in Balisha. Why would he willingly spend his time
+with one who had just shouted at him in a counting room?
+
+It was probably for the best.
+
+She wanted very much to believe it, and could not. Her own words went on sounding in her ears. Every evening she
+decided she would apologize for being too harsh, and every evening, a moment later, decided against it. Why should
+**she** be the first to say sorry?
+
+---
+
+On the third day he came back with flowers. He stood in the counting-room doorway holding them as though he did not
 know what one did with flowers either.
 
 "You were right," he said. "I should have asked. I've been thinking about it, and I won't do it again."
 
+She took the flowers. She had had two days to find the words, and they were there, all of them, and her pride
+stood in front of them and would not move.
+
+"Thank you," Irene said.
+
 Irene had been certain the argument was the end of it. She had not expected him to come back, and she had
 certainly not expected him to come back having thought about what she said. **That was when she began to take his
 courtship seriously.**
+
+**She did not apologize. Not that day and not for years.** *(Author's ruling, 2026-12-04.)* He never noticed that
+she hadn't, which made it easier to go on not doing it. This is her shadow and it costs her: the pride that keeps
+her house its own can also keep her from the people she loves. The apology comes six years later, after Book 9;
+see *Six years later*, below.
 
 ## At a ball
 
@@ -329,3 +362,27 @@ Ledger*.
 **What depends on it.** Irene enters Book 8 as Tiberian's wife and as a major character, and the book
 introduces her on the page; this account is how she got there. *(Moved here from a standalone file,
 2026-11-19.)*
+
+## Six years later
+
+*(Author's design, 2026-12-04. After Book 9. The author's sketch:)*
+
+> **Irene:** "Tib, I, um... I owe you an apology."
+>
+> **Tiberian:** "For what?"
+>
+> **Irene:** "Six years ago. You remember... the tallow merchant?"
+>
+> **Tiberian:** "**That**? Irene, that was forever ago! I never held that—"
+>
+> **Irene:** "—no, Tib... **Tiberian**, please let me finish. I was angry at you, but, you were only trying to
+> help. And I treated you like you did it on purpose. That wasn't fair. You said sorry. I never did."
+>
+> **Tiberian:** "Why ever not?"
+>
+> **Irene:** *(quietly)* "I don't know."
+
+**The answer is the scene.** She does know, or half knows, and cannot say it: the Umberlow pride, which she has
+had six years to watch at work in herself. *I don't know* is the most honest thing she can manage, and it is the
+pride's price paid at last, small and late. **Nobody names the pride**, and Tiberian does not press. *Tib* is Kai's
+name for him and, by then, hers; *Tiberian* is the one she reaches for when she needs him to listen.
