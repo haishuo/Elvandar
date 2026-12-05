@@ -12874,3 +12874,10 @@ On the author's instruction, under the new *Form* rule:
 ### 2026-12-04 - The tallow quarrel and the apology six years later
 
 On the author's ruling, `Offstage/The Marriage of the Tiger Prince.md`, *The price*: Irene's overreaction kept and named as the Umberlow pride (right about the favour, wrong about him); Tiberian leaves with "I see" only; two days in Irene's POV in the author's words; he returns with flowers and apologizes, and **she does not**. New section *Six years later*: the author's sketch of her apology after Book 9, ending *I don't know*. `People/Irene Umberlow.md`: the pride added under her Merchant shadow as a real cost. `People/Tiberian Valanar.md`: the quarrel line updated.
+
+### 2026-12-04 - Celestine is not implicated
+
+On the author's ruling, superseding the Master List's 2026-11-19 *Celestine's silence is priced*: refusing Lucien the money and making him swear to stop was the most she could do short of informing, and informing meant his execution while nobody had yet been harmed. Her silence is not a debt or a guilty secret; what it costs her is the lie.
+- `Offstage/The Marriage of the Tiger Prince.md`, *The Vey siblings*: new paragraph giving her answer in her own terms (a nobleman's word to his own sister); the closing passage no longer says she gave Tiberian no warning or that any honest account began with what she knew, and now ends on the lie, the visit she never got, and a grieving sister's *what if* that is nobody else's.
+- `People/Celestine Vey.md`: *Function* adds that turning him in would have meant his death; the confess-her-silence guardrail replaced by *She is not implicated*, and the Lucien-never-names-her guardrail now reads as sparing her an undeserved accusation.
+- `Series Review - Master List.md`: the ruling rewritten, with a note that the old one misapplied CLAUDE.md §3.

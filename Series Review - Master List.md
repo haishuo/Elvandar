@@ -3294,10 +3294,17 @@ after he remarks that Celestine seems very nice. Nessa thinks of him as close to
 is sweet to her date and screams at the waiter. Recorded on the Tiberian, Irene, Nessa and Celestine
 sheets.
 
-**Celestine's silence is priced, author's ruling 2026-11-19.** Her belief in Lucien's promise stands,
-and it is neither naive nor free. It is a fair inference, because Lucien was the circle's money, and it
-is the only belief that let her keep her brother. **Lucien never names her**, so nobody outside House
-Vey learns he went to her. She can never confess the silence and will never be accused of it. **Where
+**Celestine is not implicated, author's ruling 2026-12-04** *(supersedes "Celestine's silence is
+priced", 2026-11-19)*. Her belief in Lucien's promise stands, and it is not naive. It is a fair
+inference, because Lucien was the circle's money, and it is the only belief that let her keep her
+brother. **Refusing the money and making him swear to stop was the most she could do short of
+informing, and informing meant his execution** while nobody had yet been harmed. Her silence is not a
+debt, a secret to confess, or anything the narration holds against her. **What it costs her is the
+lie**: he broke his word to her, and she never saw him again to ask why. Her own *what if* is grief,
+not the book's verdict. *(The 2026-11-19 ruling misapplied CLAUDE.md §3: "does the text charge them"
+is for acts against a character's grain, and protecting her brother is not one; even where a cost is
+owed, it need not be guilt.)* **Lucien never names her**, so nobody outside House Vey learns he went to
+her, which spares her an accusation she did not deserve. **Where
 Lucien's money came from after she refused:** he borrowed against what he expected to inherit, from
 lenders who lend on a promise, which the careful houses on Vessel Street will not. *(Open, not
 decided: that borrowing is a possible way for Irene into the Great Hunt investigation through her own

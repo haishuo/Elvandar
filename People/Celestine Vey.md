@@ -33,8 +33,9 @@ with the ones she does not. It is Nessa who tells Tiberian the difference. Irene
 same manners sound when they are being used against her.
 
 Celestine loves Lucien and has better political judgment than he does. She sees what his plan could
-cost the family, refuses to help him and believes him when he promises to stop. By the time she knows
-better, he is in prison and her father will not let her see him. The conventions she can usually turn
+cost the family, refuses to help him and believes him when he promises to stop. Turning him in would
+have meant his death, and she does not. By the time she knows better, he is in prison and her father
+will not let her see him. The conventions she can usually turn
 to her advantage give her very little room to act when her own family is the one drawing away.
 
 See [The Marriage of the Tiger Prince](../Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md) for the
@@ -50,8 +51,15 @@ courtship, Lucien's arrest and the blue dress.
   belief is not naive and it is not free.** It is a fair inference, since Lucien was the circle's
   money, and it is also the only belief that let her keep her brother. Never write it as simple
   trust.
-- Lucien never names her, and nobody outside House Vey knows she was asked. She can never confess
-  her silence and will never be accused of it. That is what it costs her.
+- **She is not implicated.** *(Author's ruling, 2026-12-04.)* She refused the money and made Lucien
+  swear to stop, which is the most she could do short of informing, and informing meant his execution
+  at a point when nobody had been harmed. Never write her silence as a debt or a guilty secret, and
+  never have anyone, the narration included, hold it against her. **What it costs her is the lie.**
+  She staked everything on her brother's word, he broke it, and her father kept her from ever seeing
+  him again to ask why. Any self-reproach she feels is a grieving sister's *what if*, never the book's
+  verdict, and never *I should have informed on him*.
+- Lucien never names her, and nobody outside House Vey knows she was asked. That spares her an
+  accusation she did not deserve, and that her father feared would fall on the whole house anyway.
 - **House Vey was a hunting house**, and her father hunted before Elara's ban. She was too young to
   remember it and never saw the prey. What she thinks of it now is open; do not settle it in passing.
 - Her grief is real. Let it coexist with the vanity, affection and social cruelty she brought into

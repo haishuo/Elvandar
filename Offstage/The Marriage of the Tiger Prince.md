@@ -320,18 +320,27 @@ told him to stop seeing his friends and put an end to it. Lucien promised he wou
 It was not a foolish thing to believe. Lucien was the money, and without it his friends had been young
 men complaining at parties. It was also the only thing she could believe and still keep her brother.
 
+**She did the most she could do short of informing, and informing meant his death.** Treason was a
+capital crime, and at that moment nobody had been killed and nothing had been attempted. Had anyone
+asked her, her answer was ready. *They are a lot of angry young men, and they have hurt no one. There is
+still time to end it, above all if the man paying for it walks away. Would you have me disbelieve my own
+brother? He swore to me he would stop seeing them. Is a nobleman's word to his own sister worth nothing
+now?* That was not an excuse. It was the plain truth about the choice in front of her.
+
 He went on with it and kept it from her. He borrowed against what he expected to inherit, from lenders
 willing to advance money on a promise, which the careful houses on Vessel Street would not.
 
 His arrest was how Celestine learned he had lied. She tried to visit him in prison. Her father forbade
 it. He feared that a visit from his daughter would be taken as a show of solidarity with Lucien and
-give the court reason to suspect the rest of House Vey. She never got to see her brother in prison.
+give the court reason to suspect the rest of House Vey. She never got to see her brother in prison, and
+never got to ask him why.
 
 Lucien was tried and publicly executed for high treason with the other ringleaders. He never named
-his sister, and nobody outside House Vey learned that he had gone to her. Celestine had
-refused him outright. She had also trusted his promise and given Tiberian no warning. She had meant
-to marry the prince. Now any honest account she could give him began with how much she had known
-about the threat to his life.
+his sister, and nobody outside House Vey learned that he had gone to her. **What she carries is the
+lie.** She had staked her brother on his word, and he broke it to her face and went on breaking it for
+months. If she asks herself afterward whether she ought to have pressed him harder or watched him more
+closely, that is a grieving sister's question, and nobody else's. She has nothing to confess, and the
+story does not ask her to.
 [The Children of the Great Hunt](The%20Children%20of%20the%20Great%20Hunt.md) records Lucien's part
 in the conspiracy and its defeat.
 
