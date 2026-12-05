@@ -179,6 +179,10 @@ it with a better trader, whose primary is also Merchant. **What kills him is pro
 **He is a bureaucrat, and he thinks in procedure.** When Belus's strike fails, Draskin declares him in rebellion
 and **does not understand that he has started a civil war.** He expects the Ilhamori to arrest Belus and that to
 be the end of it, because that is how it would be handled *bureaucratically*. To him a rebellion is a warrant.
+**The declaration is provisional and he never puts it to the Council for confirmation, because he cannot count five**
+*(author's ruling, 2026-12-04)*; he treats it as settled anyway, in every order and proclamation, and everyone knows
+it is not settled law. It is the vote's method again: stay inside the letter, and never ask the question you might
+lose.
 
 **The Ilhamori go to make the arrest, and Ruby soldiers stop them.** That is the first time he begins to
 understand that events are moving in a direction he can no longer control

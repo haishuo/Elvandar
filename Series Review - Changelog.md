@@ -12803,3 +12803,7 @@ On the author's ruling, `book8_outline.md`, *The Closure*: no vote and **no form
 ### 2026-12-04 - Draskin's declaration is provisional
 
 On the author's ruling, the Scholar-King's declaration of a Provost in rebellion is provisional and needs confirmation by five of the seven Provosts. `Places/Uratha/The Government of Uratha.md`: new paragraph after the suspension and treason rules (unconfirmed, it is not a finding of treason and does not vacate the seat; the Scholar-King's control of vote dates means it can stand unconfirmed). `book9_outline.md`: *A real treason* becomes *A rebel, provisionally*; the "contested" paragraph rewritten (Draskin never calls the vote, the war overtakes it, Belus is never legally a traitor and did exceed his authority, both sides still claim the constitution); Balisha's *Back Belus* option reworded; the trial observation now names the charge as exceeding his authority. `People/Kandor Belus.md`, *What He Did*, and the Master List's Book 9 entry follow.
+
+### 2026-12-04 - Draskin treats the declaration as settled
+
+On the author's ruling: Draskin treats the unconfirmed declaration as settled, in every order and proclamation, while everyone knows it is far from settled law. Added to `book9_outline.md`, *The Strike on the Ivory Tower* (with the author's analogy of a "military action" that avoids asking the legislature for a declaration of war), and to `People/Leowin Draskin.md`, *A Politician, Not a General*.

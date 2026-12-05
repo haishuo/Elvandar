@@ -170,7 +170,10 @@ declare a sitting Provost in rebellion on his own authority, but only provisiona
 by the Council, five of the seven Provosts. **That vote never happens.** Draskin sets the dates of Council votes and
 never puts it, because he cannot count five: Onyx and Amethyst are his, and the other three would have to come from
 the Towers that just voted to remove him. A confirmation vote he lost would end the declaration in public. Then the
-war overtakes it. **So Belus is never legally a
+war overtakes it. **Draskin treats it as settled anyway**: Belus is the traitor in every order, letter and
+proclamation from Ivory, and the Ilhamori act on it. **Everyone knows it is far from settled law**, Draskin included.
+*(The author's analogy: a head of state calling a war a "military action" so as never to ask the legislature for a
+declaration.)* **So Belus is never legally a
 traitor, and he did exceed his authority**; both are true, and neither cancels the other. Both sides can still
 claim the constitution: Draskin's declaration is lawful while it stands, and Belus's side can say it was never
 confirmed. **Neither has clean hands.** That is what makes it a civil war rather than a suppression. And the
