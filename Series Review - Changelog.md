@@ -12851,3 +12851,7 @@ On the author's ruling, new `Offstage/The Letter from the War Provost.md`: the K
 ### 2026-12-04 - Uratha burns anyway
 
 On the author's ruling, `Offstage/The Letter from the War Provost.md`: Elara keeps Balisha from setting the fire, not Uratha from burning; Uratha burns anyway in its civil war, by no Balishan hand, so her *you've just guaranteed Uratha burns* comes true in a way she did not mean. Unpointed. `People/Elara Valanar.md` follows.
+
+### 2026-12-04 - Offstage may hold scenes; The Western Border
+
+On the author's ruling, `Offstage/README.md` *Register* (chronicle, not scene) replaced by *Form: whatever tells it best*: an entry may be an account, a scene or both, because the point of the folder is that it happened canonically and is not in the nine novels; the opening paragraph and CLAUDE.md §5's Offstage entry reworded to match. New `Offstage/The Western Border.md`: Elara gives Tiberian a new commission commanding the border with Uratha; the policy is a hard line both ways with an open hand, which Draskin cannot use; it is Elara's only answer to Belus; Tiberian's order in the author's words. `book9_outline.md`: a fourth option under *Balisha*, what Belus sees in *The Letter*, and Open settled. Pointers in the Letter entry, the README list, and the Tiberian, Elara and Belus sheets; Master List updated.

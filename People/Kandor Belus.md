@@ -170,7 +170,8 @@ He has no relationship with the Valanars to speak of, except **one letter**. *(A
 `book9_outline.md`, *The Letter*.)* When Tiberian makes rumblings of war in the west, Belus writes secretly to the
 Empress, begging Balisha to stay its hand: an invasion would make Draskin Uratha's defender and Belus either his
 soldier or a foreign puppet. He sends it through a broker he cannot identify, the Orb Weaver, and he never learns
-whether it arrived; it did, and the Empress chose not to answer
+whether it arrived; it did, and the Empress chose not to answer in writing; she answered with the border, which he
+can see ([The Western Border](../Offstage/The%20Western%20Border.md))
 ([The Letter from the War Provost](../Offstage/The%20Letter%20from%20the%20War%20Provost.md)). What Balisha does is otherwise a foreign power's choice, seen from outside.
 
 ---

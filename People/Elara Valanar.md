@@ -298,7 +298,9 @@ own sake. Never write the handover as easy, and never let anyone, including her,
 begging Balisha not to invade, she wants the war more than Tiberian does, and she decides against it: she leaves the
 man who imprisoned her in office and unsays her own *Uratha burns*. **Uratha burns anyway**, in its own civil war
 and by no Balishan hand; her line comes true in a way she did not mean, and nobody points at it. **She does not answer the letter**, because a
-reply would put the puppet charge in his hand as well as hers. Off the page, always.
+reply would put the puppet charge in his hand as well as hers. Off the page, always. **Her answer is the border**
+([The Western Border](../Offstage/The%20Western%20Border.md)): she gives Tiberian command of it, hard both ways and
+open to anyone fleeing, and trusts the son who wanted to cross it with not crossing it.
 
 ---
 

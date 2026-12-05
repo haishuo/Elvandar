@@ -273,6 +273,10 @@ checked**, and should be before anything rests on this.
 - **Back the Council, not the man**: the four Towers and the constitution against both of them. The hardest
   to make work, because the Council cannot field an army and Belus can.
 
+**What Balisha actually does is a fourth thing** *(author's ruling, 2026-12-04)*: **a hard border that runs both
+ways, with an open hand.** It never crosses; it takes in anyone fleeing the war, from either side; and it meets any
+Urathan force that follows them onto Balishan soil. Tiberian commands it. Account and order: [The Western Border](../Offstage/The%20Western%20Border.md).
+
 **Elara is still Empress.** *The torch passes* in Book 8 concerns who carries the story, not the crown, so
 Balisha's decision on Uratha is formally hers. *Proposed, not ruled:* if the twins ever have to hold back a
 parent, that is somewhere this family has never been. It must survive rule 2 against Elara's sheet first.
@@ -311,7 +315,9 @@ outside*, below): when he needs a channel west that no Urathan can read, it is t
 exactly whose hands the letter passes through; Belus never does.** Nobody points at it.
 
 **He never learns whether it arrived.** The camera stays on him, and the book does not cut to Kaha'an for this.
-What he sees is only what does not happen: no army comes.
+What he sees is only what does not happen, and one thing that does: no army comes, and the people who run west
+are taken in. **That is the Empress's only answer**, sent in deeds because a letter would endanger him
+([The Western Border](../Offstage/The%20Western%20Border.md)). Nobody tells him so; he can read it or not.
 
 **Canonically it arrives, off the page, and the account is in `Offstage/`:** [The Letter from the War Provost](../Offstage/The%20Letter%20from%20the%20War%20Provost.md). The Valanars
 receive it; Elara decides against invasion and does not answer him; Melina reads it to Tiberian, who is annoyed and
@@ -518,9 +524,8 @@ life, and the nod means it.
 - **How the other four Towers answer** the declaration. **Sapphire's answer is settled** *(author's ruling,
   2026-12-04)*: it sides with Belus only in law, holding that Draskin overstepped, and takes no part in the
   fighting; it is the Tower of law, history and literature, not of war.
-- **What Balisha does**, and whether the Alliance's terms bear on it. **Settled in part**: it does not invade
-  (*The Letter*). Whether it backs the Council, stands aside, or helps in some way short of an army is open, and
-  so is how Elara takes the letter.
+- **What Balisha does** is settled: it does not invade, and it holds a hard border with an open hand (*The
+  Letter*; [The Western Border](../Offstage/The%20Western%20Border.md)). Whether the Alliance's terms bear on any of it is still unchecked.
 - **Strict single POV or a secondary thread.** Book 4's strictness is the leaning; a Melina thread would bring
   back the Orb Weaver and Irene from inside, at the cost of what makes the book distinctive.
 - **The twins' long conversation** (`book8_outline.md`, *The Ledger*): paid here, in Book 8's close, or in

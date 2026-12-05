@@ -221,6 +221,12 @@ it: an invasion would hand Draskin the perfect emergency and make Belus a foreig
 ([The Letter from the War Provost](../Offstage/The%20Letter%20from%20the%20War%20Provost.md)), and it is not the
 twins' argument again: the restraint is Belus's, and Tiberian does not fight it.
 
+**Then his mother gives him the border.** *(Author's ruling, 2026-12-04;
+[The Western Border](../Offstage/The%20Western%20Border.md).)* A new commission, command of Balisha's border with
+Uratha: nobody crosses into Uratha on his orders, anyone fleeing the war is taken in, and any Urathan force that
+follows them onto Balishan soil is met there. *I trust you understand my meaning.* At Silaris he went around
+authority; here he is given it, and spends it holding a line he wants to cross.
+
 She's not wrong. Tiberian's compassion-fury, the defining synthesis of his character, is precisely what the Provosts should be afraid of. But the rescue requires Melina's intelligence work to locate their parents — spy thriller investigation, piecing together the truth about the Globehall — and when Tiberian reaches Xion and Elara, the three of them face the same impossible choice: how to end the horror of the Globehall without becoming monsters themselves.
 
 **He learns about the Orb Weaver in Book 8, from his wife.** Irene finds it, refuses Melina's request to keep

@@ -60,6 +60,7 @@ shut. Here a letter from a stranger does what her authority could not. She notic
 - **The restraint is the first of two.** Here she leaves Uratha's crisis to Uratha by holding back. At the end of
   Book 9 she hands Draskin himself to a Sapphire court instead of trying him. The second goes further than the
   first, and the books charge her for both.
-- **What Balisha does short of invading** is not settled by this account.
+- **What Balisha does instead** is in [The Western Border](The%20Western%20Border.md): a hard line both ways, an
+  open hand to anyone fleeing, and Tiberian in command of it.
 
 Placement on the page: [Book 9's outline](../Book%209%20-%20Fair%20Game/book9_outline.md), *The Letter*.

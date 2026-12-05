@@ -2,10 +2,10 @@
 
 Things that happened in this world and are not shown in any book.
 
-**These are canon.** Not drafts, not speculation, not maybes — settled authorial history that simply
-never got a scene. The nearest comparison is the way a legendarium sits underneath the novels written
-from it: this is the material the books stand on, told as account rather than as scene. A later pass may
-dramatise any of it, and until then a contradiction with what is written here is a **bug**, on the same
+**These are canon.** Not drafts, not speculation, not maybes — settled authorial history that happened
+in Elvandar and is not in any of the nine novels. The nearest comparison is the way a legendarium sits
+underneath the novels written from it: this is the material the books stand on, told as account, as scene,
+or both. A book may later take any of it onto its own pages, and until then a contradiction with what is written here is a **bug**, on the same
 terms as a contradiction with a character sheet.
 
 ## What belongs here
@@ -23,8 +23,11 @@ Three tests. An entry needs all three, and the third is the one that decides it.
 the consequence for that character; book outlines carry only what that book needs. Do not restate an
 entry in three places — that is how the ch8 beat draft came to describe a chapter that no longer existed.
 
-**Register:** chronicle, not scene. Tell it. If it wants dialogue and staging, it wants to be a chapter,
-and the decision to make it one is a decision about a book.
+**Form: whatever tells it best.** *(Author's ruling, 2026-12-04; replaces "chronicle, not scene".)* An entry
+can be an account, a scene, or both, and a scene is often the more compact and the more useful. **The point of the
+folder is that it happened in Elvandar, canonically, and for whatever reason it is not in one of the nine novels.**
+The form does not change that. A scene here is canon on the same terms as an account, and it follows house style.
+If a book later takes the event onto its own pages, the book becomes the source and the entry points at it.
 
 ---
 
@@ -44,3 +47,4 @@ One file per story. Each stands alone; cross-references between them are links.
 - [The Partition of Erulius](The%20Partition%20of%20Erulius.md)
 - [Draskin's Three Terms](Draskin%27s%20Three%20Terms.md)
 - [The Letter from the War Provost](The%20Letter%20from%20the%20War%20Provost.md)
+- [The Western Border](The%20Western%20Border.md)

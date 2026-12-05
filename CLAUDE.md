@@ -309,8 +309,8 @@ and the flags never retired. A flag that outlives its problem is worse than no f
 reader trusts it and cuts good material. C-6 pointed at the best passage in ch25 and nearly got
 it deleted.
 
-**`Offstage/` is canon that never got a scene.** Settled authorial history — the taking of the Tiger
-Prince between Books 6 and 7, and whatever follows it — told as account rather than as scene, **one
+**`Offstage/` is canon that is not in any of the nine novels.** Settled authorial history — the taking of
+the Tiger Prince between Books 6 and 7, and whatever follows it — told as account, as scene, or both, **one
 file per story**, with the entry tests in `Offstage/README.md`. **It binds
 on the same terms as a character sheet:** a contradiction with it is a bug, not an alternative reading. An
 entry earns its place only if something in the books depends on it being true; if nothing downstream rests
