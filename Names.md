@@ -148,7 +148,7 @@ See [The Marriage of the Tiger Prince](Offstage/The%20Marriage%20of%20the%20Tige
 
 | Name | Who | Register |
 |---|---|---|
-| **Corran Wyle** | Urathan ambassador in Kaha'an. Sapphire-trained, serving in the foreign service that answers to the Onyx Provost; honest, outside the conspiracy, and managed by it. Sheet to follow once the Book 8 progression is agreed | Urathan vernacular |
+| **Corran Wyle** | Urathan ambassador in Kaha'an. Sapphire-trained, serving in the foreign service that answers to the Onyx Provost; honest, outside the conspiracy, and managed by it. See `People/Corran Wyle.md` | Urathan vernacular |
 
 **Coined 2026-12-04, chosen by the author.** C and W were free in Book 8. *Corran* was rejected for Book 6 on sound,
 a fourth hard-K onset beside *Kess*, *Kai* and *Kael* (see *Coined 2026-08-14*, below), and the same test was run

@@ -182,6 +182,8 @@ Uratha maintains extensive transportation systems:
 
 These networks are designed primarily to facilitate scholarly exchange rather than commerce, with access to the fastest couriers restricted by academic rank.
 
+- **Uratha's relay, unfinished** *(author's ruling, 2026-12-04)* \- Uratha studied Hauren's relay and has built part of a network of its own, to its own specification and not linked to Balisha's. It lacks Kaha'an's money to finish it, and cross-Tower funding needs the Council. Some Towers' sites are on it; **it was meant to reach the Ivory Tower and is perpetually "two years from completion"**. Word from the capital to Kaha'an therefore goes by rider to Balisha's relay head, two or three days, and is instant from there. See `Places/Kaha'an/Hauren_ The Lost City of Gears.md`, *The Relay*.
+
 ### Water Management
 
 Water infrastructure represents some of Uratha's most impressive engineering:

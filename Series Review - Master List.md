@@ -3478,7 +3478,7 @@ grey); and **Sapphire's Provost is at the Onyx Tower**, where the evidence of On
 his examination, so the rule-1 question of why he is "away" is answered. **Further ruling, same day:** Onyx gives him the
 run-around (rooms unavailable, evidence lost in storage), and **Draskin deliberately times the summons to miss him**:
 lawful notice, technically enough time, served while he is known to be inside Onyx. Onyx supplied the Globehall's
-security and the material and people that held Elara and Xion. **Open, in the Book 9 outline:** where the book opens. Book 8's outline now carries the closure (*The Closure*). **The ambassador is named: Corran Wyle** (`Names.md`, Book 8), Sapphire-trained in Onyx's foreign service; his sheet is still owed. If he appears in Book 9, test his name aloud beside *Kandor*. Links repointed in the Book 8 outline, the Belus and Draskin sheets, *The
+security and the material and people that held Elara and Xion. **Open, in the Book 9 outline:** where the book opens. Book 8's outline now carries the closure (*The Closure*). **The ambassador is named: Corran Wyle** (`Names.md`, Book 8), Sapphire-trained in Onyx's foreign service; his sheet is `People/Corran Wyle.md`. If he appears in Book 9, test his name aloud beside *Kandor*. Links repointed in the Book 8 outline, the Belus and Draskin sheets, *The
 Government of Uratha*, the Story Timeline and this file.
 
 ### Information is instant, people aren't — no portals or teleportation, author's ruling, 2026-12-04
@@ -3512,10 +3512,11 @@ deputed to carry the commission; Onyx first, then the parents turn it back throu
 guarded by the classified Ilhamori unit; Draskin absent. Lie-detection, mind-reading and portals, all struck the same
 day, are why none of this can be shortcut.
 
-**Still owed, and recorded here so they are not lost:** a sheet for Corran Wyle; the relay's reach in
-`Places/Kaha'an/Hauren_ The Lost City of Gears.md` (*The Relay*) and Uratha's partial network in `Places/Uratha/The
-Physical Geography of Uratha.md`; Irene's sheet (the commission), Kess's (Book 8), Tiberian's (the governance scene,
-the rescue force), Draskin's (the improvised cover and the closure); the Story Timeline's Book 8 intervals. **Open:**
+**Carried into the sheets and place files the same day:** `People/Corran Wyle.md` (new); the relay's reach in
+`Places/Kaha'an/Hauren_ The Lost City of Gears.md` (*Where it reaches, and where it stops*) and Uratha's unfinished
+network in `Places/Uratha/The Physical Geography of Uratha.md`; Irene (the commission), Kess (*Book 8: Uratha*),
+Tiberian (the governance scene, the rescue force), Draskin (*Book 8: The Patches*). **Still owed:** the Story
+Timeline's Book 8 intervals. **Open:**
 which royal house the twins withdraw to; whether Onyx checks it (a line at most).
 
 ### Tiberian's household guard is several hundred — author's ruling, 2026-12-04

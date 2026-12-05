@@ -127,6 +127,16 @@ she appointed herself to and then failed. **She becomes his protector by her own
 only mechanism available to a woman who takes no orders and owes nobody anything. By Book 7 she does not
 leave any more — and she is still not his soldier.
 
+### Book 8: Uratha
+
+*(Author's ruling, 2026-12-04. Placement: `Book 8 - Shattered Mirror/book8_outline.md`, *The Rescue*.)* **She goes
+to Uratha with him**, not as one of his guard and not on his orders. **Where the Tiger goes, the Wolf follows**, and
+the court knows it so well that her absence needs no cover at all. **Never give the page a line accounting for her.**
+
+**Her instrument is the one the rescue needs.** She tracks by scent on ground she has never walked, so in the Onyx
+Tower's corridors and in the passage back to the Ivory Tower she is the one who finds the way. **Melina plans; Kess
+finds.** Tactical fluency, strategic innocence: she has no part in the plan and does not need one.
+
 ---
 
 ## Relationships

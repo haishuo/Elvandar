@@ -350,6 +350,20 @@ books**, and the relay is a Book 5-and-later fact.
 **By Book 7 it is unremarkable and fully built**, which is roughly twenty years on and more than enough
 room. Books 5 and 6 sit in between and may use it or not as they need; nothing yet depends on the answer.
 
+### Where it reaches, and where it stops — author's ruling, 2026-12-04
+
+**Balisha's relay runs the Golden Path and stops at Balisha's end of it.** It does not reach Uratha. **Uratha studied
+the relay, wanted its own, and has built part of one**, to its own specification and **not linked to Balisha's**: two
+networks, the way two nations can each have railways without the railways joining. Kaha'an got its chain fast
+because it was rich enough to pay for it; Uratha has the specifications without the money, and cross-Tower funding
+needs the Council. **Its network was meant to reach the Ivory Tower and has been "two years from completion" for
+longer than anyone admits.** Some Towers' sites are on it; the capital's centre is not.
+
+**So word from the Urathan capital to Kaha'an is two or three days by rider to Balisha's relay head, and instant from
+there.** The rule holds at the frontier exactly as it holds on the road: word is instant only between two points on
+the chain. **Book 8 depends on this**: a sovereign held in the Urathan capital cannot be heard from the same day, and
+the first silence takes days to register (`Book 8 - Shattered Mirror/book8_outline.md`, *The State Visit*).
+
 ## Implications of Rediscovery
 
 ### For Kaha'an

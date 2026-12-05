@@ -53,6 +53,28 @@ Council hides behind. He reads everything correctly and believes what is useful.
 
 ---
 
+## Book 8: The Patches
+
+*(Author's ruling, 2026-12-04. Events in `Book 8 - Shattered Mirror/book8_outline.md`, *The Silence* and *The
+Closure*.)* **He did not plan a cover story.** Elara finding the Globehall is an emergency, and his only aims are to
+silence her and make Xion unlock it. **There is no explanation until someone asks**, and the first to ask is the
+escort's captain at the Ivory Tower's door. Draskin makes something up on the spot. It only has to be somewhat
+plausible, and it is not good. **Every time somebody pokes a hole in it, he patches it**, which is why the answers
+"shift subtly each time".
+
+**Every patch is spoken and reported, never written in the Empress's hand.** A forged letter from a sovereign would be
+a capital exhibit against its author, and he will not manufacture evidence of his own crime. So the one thing that
+would end the questions is the one thing he cannot produce.
+
+**The closure is where the patching runs out.** He closes the Ivory Tower to every inquiry about the Valanars, the
+Council's included, without a Council decree: grey rather than plainly unlawful, which is his register. It is not a
+strategy; it is what he does when the improvisation will not hold.
+
+**This is the first time the reader sees him outside his instrument** (Guardrail 2). At a table, in the Council,
+with lawful notice, he is very good. Running a cover-up in an emergency is not that, and the patches show it. **He has
+no on-page interior in Book 8 either**: the reader sees only the answers, second-hand, through Melina and the
+ambassador. **The family does not meet him in Book 8.**
+
 ## Why He Does Not Give Up
 
 **The obvious question is why he does not surrender, accept arrest, and let Uratha survive.** The answer is the

@@ -194,6 +194,22 @@ When their parents don't return from the diplomatic mission to Uratha, Tiberian'
 
 Elara, imprisoned and defiant, promises the Urathan Provosts exactly what they should fear: "My son has his father's compassion and my fury. You've just guaranteed Uratha burns."
 
+**He governs while they are gone, under a commission, not a regency.** *(Author's rulings, 2026-12-04; placement in
+the Book 8 outline, *Balisha Without Its Empress* and *The Rescue*.)* Before she left, Elara commissioned him to
+preside over the ordinary business of the realm, with war, treaty and the Crown reserved to her. **The army is not his
+to march**, which is what Melina's brake points at when his first instinct is to march on Uratha. When a courtier
+raises the law for an incapacitated sovereign — *we must at least consider the possibility that Her Majesty may not
+return* — **he answers out loud: *My mother.*** It is proportionate to who he is: he is being asked what to do if his
+parents never come home, and he says so in the room. He presides, so his refusal ends it, and Melina does not have
+to rescue or translate him. *The march was about getting them back; this is about refusing to give them up.*
+
+**For the rescue he takes about twenty of his own household guard**, picked from the several hundred sworn to him, and
+Kess comes because she always does. Not the army: war is reserved, and the target is an ally. At Silaris he charged
+against his parents' wishes and learned that the charge makes its own casualties; **here his force is the opening for
+Melina's plan, not the plan.** At home the cover is his withdrawal from court, which everyone who saw him answer *My
+mother* believes, and **he deputes Irene to carry the commission while he is gone** — his decision, and the seat he
+leaves to the woman who would not lie to him.
+
 She's not wrong. Tiberian's compassion-fury, the defining synthesis of his character, is precisely what the Provosts should be afraid of. But the rescue requires Melina's intelligence work to locate their parents — spy thriller investigation, piecing together the truth about the Globehall — and when the twins finally reach Xion and Elara, they face the same impossible choice: how to end the horror of the Globehall without becoming monsters themselves.
 
 **He learns about the Orb Weaver in Book 8, from his wife.** Irene finds it, refuses Melina's request to keep
