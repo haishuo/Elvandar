@@ -175,7 +175,8 @@ a foreign power's choice, seen from outside.
 
 ### Physical Presence
 
-**Not yet set.** Do not invent it in a draft.
+**He is 52 at the end of Book 9** *(author's ruling, 2026-12-04)*: forty years, the sentence he nods to, would run
+to 92. **Everything else is not yet set.** Do not invent it in a draft.
 
 ### Voice
 

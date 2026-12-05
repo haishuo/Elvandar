@@ -12831,3 +12831,7 @@ On the author's ruling, `Places/Uratha/Uratha_ The Land of Scholars.md`, *The Sa
 ### 2026-12-04 - Sapphire rewritten around justice
 
 On the author's instruction, after a proposed eighth Tower of law was weighed and set aside (the seven-seat arithmetic, Book 3 ch5's skyline and the gem scheme all rest on seven), `Places/Uratha/Uratha_ The Land of Scholars.md`, *The Sapphire Tower*, rewritten: now the *College of Law, History, and Records*, whose purpose is justice; its courts and its records; its graduates' administrative ubiquity recast as a side effect, and *knowing which question not to ask* as a habit its clerks learn in other departments' service, not the Tower's character. `People/Corran Wyle.md` follows (his habit is the service's, not the Tower's), and the History Provost's line in `Places/Uratha/The Government of Uratha.md` now names law and the courts.
+
+### 2026-12-04 - Belus's age
+
+On the author's ruling, Kandor Belus is 52 at the end of Book 9, so the forty years he accepts is the rest of his life. Recorded in `People/Kandor Belus.md`, *Physical Presence*; the owed item cleared in `book9_outline.md`, *The Judgment of Kandor Belus*, and in the Master List.

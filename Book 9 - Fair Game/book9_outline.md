@@ -448,7 +448,8 @@ Draskin.
 - **It lands once.** *Belus stared at the magistrate* is the weight; *This court is adjourned* is the flat line.
   Do not write past it.
 
-**Owed before it is drafted.** Belus's age, which must make forty years the rest of his life; and *no less than
+**Belus is 52 at the end of the book** *(author's ruling, 2026-12-04)*, so forty years runs to 92: the rest of his
+life, and the nod means it. **Still to fix in the sketch:** *no less than
 forty years* reads as a statute's minimum, where a court passing sentence would say *forty years*.
 
 ---

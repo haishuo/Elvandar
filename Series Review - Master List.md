@@ -3525,7 +3525,7 @@ not knowing the court will remit the sentence to time served in the same judgmen
 death sentence reaches him as news first, so the book has one courtroom and lands once; nobody compares the two men.
 Placed in `book9_outline.md`, *The Judgment of Kandor Belus*, with the author's sketch; the sentencing powers are in
 `Places/Uratha/The Government of Uratha.md`, *Courts and sentencing*. **Sapphire sides with Belus only in law** and
-takes no part in the war. **Owed before drafting:** Belus's age.
+takes no part in the war. **Belus is 52 at the end of Book 9** (author's ruling, 2026-12-04), so forty years is the rest of his life.
 
 ### Melina never finds the Globehall — author's ruling, 2026-12-04
 
