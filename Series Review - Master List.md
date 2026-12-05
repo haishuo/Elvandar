@@ -3479,7 +3479,7 @@ his examination, so the rule-1 question of why he is "away" is answered. **Furth
 run-around (rooms unavailable, evidence lost in storage), and **Draskin deliberately times the summons to miss him**:
 lawful notice, technically enough time, served while he is known to be inside Onyx. Onyx supplied the Globehall's
 security and the material and people that held Elara and Xion. **Open, in the Book 9 outline:** where the book opens. **Book 8's outline does not yet carry the closure**, which Book 9 now
-cites; it lands with the Book 8 progression under review. Links repointed in the Book 8 outline, the Belus and Draskin sheets, *The
+cites; it lands with the Book 8 progression under review. **The ambassador is named: Corran Wyle** (`Names.md`, Book 8), Sapphire-trained in Onyx's foreign service; his sheet lands with the same progression. If he appears in Book 9, test his name aloud beside *Kandor*. Links repointed in the Book 8 outline, the Belus and Draskin sheets, *The
 Government of Uratha*, the Story Timeline and this file.
 
 ### Information is instant, people aren't — no portals or teleportation, author's ruling, 2026-12-04

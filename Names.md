@@ -144,6 +144,18 @@ day. Neither has ever said so to the other on the page.
 
 See [The Marriage of the Tiger Prince](Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md).
 
+## Book 8
+
+| Name | Who | Register |
+|---|---|---|
+| **Corran Wyle** | Urathan ambassador in Kaha'an. Sapphire-trained, serving in the foreign service that answers to the Onyx Provost; honest, outside the conspiracy, and managed by it. Sheet to follow once the Book 8 progression is agreed | Urathan vernacular |
+
+**Coined 2026-12-04, chosen by the author.** C and W were free in Book 8. *Corran* was rejected for Book 6 on sound,
+a fourth hard-K onset beside *Kess*, *Kai* and *Kael* (see *Coined 2026-08-14*, below), and the same test was run
+here: Book 8 speaks no hard-K personal name on the page. **The standing hazard is Book 9**, which is told from
+*Kandor* Belus: *KAN-dor* and *KOR-an* share a hard-K onset, two syllables and an *r*. The author kept the name
+knowing it. If Wyle appears in Book 9, say the two aloud together before drafting the scene.
+
 ## Houses and factions
 
 | Name | Who |
