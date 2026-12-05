@@ -12811,3 +12811,7 @@ On the author's ruling: Draskin treats the unconfirmed declaration as settled, i
 ### 2026-12-04 - The judgment of Kandor Belus
 
 On the author's design, Book 9 ends with Belus's own judgment. `book9_outline.md`: new section *The Judgment of Kandor Belus* (his voluntary submission, the charge of exceeding his authority, the verdict standing, the author's exploratory sketch, the nod as the scene, the constraints, and what is owed: his age, and *forty years* for *no less than forty years*); *Whose eyes* now settles the return to Belus, with Draskin's sentence arriving as news; the rule-4 observation replaced; Open updated (Sapphire's answer settled: it sides with Belus in law only and does not fight; the ending settled apart from how the war is won). `Places/Uratha/The Government of Uratha.md`: new *Courts and sentencing* (removal from office as part of a sentence for exceeding an office's authority; remitting or suspending a sentence in the same judgment; time held counts). `People/Kandor Belus.md`, *Book 9*, and the Master List follow.
+
+### 2026-12-04 - Rule 1 is a contradiction check
+
+On the author's ruling, `CLAUDE.md` §1: rule 1 rewritten from "If something becomes logically incoherent, the plot changes" to a plot-hole rule (a direct contradiction with what is written means stop and discuss, and either side may change), with a new entry, *Rule 1 is a contradiction check, not a documentation check*: a gap in the canon is room to build, never a finding or a prohibition.

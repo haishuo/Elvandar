@@ -32,7 +32,10 @@ lower number wins. Every proposed change gets checked against these in order.
    Those are real reasons. Inside the body of the book they are also rare: assume the move is
    wrong roughly ninety-nine times in a hundred, and if the argument is not one you would write
    down, don't make it.
-1. **Things must make sense.** If something becomes logically incoherent, the plot changes.
+1. **Things must make sense: no plot holes.** If what we are about to write directly contradicts something already
+   written, stop and discuss, because one of them has to change, and it may be the old one. Events must arise from
+   established characters, circumstances and world mechanics, without any of them behaving inconsistently to suit the
+   plot.
 2. **Characters must behave like themselves.** No changing people's personalities to make a
    point. *The plot serves at the sufferance of characterization, never vice versa.*
 3. **Scenes designed for one emotion — wonder, joy, triumph, despair — stay that way.**
@@ -41,6 +44,24 @@ lower number wins. Every proposed change gets checked against these in order.
    *not* conflict with 1, 2, or 3 is it permitted to exist.
 
 A fix that is elegant, resonant, and loses on rule 2 is not a fix. Say so and drop it.
+
+### Rule 1 is a contradiction check, not a documentation check — author's ruling, 2026-12-04
+
+**Rule 1 fires on a contradiction, never on a gap.** "Nothing in the files establishes X" is not a finding; missing
+information is not a negative observation. If the story needs a mechanic the canon has not written yet, **writing it
+is the job**: Hauren's workings did not exist before Book 3, House Umberlow's practices before Irene, or the
+arrangements for an Empress's long absence before Book 8. The story raised each question, and the answer was built.
+
+**And it is not a prohibition even when it fires.** A contradiction means stop and discuss, because the two cannot
+both stand. The new thing may be better, and then the old thing changes.
+
+**So sort every Rule 1 concern before raising it.** If it *contradicts* something written, quote the line; that is a
+real finding. If the canon is merely *silent*, it is not a finding: propose the mechanism that fits the world and the
+scene, and build it. **Never phrase a gap as a prohibition** ("no one in Uratha holds a power of mercy").
+
+*This entry exists because the misreading recurred, and in one direction: treating the undocumented as forbidden. Most
+recently it nearly argued the Book 9 judgment of Kandor Belus out of existence, on the grounds that no file mentioned
+clemency.*
 
 ### Corollaries
 
