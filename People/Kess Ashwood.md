@@ -133,8 +133,9 @@ leave any more — and she is still not his soldier.
 to Uratha with him**, not as one of his guard and not on his orders. **Where the Tiger goes, the Wolf follows**, and
 the court knows it so well that her absence needs no cover at all. **Never give the page a line accounting for her.**
 
-**Her instrument is the one the rescue needs.** She tracks by scent on ground she has never walked, so in the Onyx
-Tower's corridors and in the passage back to the Ivory Tower she is the one who finds the way. **Melina plans; Kess
+**Her instrument is the one the rescue needs.** She already knows Xion's and Elara's scent *(author's ruling,
+2026-12-04)*: Tiberian is always among his family, and a werewolf remembers what she smells, so she learned theirs by
+habit. Melina's plan gets them to a floor of the Onyx Tower; **Kess finds the room.** **Melina plans; Kess
 finds.** Tactical fluency, strategic innocence: she has no part in the plan and does not need one.
 
 ---

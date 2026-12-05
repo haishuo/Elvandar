@@ -200,7 +200,9 @@ He does not know that asking this question with enough patience and enough evide
 
 When Melina Valanar's intelligence network begins probing Uratha from the outside — when someone important starts asking the same questions his underground has been asking for years — Harkim's network recognizes the inquiry for what it is. He makes contact carefully, through channels, the way a man who has spent a decade building a secret network knows how to make contact.
 
-What he brings to Melina is not just information. It is years of information. The data points he has been collecting since the first notebook — the anomalies, the patterns, the quiet disappearances — assemble into a picture when combined with her external intelligence. Separately, neither of them has enough. Together, the Globehall becomes visible.
+What he brings to Melina is not just information. It is years of information. The data points he has been collecting since the first notebook — the anomalies, the patterns, the quiet disappearances — tell her, combined with her external intelligence, where Uratha guards hardest. **They never assemble into the Globehall.** *(Author's ruling, 2026-12-04.)* Nobody pieces it together, he and Melina included.
+
+**He learns it in Onyx, from Xion and Elara**, when Tiberian has them out of their cell and they refuse to leave. Years of anomalies take their shape in a single conversation.
 
 For the reader, the Globehall is horror. For the Valanars, it is betrayal.
 

@@ -3508,7 +3508,7 @@ always reported speech, never her hand; **the closure is where the patching runs
 inquiry about them, grey, with the Council still sitting weekly; **no motion and no vote in Book 8**. **Governance**: a
 commission to Tiberian, war, treaty and the Crown reserved; the Hauren lever; *"My mother."* **Corran Wyle**, honest and
 managed. **The rescue**: about twenty of Tiberian's household guard plus Kess and Kai (Kai's Book 7 survival is settled by this); no cover story (months of planning, then a hard, unannounced ride and a strike of days); Melina deputed to hold the chair (Irene's
-deputation, ruled the same morning, was withdrawn: the author found Melina does not have to go); Onyx first, then the parents turn it back through the passage to the Globehall,
+deputation, ruled the same morning, was withdrawn: the author found Melina does not have to go); Melina gets them to a floor of Onyx and never finds the Globehall (see the ruling below); Kess finds the room; Onyx first, then the parents tell Tiberian what is under Ivory and turn it back through the passage to the Globehall,
 guarded by the classified Ilhamori unit; Draskin absent. Lie-detection, mind-reading and portals, all struck the same
 day, are why none of this can be shortcut.
 
@@ -3516,6 +3516,17 @@ day, are why none of this can be shortcut.
 `Places/Kaha'an/Hauren_ The Lost City of Gears.md` (*Where it reaches, and where it stops*) and Uratha's unfinished
 network in `Places/Uratha/The Physical Geography of Uratha.md`; Irene (she stays for the money), Kess (*Book 8: Uratha*),
 Tiberian (the governance scene, the rescue force), Draskin (*Book 8: The Patches*). The Story Timeline's Book 8 intervals followed the same day. **Nothing from the review is still owed.** *(The open item on which royal house Tiberian withdrew to was closed the same day: the author struck the cover entirely.)*
+
+### Melina never finds the Globehall — author's ruling, 2026-12-04
+
+**The Onyx Tower is Uratha's espionage service, home and abroad, and Melina is very good but not that good.** What she
+establishes in Book 8 is that Ivory is lying, that it is hiding something bad, that her parents are **probably alive**
+(the summit of Part 2; the page does not show how), and that they are on **a floor of the Onyx Tower**. Never the
+Globehall, never why. Harkim keeps his anomaly list and **nobody pieces it together**. **Kess finds the room**: she
+already knows Xion's and Elara's scent from living around Tiberian's family. **Xion and Elara tell Tiberian, Kess, Kai
+and Harkim** what is under Ivory, in Onyx, after *I've got you, let's go*; the plan never accounted for it. Melina learns
+it by rider after it is decided. Replaces *The Deeper Truth* in `book8_outline.md` (now *Alive*); carried into the
+Harkim, Melina and Kess sheets, `Story Timeline.md` and `elvandar_series_outline.md`.
 
 ### Tiberian's household guard is several hundred — author's ruling, 2026-12-04
 

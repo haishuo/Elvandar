@@ -258,7 +258,7 @@ From the outlines; placeholders, not locked:
   | ~A+50 → A+60 | **The closure**, when the patching runs out. |
   | ~A+45 → A+60 | The Ledger: the closure raises the price of information inside Uratha, and the payments grow large enough for Irene to see. |
   | ~A+55 → A+75 | Harkim makes contact. |
-  | thereafter | The Globehall is known; the rescue is planned and paid for; Melina is deputed to hold the chair and months of planning narrow the target to the room; then Tiberian rides hard for the border, unannounced, and the strike takes days, because twenty armed foreigners cannot stay secret once they arrive. |
+  | thereafter | Melina knows her parents are probably alive and on a floor of the Onyx Tower, not what Ivory is hiding; the rescue is planned and paid for; Melina is deputed to hold the chair and months of planning narrow the target to a floor; then Tiberian rides hard for the border, unannounced, and the strike takes days, because twenty armed foreigners cannot stay secret once they arrive. |
 
   **The captivity runs roughly four to five months**, and it is the investigation's natural length: payments by sea,
   contact with Harkim, assembling the picture, a covert rescue. The author's figure is not firm; nothing here should
