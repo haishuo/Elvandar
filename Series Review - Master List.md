@@ -3517,6 +3517,12 @@ day, are why none of this can be shortcut.
 network in `Places/Uratha/The Physical Geography of Uratha.md`; Irene (she stays for the money), Kess (*Book 8: Uratha*),
 Tiberian (the governance scene, the rescue force), Draskin (*Book 8: The Patches*). The Story Timeline's Book 8 intervals followed the same day. **Nothing from the review is still owed.** *(The open item on which royal house Tiberian withdrew to was closed the same day: the author struck the cover entirely.)*
 
+### The Tripartite Alliance binds states, not office-holders — author's ruling, 2026-12-04
+
+A partner government that wrongs a member is in breach and owed nothing by it; **the breach does not make war on
+the partner lawful**, and the third member has a say. A civil war is not an attack. So Balisha owes Draskin nothing
+and Book 9's restraint is still Elara's decision. Terms in `Places/International Relations of Elvandar.md`.
+
 ### Belus's letter to Kaha'an — author's ruling, 2026-12-04
 
 **After the failed arrest, Belus learns Tiberian is pressing for war and writes secretly to the Empress, begging

@@ -431,6 +431,14 @@ As the industrial powerhouse with an insatiable appetite for resources, Gunastra
 - **Current Status**: Ongoing diplomatic tension with occasional espionage
 - **Bondage Dynamics**: Uratha employs bakarn as spies while Balisha uses slaves as infiltrators, creating a shadow war beneath the diplomatic surface
 
+### The Tripartite Alliance (from Book 3)
+- **Members**: Balisha, Uratha, Terinok. *The blocks around it describe the world before Book 3; this one is what replaces them.*
+- **Nature of Alliance**: Mutual defence. Protocols agreed in advance activate when a member is attacked, without a fresh decision; Terinok's blood oaths carry their own activation clause (Book 3 ch21).
+- **Acting alone**: A member does not deploy unilaterally where the Alliance has an interest. A Balishan deployment into a neutral state needs Alliance consultation at minimum and arguably breaches the post-war peace terms (Book 5, Silaris).
+- **When a member wrongs a member** *(author's ruling, 2026-12-04)*: **The Alliance binds states, not office-holders.** A partner government that wrongs another member, as Draskin's did by imprisoning Balisha's Empress and Emperor Consort on a state visit, is in breach, and the injured member is released from any duty to **that government**: it owes it no aid and need not answer its call. **The breach does not make war on the partner lawful.** The partner is the state, most of whose institutions may have had no part in the wrong, and the third member has a say in what the Alliance does about it. So the treaty points both ways: the injured member has a claim and a bar together, and what it does is its own decision.
+- **A civil war is not an attack.** Mutual defence answers an attack from outside. A member's government cannot invoke it against its own rebels.
+- **In Book 9**: Balisha owes Draskin nothing and does not invade; it holds its own border and takes in civilians (`Offstage/The Western Border.md`), which the Alliance permits under either reading.
+
 ### The Northern Alliance
 - **Members**: Terinok and Erulian Principality
 - **Common Ground**: Opposition to Balisha's dominance

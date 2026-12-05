@@ -14,7 +14,9 @@ Nobody in the family blames him for wanting it.
 **Elara wants it more than he does.** She told the Provosts in captivity that her son had his father's compassion
 and her fury, and that they had guaranteed Uratha would burn. Tiberian's rumblings are her own fury in her son's
 voice, and the decision is hers: she is Empress, and his commission ended when she came home. This time nothing
-decides it for her. At Silaris a clause bound her and her *no* was an instrument; here there is only the question.
+decides it for her. At Silaris a clause bound her and her *no* was an instrument. Here the paper points both ways: Draskin's government
+broke the Alliance and she owes it nothing, but the partner is Uratha, not Draskin, and the breach does not make war
+lawful. The question is hers.
 
 ## The letter
 

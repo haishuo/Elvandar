@@ -260,10 +260,11 @@ overpowered by the Ilhamori, who are now Draskin's instrument. **Backing Draskin
 
 **Whether Draskin is the lawful government is not settled for Balisha by Uratha's constitution.** He holds
 office lawfully, on the arithmetic alone; lawful and legitimate have come apart. Recognition is Balisha's
-choice. *Proposed reading, not canon:* a government that imprisoned the Empress and Emperor Consort of an
-Alliance partner on a state visit has a strong claim to have broken the Alliance first, so whatever obligation
-Balisha owes Uratha's lawful government may already be void. **The Tripartite Alliance's terms have not been
-checked**, and should be before anything rests on this.
+choice. **The Alliance's terms settle what they can** *(author's ruling, 2026-12-04; `Places/International
+Relations of Elvandar.md`, *The Tripartite Alliance*)*: it binds states, not office-holders, so imprisoning the
+Empress and her Consort put Draskin's government in breach and released Balisha from any duty to it. **It does
+not make war on Uratha lawful**, because the partner is Uratha, and Terinok has a say. The paper points both ways,
+and the decision is Elara's.
 
 **So the real choices are three**, and none is clean:
 
@@ -525,7 +526,7 @@ life, and the nod means it.
   2026-12-04)*: it sides with Belus only in law, holding that Draskin overstepped, and takes no part in the
   fighting; it is the Tower of law, history and literature, not of war.
 - **What Balisha does** is settled: it does not invade, and it holds a hard border with an open hand (*The
-  Letter*; [The Western Border](../Offstage/The%20Western%20Border.md)). Whether the Alliance's terms bear on any of it is still unchecked.
+  Letter*; [The Western Border](../Offstage/The%20Western%20Border.md)). The Alliance's terms are checked: they permit all of it.
 - **Strict single POV or a secondary thread.** Book 4's strictness is the leaning; a Melina thread would bring
   back the Orb Weaver and Irene from inside, at the cost of what makes the book distinctive.
 - **The twins' long conversation** (`book8_outline.md`, *The Ledger*): paid here, in Book 8's close, or in

@@ -12859,3 +12859,7 @@ On the author's ruling, `Offstage/README.md` *Register* (chronicle, not scene) r
 ### 2026-12-04 - Offstage: no prohibition on scenes or chapters
 
 On the author's ruling, `Offstage/README.md` *Form*: there is no prohibition on scenes or full chapters; some entries should be scenes or chapters, chosen by judgement (an account for history that matters for its consequences, a scene or chapter for an event whose weight is in how it happened). Opening paragraph and CLAUDE.md §5 and §7 (layout line, which still said "canon that never got a scene") reworded to match.
+
+### 2026-12-04 - The Tripartite Alliance's terms
+
+On the author's acceptance, `Places/International Relations of Elvandar.md`, *Key Alliance Blocks*: new *The Tripartite Alliance (from Book 3)*. Mutual defence with pre-agreed protocols (B3 ch21); no unilateral deployment (B5); the Alliance binds states, not office-holders, so a partner government that wrongs a member is in breach and owed nothing, but the breach does not make war on the partner lawful and the third member has a say; a civil war is not an attack. `book9_outline.md`, *Balisha*: the proposed breach reading replaced with the settled one, and the Open item closed. `Offstage/The Letter from the War Provost.md`: the Silaris line now says the paper points both ways.
