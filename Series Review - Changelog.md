@@ -12727,3 +12727,7 @@ Added `Alternate Universes/Tiberian's Wife - Decision.md`: the full comparison o
 ### 2026-12-04 - House style: what "stating the theme in dialogue" means
 
 On the author's ruling, sharpened CLAUDE.md §6. The ban covers a character voicing the book's meaning for the reader's benefit. It does not cover a character telling another what he sees in her, and the test is whether the line does something to the person who hears it. Prompted by a misapplied note on the Aurelia AU's painting afternoon, now corrected.
+
+### 2026-12-04 - No mind-reading in Uratha
+
+On the author's ruling, struck *"particularly skilled in mind-reading magics"* from the Ilhamori's Questioners in `Places/Uratha/The Government of Uratha.md`; the division now reads *Interrogation and information extraction: patience, records, and pressure*. The clause had been there since the initial commit and was used nowhere else, and the four arcane schools in `Magic/` give it no basis. It broke Book 8's captivity, which rests on Xion's refusal holding, and every secret network in the series. Raised during the Book 8 structural review of the crisis outside the Ivory Tower. No prose changed, so Royal Road needs no regeneration.

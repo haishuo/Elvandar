@@ -3465,6 +3465,16 @@ won; Belus's fate.
 **Flagged, not changed:** the series outline says Book 9 *does not hand the camera back to the Valanars*, which this
 coda qualifies; and Irene's and Elara's sheets, which were updated the same day.
 
+### No mind-reading in Uratha — author's ruling, 2026-12-04
+
+**Nobody in the series reads minds.** The Ilhamori's Questioners interrogate with patience, records and pressure.
+The struck clause (*"particularly skilled in mind-reading magics"*, `Places/Uratha/The Government of Uratha.md`) was
+an orphan from the initial commit, and the magic system's four arcane schools offer no basis for it. **What depends
+on its absence:** Book 8's captivity, which lasts only while Xion's refusal holds; Harkim's underground, the Orb
+Weaver and Nessa's cover, which survive only if an arrested person can stay silent. **Do not reintroduce it.** The
+Globehall's destructive extraction is a different thing, and it cannot be turned on Xion because the Globehall is
+what he locked.
+
 ### Kalden is Spirited Competitor primary — author's ruling, 2026-12-04
 
 **Kalden's stack is now Spirited Competitor → Engineer → Merchant → Founder → Creator → Truth Seeker →

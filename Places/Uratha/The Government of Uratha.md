@@ -195,7 +195,7 @@ Ilhamori officers are feared and respected in equal measure. While they do not p
 The organization has several specialized divisions:
 
 - **The Archivists** — Specialize in monitoring library access and preventing unauthorized duplication of restricted texts
-- **The Questioners** — Focus on interrogation and information extraction, particularly skilled in mind-reading magics
+- **The Questioners** — Interrogation and information extraction: patience, records, and pressure
 - **The Trackers** — Experts in locating fugitive scholars and escaped *bakarn*
 - **The Nullifiers** — Trained to contain and neutralize dangerous magical experiments
 - **The Auditors** — Review research proposals and conduct surprise inspections of active projects
