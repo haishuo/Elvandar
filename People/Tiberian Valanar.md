@@ -217,8 +217,9 @@ days. At the Globehall he is one of the three who decide; she is not there.
 *The Letter*.)* With Draskin surviving the vote and Uratha sliding into civil war, he presses for an invasion; his
 cause is excellent, and nobody blames him for wanting it. Belus's secret letter to the Empress, carried by the Orb
 Weaver, asks Balisha to stay its hand. **Tiberian is annoyed and sees the logic**, especially once Melina explains
-it: an invasion would hand Draskin the perfect emergency and make Belus a foreign puppet. It happens off the page,
-and it is not the twins' argument again: the restraint is Belus's, and Tiberian does not fight it.
+it: an invasion would hand Draskin the perfect emergency and make Belus a foreign puppet. It happens off the page
+([The Letter from the War Provost](../Offstage/The%20Letter%20from%20the%20War%20Provost.md)), and it is not the
+twins' argument again: the restraint is Belus's, and Tiberian does not fight it.
 
 She's not wrong. Tiberian's compassion-fury, the defining synthesis of his character, is precisely what the Provosts should be afraid of. But the rescue requires Melina's intelligence work to locate their parents — spy thriller investigation, piecing together the truth about the Globehall — and when Tiberian reaches Xion and Elara, the three of them face the same impossible choice: how to end the horror of the Globehall without becoming monsters themselves.
 

@@ -333,7 +333,8 @@ Part 2.
 **It carries Kandor Belus's letter.** *(Author's ruling, 2026-12-04; `book9_outline.md`, *The Letter*.)* Belus has
 bought information from it without knowing whose it is, and when he needs a channel west that no Urathan can read,
 it is the one he has. **Melina explains the letter to Tiberian**, off the page, and he sees the logic. She is the
-one who reads it to him, not the one restraining him; do not write it as their old argument.
+one who reads it to him, not the one restraining him; do not write it as their old argument. Account:
+[The Letter from the War Provost](../Offstage/The%20Letter%20from%20the%20War%20Provost.md).
 
 ---
 

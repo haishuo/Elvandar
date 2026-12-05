@@ -313,13 +313,9 @@ exactly whose hands the letter passes through; Belus never does.** Nobody points
 **He never learns whether it arrived.** The camera stays on him, and the book does not cut to Kaha'an for this.
 What he sees is only what does not happen: no army comes.
 
-**Canonically it arrives, off the page.** The Valanars receive it. **Tiberian is annoyed and sees the logic**,
-especially once Melina explains it to him: nobody blames him for wanting to, but an invasion would hand Draskin the
-perfect emergency and make Belus a foreign puppet. **Do not stage it as the twins' argument**; the restraint is
-Belus's, carried by Melina's network and read in Melina's voice, and Tiberian does not fight it. **Balisha does not
-invade.** *(Open: how Elara, who told the Provosts* you've just guaranteed Uratha burns*, takes the letter and
-prices her own restraint. Her sheet already charges her for handing Draskin over; this is a second restraint, and
-it must not be written as free.)*
+**Canonically it arrives, off the page, and the account is in `Offstage/`:** [The Letter from the War Provost](../Offstage/The%20Letter%20from%20the%20War%20Provost.md). The Valanars
+receive it; Elara decides against invasion and does not answer him; Melina reads it to Tiberian, who is annoyed and
+sees the logic. **Balisha does not invade.** It must never be staged in this book.
 
 ---
 

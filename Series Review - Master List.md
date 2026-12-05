@@ -3525,7 +3525,7 @@ in exchange for Belus defending Uratha, which he would feel obliged to do, or Be
 letter is a risk he prices (the puppet charge in his own hand if intercepted). **The Orb Weaver carries it**, a broker
 he cannot identify. **He never learns whether it arrived**; the camera stays on him. Off the page it does: Tiberian is
 annoyed and sees the logic, Melina explains it, and **Balisha does not invade**. Not staged as the twins' argument.
-**Open:** how Elara takes it and prices a second restraint; what Balisha does short of invasion. Placed in
+**Elara's side is in `Offstage/The Letter from the War Provost.md`** (author's ruling, same day): she wants the war more than Tiberian, decides against it at a double cost, and does not answer, so Belus's not knowing is her choice. **Open:** what Balisha does short of invasion. Placed in
 `book9_outline.md`, *The Letter*; carried into the Belus, Tiberian and Melina sheets.
 
 ### Book 9 ends with the judgment of Kandor Belus — author's design, 2026-12-04
