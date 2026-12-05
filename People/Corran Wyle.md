@@ -7,7 +7,8 @@ what it hides.** He forwards Balisha's questions and Ivory's answers, believes t
 frustrated as the Balishans he is answering. *(Author's ruling, 2026-12-04.)*
 
 **He is Sapphire-trained and serves in the foreign service that answers to the Onyx Provost.** Balishan diplomacy
-has always been conducted in Sapphire, and Sapphire's graduates staff the administrative organs of every department.
+has always been conducted in Sapphire, and Sapphire-trained men hold administrative posts in every department's
+service.
 Onyx nominated him and the Council confirmed him as ordinary business, so the five uninvolved Towers confirmed him
 too, and **his credibility is the whole Council's**, which is what makes him useful to the people who lie through him.
 
@@ -40,9 +41,9 @@ assurances to a family whose parents are missing, and he cannot make the assuran
 
 ### Truth Seeker (Third)
 
-**Sapphire's trained virtue is knowing exactly which question not to ask.** He has been very good at that for his
-whole career. **The crisis makes him ask**, and that is his arc: a third drive surfacing under stress, against the
-training of a lifetime.
+**The habit Sapphire's clerks learn in other departments' service is knowing exactly which question not to ask.**
+The Tower does not teach it; the service does. He has been very good at it for his whole career. **The crisis makes
+him ask**, and that is his arc: a third drive surfacing under stress, against the habit of a career.
 
 ### Engineer, Merchant, Spirited Competitor, Creator (the rest)
 

@@ -12827,3 +12827,7 @@ On the author's ruling, `book9_outline.md`, *The Judgment of Kandor Belus*: *Why
 ### 2026-12-04 - Sapphire's law means justice
 
 On the author's ruling, `Places/Uratha/Uratha_ The Land of Scholars.md`, *The Sapphire Tower*: new paragraph. Its law is supposed to mean justice; it is not lawful neutral. The administrators' habit of not asking and the courts' purpose sit side by side, and the books use both (Corran Wyle in Book 8, the Belus judgment in Book 9). `book9_outline.md`, *The Judgment of Kandor Belus*: a paragraph tying the conviction to the law and the remission to the justice.
+
+### 2026-12-04 - Sapphire rewritten around justice
+
+On the author's instruction, after a proposed eighth Tower of law was weighed and set aside (the seven-seat arithmetic, Book 3 ch5's skyline and the gem scheme all rest on seven), `Places/Uratha/Uratha_ The Land of Scholars.md`, *The Sapphire Tower*, rewritten: now the *College of Law, History, and Records*, whose purpose is justice; its courts and its records; its graduates' administrative ubiquity recast as a side effect, and *knowing which question not to ask* as a habit its clerks learn in other departments' service, not the Tower's character. `People/Corran Wyle.md` follows (his habit is the service's, not the Tower's), and the History Provost's line in `Places/Uratha/The Government of Uratha.md` now names law and the courts.
