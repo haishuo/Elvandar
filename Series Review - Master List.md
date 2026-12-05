@@ -3472,8 +3472,12 @@ coda qualifies; and Irene's and Elara's sheets, which were updated the same day.
 strike made on 2026-11-21. The strike's section is now *The Strike on the Ivory Tower*. **The account is unchanged**:
 Belus proposes, five Towers sponsor, Sapphire's Provost is away, Amethyst recuses and supplies the quorum, Onyx stays
 away, four to none, the motion fails and the two-year bar starts. The scene is Belus's; Balisha's reaction is recorded
-there as off his page. **Open, in the Book 9 outline:** where the book opens, and **why Sapphire's Provost is away** when
-the Globehall is in the capital (rule 1). Links repointed in the Book 8 outline, the Belus and Draskin sheets, *The
+there as off his page. **Same day, two further rulings:** the motion rests on three grounds, the Globehall, the false
+imprisonment of Elara and Xion, and the Ivory Tower's closure to inquiry without a Council decree (constitutionally
+grey); and **Sapphire's Provost is at the Onyx Tower**, where the evidence of Onyx's part is and where Onyx frustrates
+his examination, so the rule-1 question of why he is "away" is answered. **Open, in the Book 9 outline:** where the book
+opens, and whether the Onyx door is Provost-only. **Book 8's outline does not yet carry the closure**, which Book 9 now
+cites; it lands with the Book 8 progression under review. Links repointed in the Book 8 outline, the Belus and Draskin sheets, *The
 Government of Uratha*, the Story Timeline and this file.
 
 ### Information is instant, people aren't — no portals or teleportation, author's ruling, 2026-12-04
