@@ -1263,6 +1263,13 @@ line is **live chess imagery applied to a person**, not chess etymology.
 
 ## 6. Settled rulings
 
+**Tiberian's wife is Irene Umberlow — author's ruling, 2026-12-06.** Weighed against Aurelia Alric from
+2026-12-04 and decided for Irene **by a hair**. The deciding loss was Book 9: Draskin caught in Kaha'an by his own
+choice of the soundest small house, which is the Crown Prince's wife's, against the Orb Weaver catching him by
+attrition. The Aurelia version is kept as a valid alternate universe in `Alternate Universes/Tiberian and
+Aurelia.md`; the full comparison and the ruling are `Alternate Universes/Tiberian's Wife - Decision.md` §10.
+**Do not reopen it unasked, and do not reconcile the AU with canon.** Nothing in canon changed.
+
 **Successor governments (2026-11-07).** Each national profile will link to a separate government document.
 Uratha is an academic oligarchy with an elected Scholar-King. Its Council of Provosts and Ilhamori are documented in
 [The Government of Uratha](Places/Uratha/The%20Government%20of%20Uratha.md).
@@ -3658,8 +3665,6 @@ founding dynasty and coalition, and the ordinary distinction between Balisha and
 The open foundation is described in
 `Languages/Urathan.md` and `Languages/Ethnolinguistic History.md`; it is a design question rather than an
 error in prose.
-
-**Tiberian's wife: Irene Umberlow or Aurelia Alric.** *(Opened 2026-12-04.)* The author is weighing whether Aurelia Alric should replace Irene as Tiberian's canonical wife. **Canon is unchanged until he rules:** Irene marries Tiberian, and nothing may presuppose otherwise. The alternative is consolidated, clearly marked non-canon, in `Alternate Universes/Tiberian and Aurelia.md`. **What a change would cost, as the author frames it (2026-12-04):** Tiberian **never learns of the Orb Weaver**. That was never structural. Before Irene, Book 8 had Melina run the search through the Orb Weaver with no disclosure. *The Ledger*, the long-conversation plant and the Orb Weaver's money weakness were all added in `989e850` to give Irene a place, so in the Aurelia timeline they go, and the plant goes with them. **Book 9's ending changes:** Draskin stays hidden in Kaha'an longer, and **the Orb Weaver eventually finds him**, not Irene's ledger. Still to work out: how Melina brings it to her parents without naming the source, which is her Great Hunt method; and whether Book 9 still needs its argued move away from Belus at all, since the Orb Weaver is already listed as a broker he buys from. **Irene has no role in Books 8–9 in that timeline** (author, 2026-12-04): the reader never meets her, so nothing of hers is preserved, and Draskin never goes near House Umberlow. She still exists in the world, for the blue dress and Aurelia's growth scene, which are non-canon and offstage. The Mira Fen Memorial Hospital storyline the author cites is not yet written anywhere in the repo, so its dependency on the marriage is unreviewed. **The full comparison is `Alternate Universes/Tiberian's Wife - Decision.md`.** **Name flag:** *Livia Varen* breaks the closed V initial, sits close to Lydia Valens, and as a commoner would carry one name.
 
 **The twins' long conversation after Book 8.** Tiberian promises it in *The Ledger* (`book8_outline.md`); what he decides about the Orb Weaver and about Melina's omission is unset, and where it is paid (Part 3's close or `Offstage/`) is unset. It must be paid somewhere.
 

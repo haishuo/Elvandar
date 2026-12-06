@@ -3,9 +3,10 @@
 > **NON-CANON.** Nothing in this file is series canon, and nothing in it overrides a character sheet, an
 > outline or `Offstage/`. **Canon is unchanged: Tiberian Valanar marries Irene Umberlow between Books 7 and
 > 8** (`Offstage/The Marriage of the Tiger Prince.md`). This file holds the author's development of the
-> alternative, in which he marries Aurelia Alric. **Whether she should replace Irene as his canonical wife
-> is an OPEN question** (opened 2026-12-04). Until the author rules on it, cite nothing here as canon and
-> write nothing elsewhere that presupposes it.
+> alternative, in which he marries Aurelia Alric. **Whether she should replace Irene was weighed and
+> decided for Irene on 2026-12-06, by a hair** (decision document, §10). The author considers this a fully
+> valid alternate universe and it is kept as one. Cite nothing here as canon, and write nothing elsewhere that
+> presupposes it.
 >
 > Companion art: `Character Art/Alternate Universes/Tiberian and Aurelia/`. The comparison with canon is
 > `Alternate Universes/Tiberian's Wife - Decision.md`.

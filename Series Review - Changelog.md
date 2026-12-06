@@ -12881,3 +12881,11 @@ On the author's ruling, superseding the Master List's 2026-11-19 *Celestine's si
 - `Offstage/The Marriage of the Tiger Prince.md`, *The Vey siblings*: new paragraph giving her answer in her own terms (a nobleman's word to his own sister); the closing passage no longer says she gave Tiberian no warning or that any honest account began with what she knew, and now ends on the lie, the visit she never got, and a grieving sister's *what if* that is nobody else's.
 - `People/Celestine Vey.md`: *Function* adds that turning him in would have meant his death; the confess-her-silence guardrail replaced by *She is not implicated*, and the Lucien-never-names-her guardrail now reads as sparing her an undeserved accusation.
 - `Series Review - Master List.md`: the ruling rewritten, with a note that the old one misapplied CLAUDE.md §3.
+
+### 2026-12-06 - Tiberian's wife: Irene, by a hair
+
+On the author's ruling, closing the question opened 2026-12-04:
+- `Alternate Universes/Tiberian's Wife - Decision.md`: marked DECIDED; new §10 records the ruling and its reason (Draskin's capture in Kaha'an in Book 9); the Book 9 ledger row re-rated as decisive, §8 marked overruled, §9 made conditional.
+- `Alternate Universes/Tiberian and Aurelia.md`: header updated; kept as a valid alternate universe.
+- `Series Review - Master List.md`: the §7 open question removed; new settled ruling in §6.
+- No canon file changed.

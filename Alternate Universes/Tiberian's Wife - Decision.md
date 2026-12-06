@@ -1,10 +1,10 @@
 # Tiberian's Wife: Irene Umberlow or Aurelia Alric — Decision Document
 
-> **OPEN. No ruling has been made.** Canon is unchanged: Tiberian marries Irene Umberlow between Books 7
-> and 8 (`Offstage/The Marriage of the Tiger Prince.md`). This document sets out the full comparison so the
-> author can rule with everything in front of him. The Aurelia material it weighs is in
-> `Alternate Universes/Tiberian and Aurelia.md` (non-canon). Opened 2026-12-04; master list §7. Revised the
-> same day with the author's later decisions on the courtship's friction.
+> **DECIDED 2026-12-06: Irene stays. By a hair.** Canon is unchanged: Tiberian marries Irene Umberlow
+> between Books 7 and 8 (`Offstage/The Marriage of the Tiger Prince.md`). The author's ruling and its reason
+> are in §10. Everything above §10 is the comparison as it stood when he ruled, kept as the record; §8 argued
+> for Aurelia and was overruled. The Aurelia material is in `Alternate Universes/Tiberian and Aurelia.md`,
+> which stays non-canon and stands as a complete alternate universe. Opened 2026-12-04.
 
 ---
 
@@ -62,7 +62,7 @@ they go, and nothing load-bearing goes with them.
 | **The dress sent back at the betrothal** | Low | *(Corrected 2026-12-04; first ranked high.)* Dense on its own terms (revenge, courtesy, Celestine's own weapon, timing clear of Lucien), but that judged it in isolation. **Nothing in the books depends on it**; it is an Offstage beat that never reaches the page. **Most of the dress survives** in the Aurelia version: Celestine's remark, the laugh, Nessa. And **the Aurelia version has the stronger dress beat**: Crown Princess Aurelia, who once laughed, says *the dress looks lovely*. That is a recurrence that changes someone, where the gift-back changes no one. Celestine still gets her sting at the ball. |
 | **The price quarrel** | Medium | Tiberian's urge to step in, in miniature, and the place the Irene courtship teaches him to ask. **Irene was right**: he changed her bargain without asking (author, 2026-12-04). The Aurelia version inverts it (§6, risk 1): there, she decides for him. |
 | **Irene against Melina in Book 8** | Medium | *"If you won't tell him, I will."* The secret is taken out of Melina's hands by a sister-in-law with a ledger. It sits on top of a book that already breaks her control, so the book does not depend on it. **Aurelia has an equivalent scene of her own** (the night her hidden fear comes out: *"You really aren't"*; *"Please, darling. At least give me this"*), with the same shape, a flaw turned the other way. That answers Aurelia's side. **Melina's loss remains:** in the Aurelia version nobody takes the secret out of her hands. |
-| **The Book 9 ledger scene** | Medium | Merchant against Merchant. Elegant, but paid for with a coincidence (§5). |
+| **The Book 9 ledger scene** | ~~Medium~~ **Decisive** | Merchant against Merchant. Elegant, but paid for with a coincidence (§5). **Underrated here:** this is how Draskin is caught in Kaha'an, and it is the loss that decided the ruling (§10). |
 | **A partnership marriage** | Real | "Their competence overlaps where people need things", which echoes Xion and Elara. |
 | **Work already done** | Low now | Irene's sheet (338 lines), most of the Offstage account, and Irene passages in two outlines and six sheets. **None of it is prose.** The switch will never be cheaper than now. |
 
@@ -225,11 +225,11 @@ good without being a clash of drives, and the courtship friction already works w
 **Rule 4 supports and does not decide.** A Valanar household that lets a daughter-in-law simply be herself is the
 opposite of the Kemvimore estate, where a son was valued as an heir to the business. Nobody says it.
 
-**The ruling is the author's.** This assessment is the case as it now stands, not a decision.
+**The ruling is the author's.** This assessment was the case as it stood, not a decision. **He ruled the other way on 2026-12-06 (§10).**
 
 ---
 
-## 9. If Aurelia is ruled canon: what changes
+## 9. If Aurelia had been ruled canon: what would have changed
 
 - `Offstage/The Marriage of the Tiger Prince.md`: everything from *The harbor* onward is rewritten.
 - `Book 8 - Shattered Mirror/book8_outline.md`: Irene removed from the send-off, *The Silence* and *The
@@ -248,3 +248,26 @@ opposite of the Kemvimore estate, where a son was valued as an heir to the busin
 Great Hunt method, the second time; Elara may ask how she knows); Livia Varen's name (V initial closed,
 too close to Lydia Valens, commoners have one name); and the Mira Fen Memorial Hospital storyline, which is
 not yet written anywhere and whose dependency on the marriage is unreviewed.
+
+---
+
+## 10. The ruling — author, 2026-12-06
+
+**Irene stays Tiberian's wife. By an absolute hair.** The author rates the Aurelia universe as fully valid,
+sweet and beautiful, and it is kept as one (`Alternate Universes/Tiberian and Aurelia.md`).
+
+**What decided it was Book 9, not Irene's presence in Book 8.** In canon Draskin is caught in Kaha'an by his
+own Merchant instinct: he picks the soundest small house in the city, and it is the Crown Prince's wife's. In
+the Aurelia version the Orb Weaver catches him instead. That is not implausible, since Nessa and Melina would
+notice him eventually, but it is capture by attrition, and **far less satisfying as an ending.**
+
+**Where the assessment went wrong.** §4 rated the Book 9 ledger scene medium, and §8 counted it as a coincidence
+for Aurelia to remove (§5's *Rule 1 in Book 9*). Both framings treated the scene as plot use. It is better read
+as the book landing: the capture comes out of who Draskin is, and Irene is the person his own judgment would
+choose. The coincidence remains, and the outline's two paragraphs arguing that he could not have known it was
+hers are what carry it. That is a cost canon pays knowingly, not a contradiction, so rule 1 does not overturn it.
+
+**What follows.** Nothing in canon changes. Irene's Book 8 and Book 9 material stands as written, and the twins'
+long conversation is still owed (master list §7). The Aurelia AU is not a backlog and is not to be reconciled
+with canon. Aurelia's canon sheet (`People/Aurelia Alric.md`) is unaffected: in canon she is still the girl in
+Celestine's circle who laughed.
