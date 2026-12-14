@@ -124,7 +124,7 @@ The Compact strikes. Empirica falls. Harkim's first instinct — his immediate, 
 
 He finds her calmly packing, having already reconstructed the optimal evacuation route from a map she glimpsed once in his office. He notes this the way he always has: as his sister being remarkable *despite* her condition. As an exception being exceptional.
 
-The occupation establishes itself around them. Chief Acquisitor Wilka Zarnstran screens scholars by specialty. Research Director Emmett Thorne appears at midnight to warn him: she knows about Lira. Former Ilhamori Inspector Thalia Neth is asking about researchers with unusual cognitive profiles. Trust no one.
+The occupation establishes itself around them. Chief Acquisitor Wilka Zarnstran screens scholars by specialty. Research Director Emmett Thorne, who has known about Lira for years, appears at midnight to warn him. Former Ilhamori Inspector Thalia Neth is asking about researchers with unusual cognitive profiles. Trust no one.
 
 Harkim observes the occupation through a scholar's lens, which means he barely notices what's happening in the bakarn districts. The Compact has less interest in controlling bakarn areas — no valuable knowledge there, in their assessment. In Harkim's assessment too, if he's honest.
 

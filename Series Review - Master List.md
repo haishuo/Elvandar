@@ -3686,6 +3686,15 @@ under this heading.** Refer to questions by subject.
 
 ---
 
+### Book 4's provisional chapter plan: four proposals waiting for the beat drafts (opened 2026-12-13)
+
+`book4_outline.md` now carries a twenty-two-chapter **provisional** plan, with temporary titles except ch21,
+*Regression Towards Mediocrity*. It is **not a skeleton**; the skeleton gets built from the beat drafts. Its
+closing notes hold four proposals that are not yet canon: **Neth sent the ch9 threatening note**; **Lira decides
+to join the network over Harkim's objection**, and if so she needs a sheet; **Lord Mallory either gets a walk-on
+or comes out of the outline**; and **where the ch20 conversation with Zarnstran takes place**. Settle each one
+in the relevant beat draft and then remove this entry.
+
 ## 8. Observations that are not fixes
 
 - **Elara appears in one chapter of Book 2's twenty.** Thematically motivated — the institution separating them at the start still separates them at the end — but a reader who came for Book 1's partnership gets almost none of it. Worth holding consciously.

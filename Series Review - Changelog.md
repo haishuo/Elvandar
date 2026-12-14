@@ -12893,3 +12893,9 @@ On the author's ruling, closing the question opened 2026-12-04:
 ### 2026-12-13 - Book 4: working title *Regression Towards Mediocrity*
 
 On the author's suggestion, added *Regression Towards Mediocrity* to `Book 4 - Harkim's War/book4_outline.md`, Act IV, as the working title for the chapter that carries the post-war drift back toward the old classification system. *Towards* was chosen over *to* because it is Galton's historical form and because the drift is partial, so it never arrives. The placement depends on whether the drift gets its own chapter before the notebook scene. No chapter list exists for Book 4 yet.
+
+### 2026-12-13 - Book 4: provisional chapter plan
+
+On the author's request, added a twenty-two-chapter **Provisional Chapter Plan** to `Book 4 - Harkim's War/book4_outline.md`, between Act IV and the Structural Notes. The plan follows the four acts; every title is temporary except ch21, *Regression Towards Mediocrity*, whose placement note now names it as the penultimate chapter. Ch3 keeps Harkim in Empirica because the Compact cannot run the purification works it captured. Two payoffs are planted: Severen's treatises in ch8, paid in ch19, and Lira passing Zarnstran's testing program in ch16, paid in ch20. Thorne is paid off in ch21. The four open proposals are in the master list, §7. It is deliberately not a `*_skeleton.md`, because skeletons are built from beat drafts.
+
+Continuity fix in `People/Danshall Harkim.md`, "The Fall of Empirica": *"Thorne appears at midnight to warn him: she knows about Lira"* read as if Zarnstran knew about Lira in Act I. That contradicted the outline, where Thorne is the one who knows and Zarnstran only works it out in Act IV. The line now says Thorne has known for years.

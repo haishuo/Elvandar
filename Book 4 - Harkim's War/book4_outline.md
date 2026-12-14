@@ -116,8 +116,8 @@ Harkim expected this — or rather, the old Harkim would have expected this and 
 It is Galton's 1886 phrase, the origin of *regression to the mean*, kept in its historical form. *Towards* is also
 the accurate preposition: the system contracts back toward its old shape and does not arrive, which is what
 statistical regression does as well. The title gives the old Harkim's reading, a natural return to the average
-that nobody causes, and the chapter disproves it, because this drift is managed. It is the penultimate chapter if
-the drift gets one of its own before the notebook scene; otherwise it is the epilogue's title.
+that nobody causes, and the chapter disproves it, because this drift is managed. It is the penultimate chapter, ch21 in the
+provisional chapter plan below.
 
 The new Harkim sees it differently. He sees an institution performing reform while preserving its core structure. And the anomaly from the capital nags at him: the Provosts didn't fight for the system. They didn't resist the emergency measures. They just... waited. Patient. Unconcerned. As if the classification system was never actually important to them. As if they had something else.
 
@@ -128,6 +128,152 @@ The final scene: Harkim begins keeping a notebook. Quiet observations. Things th
 He doesn't know what the Globehall is. He won't learn for years. But the question is planted: if the Provosts don't need the bakarn system, what do they have instead?
 
 In the years between Book 4 and Book 8, this notebook becomes a network. The network becomes an underground. The underground becomes exactly what Melina Valanar needs when her parents vanish inside the Ivory Tower's nonexistent basement.
+
+---
+
+## Provisional Chapter Plan
+
+*Generated 2026-12-13 from the four acts above, on the author's request.* **Every title is temporary except
+ch21's**, which is the author's. **This is not the skeleton.** Under the working rules a skeleton is built
+afterwards from the beat drafts. This plan exists so the beat drafts have an order to be written in, and
+it changes whenever a draft argues it should. Twenty-two chapters against Book 1's twenty-five and Book 2's
+twenty. Act II is the longest because its forced proximity is the book's slowest work, and Act I is a short
+runway. Months are counted from the fall of Empirica. **Every piece of news from outside the city arrives by
+rider or smuggler and arrives late**, since there is no relay in this book.
+
+### Act I: The Fall (month 1)
+
+**1. Bombardment.** The Gunastran bombardment hits the Maritime Research Center while scholars burn Hauren
+documentation. Harkim's first act is an engineer's choice, which of his own designs to save and which to burn,
+and then he runs. He reaches the apartment and finds Lira calmly packing, the evacuation routes already
+reconstructed from a map she saw once in his office. He admires it as his sister being remarkable *despite*
+her condition. The chapter has to establish both the city and the sibling arrangement before it ends.
+
+**2. Technological Cooperation.** The first days of occupation. Field Commander Bregan Haldorn's proclamations
+and the confiscation of research. Harkim takes in the desecration of academic spaces in detail and barely
+registers the bakarn quarter, which the Compact also leaves alone because it holds no knowledge worth taking.
+The narration does not remark on the omission; the reader sees it.
+
+**3. Screening.** Chief Acquisitor Wilka Zarnstran screens scholars by specialty, and those with Hauren knowledge
+receive "special assignments." The theorists are taken away. Harkim stays at the research center under
+supervision, because the Compact has captured purification works it cannot run, and his Topaz work is the kind
+that keeps hardware running. Applied work, which he has accepted all his life as the lesser kind, is what
+keeps him in his own city, and he does not notice the irony.
+
+**4. Midnight.** Research Director Emmett Thorne visits at midnight. He has known about Lira for years and made
+the arrangements that hid her. He warns that the former Ilhamori Inspector Thalia Neth is asking about
+researchers with "unusual cognitive profiles." Trust no one. Act I ends with the system still intact in
+Harkim's mind and his sister in danger from both sides.
+
+### Act II: The Cracks (months 1–3)
+
+**5. Incomplete Records.** Work under Gunastran supervision. The occupiers took the facilities but not the
+knowledge, and their frustration shows. Zarnstran interviews him personally about his work, and her curiosity
+is real, which makes her harder to file as simply the enemy.
+
+**6. The Neighbour's Water.** A neighbour's contaminated water and a failing heating system. Lira's reconstructed
+schematics would fix both, and using them risks exposing her. Harkim implements the fixes and deliberately
+makes them look less sophisticated than they are. This is the first time competence becomes resistance
+without him choosing it.
+
+**7. Perrin.** Perrin Halmore, a bakarn dockworker, notices his modified filtration components with technical
+precision and hints that the resistance is organized. He talks down to her, sincerely and without cruelty,
+explaining things at a child's level. She knows, and she keeps working with him because the resistance needs
+what he knows. The reader cringes; Harkim does not.
+
+**8. Severen.** Commander Darius Severen, an Erulian officer and a former Urathan scholar, reads Urathan society
+from the inside. Harkim survives the encounter by playing up the class prejudice Severen expects, and it works
+because it is not entirely an act. The chapter ends on the first crack: *why was that so easy?* **Plant for
+ch19:** Severen wrote tactical treatises before he defected, and Lira has read them, since she reads
+everything that passes through Harkim's office.
+
+**9. The Note.** A threatening note forces the siblings out, and the only place left to hide is a bakarn district.
+Harkim recoils from the housing, physically and before any thought. The reader is meant to be frustrated with
+him.
+
+**10. Neth.** The inspector Thorne warned him about is coordinating the resistance, and she treats bakarn
+resisters as equals; Harkim finds this strange. She asks Lira to serve as a living repository for knowledge the
+Compact is destroying. Harkim refuses for his sister's sake, and under that refusal, unexamined, is a recoil at
+the idea of her gift being entrusted to bakarn hands.
+
+**11. The Sweep.** A Compact sweep. The group escapes through passages that bakarn dockworkers maintain and no
+scholar knows exist. Harkim has been saved by people he looked down on, and he processes it as gratitude, not
+as evidence. Act II ends here.
+
+### Act III: The War Inside (months 3–5)
+
+**12. Repositories.** Lira joins the network, and the beat draft must settle on whose decision that was (see
+the notes below). Other people with unusual minds come out of hiding. Lira devises the encoded knowledge
+network, and it works *because* of the bakarn classification: the Compact does not search people the system
+called incapable.
+
+**13. Edge Cases.** Exceptions pile up. A bakarn boy predicts a structural collapse during a raid and saves
+lives. Perrin's planning rivals any academic's. Harkim keeps a running count of outliers and keeps telling
+himself the model is still right and simply misses some edge cases.
+
+**14. Separated.** A sweep separates Harkim from Lira. The chapter is his search, which runs through Perrin's
+network because he has no other. He has to ask bakarn for help, and he has no rank to ask with.
+
+**15. No Transaction.** He finds Lira sheltered by dockworkers who asked her for nothing in return. How she got
+through the checkpoints, by copying the behaviour she observed, reaches him secondhand: he was not there, and
+the camera stays with him. This is the warmest chapter in the book, and the gratitude in it still stops short
+of revision.
+
+**16. The Testing Program.** The Compact screens every citizen for cognitive ability. The enemy's totalitarian
+method accidentally produces the equality Uratha's system prevented: it does not care who is scholar or bakarn.
+Zarnstran runs the program. **Plant for ch20:** Lira passes through it, and Zarnstran sees something the test
+was not built to measure.
+
+**17. Word from the Capital.** Smugglers bring news weeks late: the Ivory Tower has been bombarded, and the
+Scholar-King has suspended the bakarn classification for military service and authorized integrated units.
+The scholars around Harkim react with outrage and despair. The Provosts' response, arriving through official
+channels, is muted, as if they were shrugging off an old coat. It registers with him. Act III ends here.
+
+### Act IV: The Liberation (month 6, then after)
+
+**18. Counteroffensive.** Terinok warriors lead the assault on Empirica, with Hauren-derived defenses deployed.
+The resistance rises inside the city, scholar and bakarn side by side, using methods built under forced
+cooperation. The liberation is messy and violent. From the ground, Harkim sees the Ruby Tower's gaps being
+covered by the nation his colleagues condescend to most.
+
+**19. Severen's Writings.** Severen corners Harkim and Lira in the chaos. Lira's exact recall of his own tactical
+writings gets them out. Harkim sees in Severen what the system produces when it meets cynicism instead of
+belief.
+
+**20. Zarnstran's Questions.** Zarnstran has worked out what Lira can do. She does not use it; instead she asks
+Harkim genuine questions about Uratha's system, and he finds he cannot answer them the way he once would have.
+The enemy was never simple.
+
+**21. Regression Towards Mediocrity.** The drift, from weeks to months after liberation. The emergency measures
+stay emergency measures. Committees form and timelines extend. The bakarn who fought are thanked and
+commended, and the integrated units are quietly disbanded. Old Harkim's reading, that a good system absorbs a
+shock and returns to equilibrium, is what the title says and what the chapter disproves. **Thorne is paid off
+here:** back at his desk, decent, protective of the people he knows, untroubled. He is the good Urathan scholar
+the book has been describing, and Harkim cannot quite be angry with him.
+
+**22. The Notebook.** Lira tutors children privately, still hidden, because the integrated school never happened.
+Harkim opens a notebook: the Provosts' indifference, Ivory Tower energy figures that don't match its visible
+operations, an Ilhamori unit with no mandate. He does not know what the Globehall is. The question is planted.
+The book lands once.
+
+**Notes on the plan: proposals the beat drafts must settle, not canon yet.**
+
+- **Who sent the threatening note (ch9).** The outline does not say, and a note that is never explained is a
+  plant that never pays off. Proposal: Neth sent it. She was hunting Lira *for the resistance*, so Thorne's
+  warning was accurate about her asking and wrong about why, and "trust no one" pays off as a misreading rather
+  than a red herring. Ch10 would show the move was hers.
+- **Whose decision Lira's joining is (ch12).** Harkim refuses in ch10, and by Act III she is an operational
+  asset. If he gives way, his refusal was a formality. If she decides over his objection, his protectiveness
+  meets her agency, which is also the first hint that she is not an exception he manages. Proposal: she decides.
+  Lira has no sheet; if this is how she is to be written, she has earned one.
+- **Lord Mallory** is named in the Structural Notes as Vartonne's absurd figure and has no chapter. Either he
+  gets a walk-on, most naturally in ch16 where the Compact's competing interests can show, or the reference
+  comes out of the outline.
+- **Zarnstran after the liberation (ch20).** Where the conversation happens, whether she is a prisoner awaiting
+  exchange or still at liberty, is open.
+- **Chapters 14 and 15** may merge in drafting. If they do, the book has twenty-one chapters and ch21 is still
+  the penultimate.
+
 
 ---
 
