@@ -266,9 +266,10 @@ The book lands once.
   asset. If he gives way, his refusal was a formality. If she decides over his objection, his protectiveness
   meets her agency, which is also the first hint that she is not an exception he manages. Proposal: she decides.
   Lira has no sheet; if this is how she is to be written, she has earned one.
-- **Lord Mallory** is named in the Structural Notes as Vartonne's absurd figure and has no chapter. Either he
-  gets a walk-on, most naturally in ch16 where the Compact's competing interests can show, or the reference
-  comes out of the outline.
+- **Lord Mallory** is Vartonnese command staff attached to the Compact: hidebound, a bad general, and obsessed
+  with doing everything the traditional way (author's ruling, 2026-12-13; see Vartonne's *The Officer Class*).
+  He still has no chapter. The natural place for him is a walk-on in Empirica's occupation, where Haldorn's
+  competence makes him funnier. Ch2 or ch16 would work; the drafting decides which.
 - **Zarnstran after the liberation (ch20).** Where the conversation happens, whether she is a prisoner awaiting
   exchange or still at liberty, is open.
 - **Chapters 14 and 15** may merge in drafting. If they do, the book has twenty-one chapters and ch21 is still
@@ -292,7 +293,7 @@ The book lands once.
 
 **The true believer is more interesting than the secret rebel.** The reader watches Harkim condescend to Perrin Halmore and cringes. Watches him recoil from bakarn housing and feels frustrated. And then watches the belief crack, genuinely and painfully, and feels each crack alongside him. The arc earns its landing because the starting point was honest.
 
-**The Compact as multifaceted enemy:** Not uniformly evil. Commander Haldorn is competent. Chief Acquisitor Zarnstran has genuine intellectual curiosity. Vartonne's Lord Mallory is absurd. Commander Severen is dangerous because he understands Urathan society. The Compact is an alliance of competing interests — echoing the reader's understanding from Book 3 that each member has legitimate grievances.
+**The Compact as multifaceted enemy:** Not uniformly evil. Commander Haldorn is competent. Chief Acquisitor Zarnstran has genuine intellectual curiosity. Vartonne's Lord Mallory is absurd: a hidebound traditionalist and a bad general, the commonest kind Vartonne sends. Commander Severen is dangerous because he understands Urathan society. The Compact is an alliance of competing interests — echoing the reader's understanding from Book 3 that each member has legitimate grievances.
 
 **What happens to Xion, Elara, and the others during this book:** They exist. The Alliance fights the war. Elara deploys Hauren technology. Xion coordinates strategy. The Terinok honor their oaths. All of this reaches Harkim as distant rumor and official proclamation. War looks different from the ground than from the throne room.
 

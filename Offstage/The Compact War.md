@@ -29,7 +29,11 @@ advantage became decisive.
 **Erulius joined out of spite and wounded pride, following Kalden's rejection by Elara Valanar** — the war
 is, at its root, partly a jilted suitor's grievance escalated to a continental scale, which is a fact
 about Kalden that Books 5 and 7 both rest on. Uratha could not surrender the Hauren advantage it had
-bought with the Scholar's Crown. Vartonne's stake is unstated beyond Lord Mallory being absurd.
+bought with the Scholar's Crown. **Vartonne contributed mainly legitimacy, command staff and some
+troops**. To its allies the contribution was mostly Lord Mallory, a hidebound traditionalist and a bad general
+of a kind Vartonne produces far more of than the capable ones (`Places/Vartonne/Vartonne_ Glory Faded.md`,
+*The Officer Class*). Its motive for joining is still unstated, and so is any material contribution beyond
+those three.
 
 **The opening.** Empirica — Uratha's second city and its maritime research hub — falls in the first
 chapter of Book 4, violently, with Gunastran bombardment while scholars burn Hauren documentation. **The
@@ -72,7 +76,8 @@ separate note below.
 - **The other fronts.** Empirica is the only theatre anyone has described. Whether there were others, and
   what happened on them, is undecided.
 - **What Gunastran and Vartonne wanted, and what they got.** Gunastran's motive is established as panic;
-  its war aims and its settlement are not. Vartonne's are absent entirely.
+  its war aims and its settlement are not. Vartonne's contribution is partly settled (above); its motive,
+  its aims and its settlement are absent.
 - **The peace.** Reparations exist and Erulius could not pay them. **Who imposed them, on what terms, and
   what the other Compact powers owed is unwritten** — and Book 5's "victory comes with a bill" depends on
   it.

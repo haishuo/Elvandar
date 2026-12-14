@@ -79,6 +79,16 @@ Perhaps the most peculiar aspect of Vartonne's governance is its vast bureaucrac
 
 This bureaucratic apparatus provides employment for thousands of middle-class Vartonnians who participate in the collective fiction that their work remains vital to imperial governance. Entire families have served in the same administrative departments for generations, their identities inextricably tied to roles that have become meaningless.
 
+### The Officer Class
+
+*Author's ruling, 2026-12-13.* Vartonne's generals come in two kinds, and the proportion between them is the problem.
+
+**Most are Lord Mallory.** A noble education in imperial history, ceremonial etiquette and the classical forms produces commanders who know exactly how a campaign was conducted three centuries ago and insist on conducting this one the same way. They are hidebound, not good at war, and obsessed with tradition — the traditional drill, the traditional order of march, the traditional precedence, the traditional *everything* — which is the same preservation-as-fossilization that runs the rest of the city, applied to men's lives. What makes them absurd is that insistence, not stupidity. They are also, overwhelmingly, the kind Vartonne sends abroad as attached command staff, because a staff appointment is an honour and honours go by precedence.
+
+**A few are genuinely, highly capable.** Vartonne does produce the occasional excellent commander. He is rare, he is usually outranked by the first kind, and he is not usually the man it sends.
+
+**In the Compact War** Vartonne's contribution was mainly its legitimacy, which as the old imperial capital it has more of than anyone, together with command staff and at least some troops. Allied commanders largely experienced the contribution as Lord Mallory, which was not entirely fair to Vartonne and was not entirely unfair either. What material support it provided beyond that is open: see the master list, §7.
+
 ## Society and Class Structure
 
 Vartonne's social hierarchy remains rigidly stratified along imperial lines, with subtle adaptations to accommodate decline:

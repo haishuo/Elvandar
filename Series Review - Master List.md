@@ -3691,11 +3691,23 @@ under this heading.** Refer to questions by subject.
 `book4_outline.md` now carries a twenty-two-chapter **provisional** plan, with temporary titles except ch21,
 *Regression Towards Mediocrity*. It is **not a skeleton**; the skeleton gets built from the beat drafts. Its
 closing notes hold four proposals that are not yet canon: **Neth sent the ch9 threatening note**; **Lira decides
-to join the network over Harkim's objection**, and if so she needs a sheet; **Lord Mallory either gets a walk-on
-or comes out of the outline**; and **where the ch20 conversation with Zarnstran takes place**. Settle each one
+to join the network over Harkim's objection**, and if so she needs a sheet; **where Lord Mallory's walk-on goes** (who he is was
+settled 2026-12-13: `Places/Vartonne/Vartonne_ Glory Faded.md`, *The Officer Class*); and **where the ch20 conversation with Zarnstran takes place**. Settle each one
 in the relevant beat draft and then remove this entry.
 
-## 8. Observations that are not fixes
+### Vartonne's material contribution to the Compact — OPEN, needs the author's ruling (opened 2026-12-13)
+
+The author's account gives Vartonne's contribution as some troops, **"mainly equipment, money, and
+legitimacy, as well as command staff."** Legitimacy, command staff and troops are recorded. **Equipment and
+money contradict two written lines**, so they are held here and not written in. *Glory Faded*, Declining
+Industries: *"Military equipment manufacture, once a significant industry, now barely maintains the ceremonial
+guards."* §6 of this list: ***"Vartonne is a debtor** — declining currency, endemic noble debt."* **Proposal,
+which needs neither line to change:** the materiel is what Vartonne actually has, **horses and grain**. The
+plains are among the most productive in Elvandar, and the cavalry bloodlines are imperial. Any money is
+**borrowed money**: subsidies raised against estates by noble houses that cannot afford them, which is the
+debt problem the file already describes, at war scale. Alternatively, the old lines change.
+
+
 
 - **Elara appears in one chapter of Book 2's twenty.** Thematically motivated — the institution separating them at the start still separates them at the end — but a reader who came for Book 1's partnership gets almost none of it. Worth holding consciously.
 - **Book 1's prose is the weaker half of the series by a wide margin.** Book 2 reads as though rules 1–3 were held firmly throughout; B2 ch5 works precisely because nobody is bent to make it work.
