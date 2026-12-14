@@ -12889,3 +12889,7 @@ On the author's ruling, closing the question opened 2026-12-04:
 - `Alternate Universes/Tiberian and Aurelia.md`: header updated; kept as a valid alternate universe.
 - `Series Review - Master List.md`: the §7 open question removed; new settled ruling in §6.
 - No canon file changed.
+
+### 2026-12-13 - Book 4: working title *Regression Towards Mediocrity*
+
+On the author's suggestion, added *Regression Towards Mediocrity* to `Book 4 - Harkim's War/book4_outline.md`, Act IV, as the working title for the chapter that carries the post-war drift back toward the old classification system. *Towards* was chosen over *to* because it is Galton's historical form and because the drift is partial, so it never arrives. The placement depends on whether the drift gets its own chapter before the notebook scene. No chapter list exists for Book 4 yet.

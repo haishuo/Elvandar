@@ -112,6 +112,13 @@ The bakarn who fought beside scholars in the resistance are thanked. Recognized.
 
 Harkim expected this — or rather, the old Harkim would have expected this and been relieved. The system absorbing a shock and returning to equilibrium. That's what good systems do.
 
+**Working title for the chapter that carries this drift: *Regression Towards Mediocrity*** *(author's, 2026-12-13)*.
+It is Galton's 1886 phrase, the origin of *regression to the mean*, kept in its historical form. *Towards* is also
+the accurate preposition: the system contracts back toward its old shape and does not arrive, which is what
+statistical regression does as well. The title gives the old Harkim's reading, a natural return to the average
+that nobody causes, and the chapter disproves it, because this drift is managed. It is the penultimate chapter if
+the drift gets one of its own before the notebook scene; otherwise it is the epilogue's title.
+
 The new Harkim sees it differently. He sees an institution performing reform while preserving its core structure. And the anomaly from the capital nags at him: the Provosts didn't fight for the system. They didn't resist the emergency measures. They just... waited. Patient. Unconcerned. As if the classification system was never actually important to them. As if they had something else.
 
 Lira teaches. Not at a new integrated school — that didn't happen. She tutors children privately, the way she always has, still technically hidden, still technically classified as something less than what she is. The emergency is over. The exception Harkim built around his sister — *she's an outlier, the system is still correct* — is gone. He can no longer pretend the system misfired in one case. He knows now that it misfires constantly, systematically, by design. And the people who designed it don't seem to care whether it exists or not.
