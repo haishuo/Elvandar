@@ -87,7 +87,7 @@ This bureaucratic apparatus provides employment for thousands of middle-class Va
 
 **A few are genuinely, highly capable.** Vartonne does produce the occasional excellent commander. He is rare, he is usually outranked by the first kind, and he is not usually the man it sends.
 
-**In the Compact War** Vartonne's contribution was mainly its legitimacy, which as the old imperial capital it has more of than anyone, together with command staff and at least some troops. Allied commanders largely experienced the contribution as Lord Mallory, which was not entirely fair to Vartonne and was not entirely unfair either. What material support it provided beyond that is open: see the master list, §7.
+**In the Compact War** Vartonne's contribution was mainly its legitimacy, which as the old imperial capital it has more of than anyone, together with command staff and at least some troops. Allied commanders largely experienced the contribution as Lord Mallory, which was not entirely fair to Vartonne and was not entirely unfair either. Its material support was what Vartonne actually has, **horses and grain**: remounts from the imperial cavalry bloodlines and supply from the most productive plains in Elvandar. Its money was **borrowed**: war subsidies raised against ancestral estates by noble houses that could not afford them. That is the endemic noble debt described under Financial Structures, at war scale, and it is why the war cost Vartonne more than it ever showed. Equipment manufacture is not among the contributions; see Declining Industries. *(Author's ruling, 2026-12-20.)*
 
 ## Society and Class Structure
 

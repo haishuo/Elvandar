@@ -12903,3 +12903,7 @@ Continuity fix in `People/Danshall Harkim.md`, "The Fall of Empirica": *"Thorne 
 ### 2026-12-13 - Lord Mallory and Vartonne's officer class
 
 Author's ruling. Lord Mallory is Vartonnese command staff attached to the Compact: hidebound, a bad general, and obsessed with doing everything the traditional way. Vartonne's generals come in two kinds, mostly his and occasionally highly capable men, and the first kind is the kind it sends abroad. Recorded as a new *The Officer Class* section in `Places/Vartonne/Vartonne_ Glory Faded.md`, with the `Names.md` row, `Offstage/The Compact War.md`, and Book 4's Structural Notes and plan note updated to match. Vartonne's contribution to the Compact is recorded as legitimacy, command staff and some troops. The author's "equipment and money" is **not** recorded, because it contradicts *Glory Faded*'s Declining Industries and the master list's "Vartonne is a debtor". It is held as an open question in master list §7, with a proposal (horses and grain; borrowed money) that would need neither line to change.
+
+### 2026-12-20 - Vartonne's materiel in the Compact War
+
+Author's ruling, accepting the 2026-12-13 proposal. Vartonne's material contribution was horses and grain, and its money was borrowed against noble estates. This keeps *Glory Faded*'s Declining Industries and the master list's "Vartonne is a debtor" intact. Recorded in *The Officer Class* (`Places/Vartonne/Vartonne_ Glory Faded.md`) and `Offstage/The Compact War.md`. The master list's open question is replaced by a §6 ruling.
