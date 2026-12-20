@@ -3653,6 +3653,14 @@ indifference to who is credited, the contrast with Kalden. His stack is unchange
 `The Seven Paradigms.md`; `People/Bittek.md` (*Spirited Competitor*, and one line of his paradigm intro);
 `People/Rosik Kemvimore.md` (one paragraph); this list's Kalden succession entry.
 
+### Vartonne's materiel is horses, grain and borrowed money — author's ruling, 2026-12-20
+
+The author's first account of Vartonne's Compact contribution said *"equipment, money"*. Both words contradicted
+the files: military manufacture *"barely maintains the ceremonial guards,"* and **Vartonne is a debtor**. On
+the author's ruling the materiel is **horses and grain**, and the money is **borrowed against noble estates**,
+so neither old line changes. Single source: `Places/Vartonne/Vartonne_ Glory Faded.md`, *The Officer Class*.
+**Do not write Vartonnese arms, or Vartonnese treasury money, into the war.**
+
 ## 7. Open questions
 
 **Uratha after Book 8.** The crisis is settled through the failed removal vote, the Ilhamori approach to Belus, Draskin's proposed unanimity amendment, Belus's failed strike on the Ivory Tower and Draskin's declaration that he is in rebellion ([Book 9](Book%209%20-%20Fair%20Game/book9_outline.md)). What follows remains open: whether Belus escapes, how the four other Towers answer, what Balisha does, and how it ends.
@@ -3695,19 +3703,7 @@ to join the network over Harkim's objection**, and if so she needs a sheet; **wh
 settled 2026-12-13: `Places/Vartonne/Vartonne_ Glory Faded.md`, *The Officer Class*); and **where the ch20 conversation with Zarnstran takes place**. Settle each one
 in the relevant beat draft and then remove this entry.
 
-### Vartonne's material contribution to the Compact — OPEN, needs the author's ruling (opened 2026-12-13)
-
-The author's account gives Vartonne's contribution as some troops, **"mainly equipment, money, and
-legitimacy, as well as command staff."** Legitimacy, command staff and troops are recorded. **Equipment and
-money contradict two written lines**, so they are held here and not written in. *Glory Faded*, Declining
-Industries: *"Military equipment manufacture, once a significant industry, now barely maintains the ceremonial
-guards."* §6 of this list: ***"Vartonne is a debtor** — declining currency, endemic noble debt."* **Proposal,
-which needs neither line to change:** the materiel is what Vartonne actually has, **horses and grain**. The
-plains are among the most productive in Elvandar, and the cavalry bloodlines are imperial. Any money is
-**borrowed money**: subsidies raised against estates by noble houses that cannot afford them, which is the
-debt problem the file already describes, at war scale. Alternatively, the old lines change.
-
-
+## 8. Observations that are not fixes
 
 - **Elara appears in one chapter of Book 2's twenty.** Thematically motivated — the institution separating them at the start still separates them at the end — but a reader who came for Book 1's partnership gets almost none of it. Worth holding consciously.
 - **Book 1's prose is the weaker half of the series by a wide margin.** Book 2 reads as though rules 1–3 were held firmly throughout; B2 ch5 works precisely because nobody is bent to make it work.
