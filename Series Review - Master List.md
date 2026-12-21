@@ -3665,7 +3665,7 @@ so neither old line changes. Single source: `Places/Vartonne/Vartonne_ Glory Fad
 
 `Offstage/The Two-Day Murderer.md` is canon. A surface killer mistakes the Warrens for a place without consequences and
 lasts two days; Bittek, watching, silently agrees with him and then claims to have warned him. **It must never be
-staged or recounted**, because it is funny and Bittek must not be entertaining. It also repairs a sequence problem in
+staged or recounted in the novels** (the entry itself now tells it as a scene), because it is funny and Bittek must not be entertaining. It also repairs a sequence problem in
 the 2026-08-14 ruling above: the execution of Melina Kemvimore's killer was given as the source of Bittek's
 restraint, but he had already stayed in line when the leash came off, before that execution. **The fear is older;
 Book 2 confirms it.** The proposal let Bittek voice his agreement if he thought it safe; the entry keeps him silent,
