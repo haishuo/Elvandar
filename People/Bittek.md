@@ -157,11 +157,13 @@ he says he did.
 device; a man who commits forty small ones is a person, and the accumulation is what makes the reader's hatred
 real. This is why he is placed across all four acts rather than introduced as the thing Tiberian kills.
 
-**4. His restraint under Ronas is fear and nothing else, and Book 2 supplies its source.** He was in the
+**4. His restraint under Ronas is fear and nothing else, and Book 2 confirms it.** He was in the
 organisation when Rosik first ordered the leash off, and **he was not among the ones who ran wild** — his only
 governor is fear of the man who punishes him, and in Book 2 Ronas was still standing, and proved it by
 executing the lieutenant who murdered Melina Kemvimore, immediately, to re-establish control. Bittek watched
-that and drew exactly one lesson.
+that and drew exactly one lesson, which he already knew. **The fear is older than Book 2**, and had to be, since he
+stayed in line before that execution happened: see `Offstage/The Two-Day Murderer.md`, which is never staged or
+recounted.
 
 **The one who stayed in line is the one who spent twenty years storing it up.** *(Never dated on the page, no
 character refers to it, and it is not a recognition for the reader to have — **Book 2's prose never

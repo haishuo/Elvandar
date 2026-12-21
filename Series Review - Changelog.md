@@ -12909,3 +12909,7 @@ Author's ruling. Lord Mallory is Vartonnese command staff attached to the Compac
 Author's ruling, accepting the 2026-12-13 proposal. Vartonne's material contribution was horses and grain, and its money was borrowed against noble estates. This keeps *Glory Faded*'s Declining Industries and the master list's "Vartonne is a debtor" intact. Recorded in *The Officer Class* (`Places/Vartonne/Vartonne_ Glory Faded.md`) and `Offstage/The Compact War.md`. The master list's open question is replaced by a §6 ruling.
 
 Repair in the same session: the 2026-12-13 Mallory commit (`aed8206`) deleted the master list's `## 8. Observations that are not fixes` heading when it inserted the open Vartonne entry, which left §8's bullets under §7. The heading is restored. The same follow-up commit carries the master-list half of the ruling above, which `28ef6a6` left out after the edit script failed.
+
+### 2026-12-21 - Offstage: The Two-Day Murderer
+
+Added `Offstage/The Two-Day Murderer.md` from the author's proposal, with its README row. Dialogue is the author's, unchanged. Two adjustments: Bittek's agreement with the murderer stays silent, because his sheet says he never misjudges danger while Ronas is alive; and Ronas's test for a usable man is stated as whether he can be frightened, because Book 2 shows that Ronas's own lieutenants ran wild once the leash came off. `People/Bittek.md` guardrail 4 now says Book 2 *confirms* his fear rather than supplying its source, since he stayed in line before the Book 2 execution. Ruling added to master list §6.

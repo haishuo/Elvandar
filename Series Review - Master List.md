@@ -3661,6 +3661,16 @@ the author's ruling the materiel is **horses and grain**, and the money is **bor
 so neither old line changes. Single source: `Places/Vartonne/Vartonne_ Glory Faded.md`, *The Officer Class*.
 **Do not write Vartonnese arms, or Vartonnese treasury money, into the war.**
 
+### The Two-Day Murderer, and where Bittek's fear comes from — author's account, 2026-12-21
+
+`Offstage/The Two-Day Murderer.md` is canon. A surface killer mistakes the Warrens for a place without consequences and
+lasts two days; Bittek, watching, silently agrees with him and then claims to have warned him. **It must never be
+staged or recounted**, because it is funny and Bittek must not be entertaining. It also repairs a sequence problem in
+the 2026-08-14 ruling above: the execution of Melina Kemvimore's killer was given as the source of Bittek's
+restraint, but he had already stayed in line when the leash came off, before that execution. **The fear is older;
+Book 2 confirms it.** The proposal let Bittek voice his agreement if he thought it safe; the entry keeps him silent,
+because his sheet says he never misjudges that while Ronas is alive.
+
 ## 7. Open questions
 
 **Uratha after Book 8.** The crisis is settled through the failed removal vote, the Ilhamori approach to Belus, Draskin's proposed unanimity amendment, Belus's failed strike on the Ivory Tower and Draskin's declaration that he is in rebellion ([Book 9](Book%209%20-%20Fair%20Game/book9_outline.md)). What follows remains open: whether Belus escapes, how the four other Towers answer, what Balisha does, and how it ends.

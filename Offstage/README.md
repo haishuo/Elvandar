@@ -51,3 +51,4 @@ One file per story. Each stands alone; cross-references between them are links.
 - [Draskin's Three Terms](Draskin%27s%20Three%20Terms.md)
 - [The Letter from the War Provost](The%20Letter%20from%20the%20War%20Provost.md)
 - [The Western Border](The%20Western%20Border.md)
+- [The Two-Day Murderer](The%20Two-Day%20Murderer.md)
