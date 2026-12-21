@@ -88,6 +88,11 @@ false. His reputation for cruelty and danger is earned**: he is genuinely danger
 resist him, above all because of the armed men he commands. What he has no idea of is a fight against
 someone who can hit back.
 
+**His record of finished jobs is false too, and Ronas made it so.** Ronas knows he is incompetent and sends enforcers
+to see that his work gets done, as a punishment posting the men call Bittek Duty. Bittek thinks they are his
+entourage. The Slavers know and nobody outside the cartel does; when Ronas dies, the minders go with him. Full
+account: `Offstage/Bittek Duty.md`, never staged or recounted in the novels.
+
 **The self-deception is sincere.** He does not think *I am a fraud and people believe me*. In a crisis his
 perception is exact, and survival overrides vanity. Afterward, once he is safe, memory rebuilds the event
 to fit the self-image: blind flight becomes a brilliant withdrawal, and a beating given to a man in chains

@@ -3671,6 +3671,15 @@ restraint, but he had already stayed in line when the leash came off, before tha
 Book 2 confirms it.** The proposal let Bittek voice his agreement if he thought it safe; the entry keeps him silent,
 because his sheet says he never misjudges that while Ronas is alive.
 
+### Bittek Duty — author's account, 2026-12-21
+
+`Offstage/Bittek Duty.md` is canon. Ronas knows Bittek is incompetent, keeps him because he obeys, and sentences minor
+offenders to mind him and answer for his results. **Never staged or recounted in the novels.** It gives a second cause
+for the rotting taps in Book 6: Ronas's death removes the minders as well as the fear. **Constraint added so that Book 6
+still works: the Slavers know, and nobody outside the cartel does.** Otherwise Tiberian and Kai would know he cannot
+fight, and Melina's sources would have told her he is useless. *Offered for Book 6, not adopted:* the minders are
+part of why Melina's file is wrong, because from outside she sees twenty years of finished jobs.
+
 ## 7. Open questions
 
 **Uratha after Book 8.** The crisis is settled through the failed removal vote, the Ilhamori approach to Belus, Draskin's proposed unanimity amendment, Belus's failed strike on the Ivory Tower and Draskin's declaration that he is in rebellion ([Book 9](Book%209%20-%20Fair%20Game/book9_outline.md)). What follows remains open: whether Belus escapes, how the four other Towers answer, what Balisha does, and how it ends.

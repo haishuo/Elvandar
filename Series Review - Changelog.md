@@ -12915,3 +12915,7 @@ Repair in the same session: the 2026-12-13 Mallory commit (`aed8206`) deleted th
 Added `Offstage/The Two-Day Murderer.md` from the author's proposal, with its README row. Dialogue is the author's, unchanged. Two adjustments: Bittek's agreement with the murderer stays silent, because his sheet says he never misjudges danger while Ronas is alive; and Ronas's test for a usable man is stated as whether he can be frightened, because Book 2 shows that Ronas's own lieutenants ran wild once the leash came off. `People/Bittek.md` guardrail 4 now says Book 2 *confirms* his fear rather than supplying its source, since he stayed in line before the Book 2 execution. Ruling added to master list §6.
 
 Same day, at the author's request: the entry now tells the event as a full scene, close on Bittek. The author's dialogue is kept word for word. Coined for this scene only: *Haskel* (the murderer), *Olm* (the tavern keeper) and the *Low Lamp*; both people are in `Names.md`. The rule against staging it now applies to the novels.
+
+### 2026-12-21 - Offstage: Bittek Duty
+
+Added `Offstage/Bittek Duty.md` from the author's proposal, with the suggested scene written in full, close on the enforcer (*Wendel*, coined for this scene and added to `Names.md`). One constraint added to the proposal: the arrangement is known inside the cartel and not outside it, because Book 6 needs Tiberian, Kai and Melina's file not to know. Pointers added on `People/Bittek.md` and `People/Ronas Dermir.md`; README row; ruling in master list §6. `book6_outline.md` is unchanged.

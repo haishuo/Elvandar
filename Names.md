@@ -198,6 +198,7 @@ outline. They are registered to prevent accidental reuse, but remain P3 material
 |---|---|
 | **Haskel** | Murderer from the surface; lasts two days in the Warrens. One scene: `Offstage/The Two-Day Murderer.md` |
 | **Olm** | Keeper of the Low Lamp, a Warrens tavern. Same scene only |
+| **Wendel** | Slaver enforcer sentenced to two weeks of minding Bittek. One scene: `Offstage/Bittek Duty.md` |
 | **Captain Salvian Ostrus** | Last captain of the Aspirant Guard. *Salv-* = *keeping in trust*; he preserved nothing, and nobody remarks on it |
 | **Emperor Urath IV Valanar** | Founded Uratha and named it after himself |
 | **Aurelan III** | Sat the Ruby Throne four hundred years ago; Kalden copies his collar |
