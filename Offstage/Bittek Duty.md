@@ -3,7 +3,7 @@
 **When:** During Ronas Dermir's rule of the Warrens, once Bittek was established as a lieutenant. The year is unset.
 **Who:** Ronas Dermir, Bittek, and whichever Slaver enforcer has most recently annoyed Ronas.
 
-*(Author's account, 2026-12-21. The scene was drafted from it the same day.)*
+*(Author's account, 2026-12-21. Both scenes were drafted from it the same day.)*
 
 ---
 
@@ -23,9 +23,116 @@ Bittek has noticed that he is always given an escort. He takes it as a measure o
 
 ---
 
-## The scene
+## How it started
 
-*Close on the enforcer. Wendel was coined for this scene and is used nowhere else.*
+*Close on Ronas, early on, before there was any such thing as Bittek Duty. Hob, Pell, Joss and Dask were coined for
+this scene and are used nowhere else.*
+
+The first job had been a hard one, and Ronas was willing to take some of the blame for that.
+
+Two scavenging crews were fighting over the same tunnel, and he sent Bittek down to settle it. Bittek promised the
+tunnel to the first crew. Then the second crew got loud, and he promised it to them. He came back and reported that
+everybody was happy, and for most of a day everybody was.
+
+*All right*, Ronas thought. *The little idiot can't do complicated.*
+
+So he sent him to collect a debt. It was one man and one sum, and the sum was written down. Pell had the coin ready on
+the table. He also had a sack of old silver, worth twice as much, and he said that for a man like Bittek he'd be willing
+to part with that instead. Bittek carried it all the way back himself. It was tin.
+
+He sent him to count the crates in a storeroom. Bittek said there were about sixty. There were thirty-one. Asked how
+he'd come by the number, he said that after a while you got a feel for these things.
+
+He sent him to stand in front of a door. Bittek stood in front of it all night and let nobody through, and was still
+there in the morning, very stern, when Cullen found him. It was the wrong door.
+
+A different man would have been at the bottom of a shaft by then. But Ronas had a good many lieutenants who could count,
+and he had to watch every one of them. He had shown Bittek once where the lines were, and Bittek had never put so much as
+a toe across. There had to be *something* you could do with that.
+
+Then Hob sent up to ask if he should go on keeping the low door shut, the one with the water behind it.
+
+Ronas thought about it for some time. He called Bittek over to the desk.
+
+"Go tell Hob yes," he said.
+
+"Yes," said Bittek.
+
+"That's all of it. That's the whole message. What're you tellin' him?"
+
+"Yes."
+
+"Good," said Ronas.
+
+It was a quarter of an hour's walk. In a little under an hour there were four feet of water in the boot store.
+
+"I told him," said Bittek. He was wet to the thighs and deeply offended. "I said it just how you said it. I said, Ronas
+says yes, so get on with it."
+
+Nobody in the room moved. Ronas put his hand over his eyes and kept it there.
+
+"Some people," Bittek said, "you can't tell them anything."
+
+---
+
+The next job was twelve panes of old glass, to be brought up from a crew on the lower ramps, and Ronas had not slept
+well.
+
+"Joss," he said. "Go with him."
+
+"To do what?"
+
+"I don't care. Whatever he ain't doin'."
+
+They were back before noon. There were twelve panes, wrapped in sacking, without a chip on any of them. The crew had
+been paid the right money, and had signed for it. Ronas went through the tally twice, looking for whatever it was, and
+it wasn't there.
+
+"Huh," he said.
+
+Bittek had gone off to tell somebody about it. Joss had stayed where he was. He was one of the best men Ronas had, ten
+years in the tunnels and not a nerve in his body, and he was staring at the glass.
+
+"He told them they were carrying it wrong," said Joss. "The whole way up. He walked in front."
+
+"But you got it here."
+
+"I kept looking at it, boss. I thought, if I just broke the one. I could put it in my eyes."
+
+"You didn't, though."
+
+"You said twelve." Joss dragged his gaze off the sacking. "He says to tell you it's about time he had some help."
+
+---
+
+It worked with the next man, and with the one after that. The jobs came in finished and the men came in gray. By the end
+of the month Joss had taken to leaving rooms when Ronas entered them, and there was a tunnel on the east side running a
+man short because the man was off somewhere watching Bittek buy nails.
+
+Ronas had tomorrow's job written out in front of him, with a space at the bottom for a name. He had been looking at the
+space for a while.
+
+"Got Dask outside," said Cullen. "Dicing on watch."
+
+"Lose anythin'?"
+
+"His wages."
+
+Ronas grunted. You couldn't beat a man for that. He'd be a week on his back, and then you were short a man for a week.
+You couldn't let it go, either, or by the end of the month they'd all be at it. What you wanted was something that didn't
+leave a mark, and that he'd remember, and that he'd tell the others about.
+
+He looked at the door. He looked at the space on the paper.
+
+*Hang on*, he thought. *I'm wastin' good men babysittin' this little shitter anyway...*
+
+"Send him in," said Ronas.
+
+---
+
+## Wendel's two weeks
+
+*Some years later. Close on the enforcer. Wendel was coined for this scene and is used nowhere else.*
 
 "Two weeks," said Ronas.
 
@@ -166,7 +273,7 @@ that was real. His reputation grew on their work.
 
 ## Guardrails
 
-**This stays off the page of the novels.** The scene above is the only place it is told, for the same reason as
+**This stays off the page of the novels.** The scenes above are the only place it is told, for the same reason as
 [The Two-Day Murderer](The%20Two-Day%20Murderer.md): it is funny, and Bittek must not become someone the reader looks
 forward to. No enforcer needs naming in a novel because of it.
 
@@ -175,6 +282,12 @@ Bittek can fight, and Melina's file on him, bought from people who have known hi
 confidently wrong. The secret keeps itself: a cartel lieutenant who needs a minder makes the cartel look weak, Ronas
 would take that badly, and no Slaver volunteers that he once had to serve as one. **From outside, all anyone sees is
 that Bittek's jobs get done.**
+
+**The early failures stayed inside too.** Before the minders, Bittek's disasters all happened to the cartel's own crews,
+stores and doors. No outsider saw them, so they are not in anybody's file.
+
+**Ronas did not design this.** He found out how bad Bittek was one job at a time, tried a minder because he had run out
+of simpler jobs, and saw the punishment in it by accident. What is his is noticing.
 
 **It is not affection.** Ronas has one arrangement that solves two problems.
 

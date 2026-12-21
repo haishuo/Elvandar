@@ -3680,6 +3680,10 @@ still works: the Slavers know, and nobody outside the cartel does.** Otherwise T
 fight, and Melina's sources would have told her he is useless. *Offered for Book 6, not adopted:* the minders are
 part of why Melina's file is wrong, because from outside she sees twenty years of finished jobs.
 
+**How it started, same day:** there was a time before it. Ronas gave Bittek simpler and simpler jobs alone, every one
+failed, a minder sent out of frustration worked, and a minor offence showed him the punishment in it. He stumbled on the
+arrangement and did not design it. **The early failures were all inside the cartel**, so the constraint above holds.
+
 ## 7. Open questions
 
 **Uratha after Book 8.** The crisis is settled through the failed removal vote, the Ilhamori approach to Belus, Draskin's proposed unanimity amendment, Belus's failed strike on the Ivory Tower and Draskin's declaration that he is in rebellion ([Book 9](Book%209%20-%20Fair%20Game/book9_outline.md)). What follows remains open: whether Belus escapes, how the four other Towers answer, what Balisha does, and how it ends.
