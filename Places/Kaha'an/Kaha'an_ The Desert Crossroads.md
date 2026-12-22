@@ -163,7 +163,7 @@ Coterie is a table of people who hold things that **cannot be moved**: the grana
 forges, the tunnels, and sixty thousand people who cannot leave. A clearing house's entire competence is
 the opposite — its capital is portable by design, and its whole art is being able to be somewhere else by
 the end of the month. **You cannot seat a power whose business model is the ability to run**, and the three
-who built the Coterie in the year after the Rending would not have thought of it as a question.
+who built the Coterie in the first few years after the Rending would not have thought of it as a question.
 
 **And the Rending is what did it.** Money houses were a great power in pre-Rending Kaha'an, and the
 catastrophe fell on them harder than on anyone. Every other house lost assets; the money houses lost
@@ -208,7 +208,7 @@ is not where the money of Elvandar sits. It is where the money is owed.**
 currency whose value *"has steadily declined"*, imperial financial institutions that *"function increasingly
 poorly"*, banking houses lending *"against ancestral properties"* into a nobility where *"debt has become
 endemic"* and estates *"frequently change hands"* — a pawnbroker economy servicing a broke aristocracy, and
-one that has been declining for the two centuries since the court left. **The settling line is that
+one that has been declining for the five centuries since the court left. **The settling line is that
 Vartonne's export terms *"heavily favor Kaha'ani merchants, who secure favorable terms from financially
 distressed noble estate owners."*** A financial capital does not get rolled on its own export terms by the
 buyers. Vartonne's paper is bad paper and has been since long before the Rending.
@@ -494,7 +494,7 @@ The wealth gap in Kaha'an is staggering:
 
 ### **The Absence of Law**
 
-Kaha'an has no functioning legal system. The imperial courts collapsed with the government, and the cartels have no interest in establishing consistent justice. Instead, "law" in Kaha'an means:
+Kaha'an has no independent legal system. The imperial courts still sit, but their magistrates are appointed by the Coterie, paid with cartel money and dependent on cartel men for enforcement ([The Government of Balisha](../Balisha/The%20Government%20of%20Balisha.md#courts-and-officials)). The cartels have no interest in establishing consistent justice. For most people, "law" in Kaha'an means:
 
 **Cartel Law:**
 

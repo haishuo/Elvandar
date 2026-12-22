@@ -55,10 +55,10 @@ This timeline outlines major historical events on the continent of **Elvandar**,
 > With no provinces left under direct control, Kaha’an becomes the final remnant of imperial authority. The empire is no longer recognized in any practical sense. Balisha demands the **Scholar's Crown** back from Uratha. Uratha once again, refuses. For the next few hundred years, this will repeat - various monarchs of Balisha will demand the return of the Crown and be rebuffed. It serves as the source of great friction between the two nation-states.
 
 **Year 900 BR** — **Kaha’an Emerges as a Trade Power**
-> Kaha’an embraces its new role as a neutral city-state and commercial powerhouse, leveraging its legacy and infrastructure.
+> Kaha’an embraces its new role as a commercial powerhouse, still the imperial capital of Litrava, leveraging its legacy and infrastructure.
 
-**Year 1020 BR** — **Kaha’an Consolidates Regional Independence**
-> Without declaring secession, Kaha’an becomes de facto independent and leads a stable, self-governed society.
+**Year 1020 BR** — **Kaha’an's Municipal Liberties**
+> Kaha’an, still the capital of residual Balisha, holds municipal liberties wide enough to amount to near self-government in its own affairs. The Valanar emperor continues to govern the surrounding country from the city.
 
 **Year 1024 BR, months before the Rending** — **Kalden Erulius Succeeds His Father**
 > The Erulian prince dies after an illness. The High Council confirms his fifteen-year-old son Kalden without appointing a regent; the experienced government and stable institutions of the principality continue around the young ruler.

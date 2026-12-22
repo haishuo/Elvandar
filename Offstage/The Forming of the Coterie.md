@@ -62,6 +62,12 @@ Valanar name.**
 
 The Valanars were **declared missing. Not dead.**
 
+**The declaration was made through the old Imperial Council's last act**, the Order of Interregnum. Rosik,
+Tania and Sa Ko held acting ministries on it by then; they drafted the Order, the surviving councillors voted
+for it with them, and it passed the Council's collective powers to the three jointly. That is where the
+Coterie's legal standing comes from. *(Author's ruling, 2026-12-22.)* Full mechanism:
+[The Government of Balisha](../Places/Balisha/The%20Government%20of%20Balisha.md#the-collapse).
+
 This is not a euphemism and it is not sentiment. It is the entire legal architecture, and it is what makes
 the machinery Melina describes in B2 ch7 actually function — *old law, imperial law, from before the
 Rending: provisions for a throne that can't function; regency, interregnum, an incapacitated sovereign.*

@@ -4,7 +4,7 @@
 
 The Rending transformed more than geography—it fundamentally altered the social hierarchy of what had been the heart of the Balishan Empire. Ancient houses fell, new ones rose, and survivors adapted in ways that would have been unimaginable before the catastrophe. 
 
-The current political arrangement emerged not through design but through a series of compromises and failures. The Coterie's attempt to install a Lord Regent on the Ruby Throne nearly led to civil war when none could agree which cartel should provide the regent. Their solution—leaving the throne empty—created an uneasy balance that has defined Kaha'an's politics for twenty years.
+The current political arrangement emerged not through design but through a series of compromises and failures. Rosik Kemvimore's bid to be declared regent nearly led to civil war when Tania Larannas and Sa Ko Ren both refused him. Their solution—the Coterie, governing jointly with the throne left empty—created an uneasy balance that has defined Kaha'an's politics for twenty years.
 
 This compromise explains the surprising tolerance shown to the Restorationist. Without a viable imperial heir, their loyalty to House Valanar represents harmless nostalgia rather than political threat. The Coterie can afford magnanimity toward those who pose no actual danger to their rule.
 
@@ -141,9 +141,9 @@ Third most powerful cartel, controlling all metal production and weapon manufact
 **Political Alignment**: Restorationist (Theoretical Leadership)
 
 #### Historical Overview
-For seven centuries, House Valanar ruled the Balishan Empire and its predecessors. Their bloodline carried not just political authority but mystical significance—the famous color-changing eyes that served as proof against pretenders, and an unclear but undeniable connection to the ancient magics that built the empire.
+For a thousand years, House Valanar ruled the Balishan Empire and its predecessors. Their bloodline carried not just political authority but mystical significance—the famous color-changing eyes that served as proof against pretenders, and an unclear but undeniable connection to the ancient magics that built the empire.
 
-**Pre-Rending Status**: The imperial family, with Emperor Tiberan Valanar IV and Empress Lyra ruling from Kaha'an after the court's relocation from Vartonne two centuries prior.
+**Pre-Rending Status**: The imperial family, with Emperor Tiberan Valanar IV and Empress Lyra ruling from Kaha'an after the court's relocation from Vartonne five centuries prior.
 
 **The Rending's Impact**: Emperor and Empress killed while investigating the magical disturbance that caused the catastrophe. No known heirs survived, creating the succession crisis that led to cartel rule.
 
@@ -648,8 +648,8 @@ trade and a small operation: broking, and modest discounting for merchants who w
 a house can run with no capital and a name that reminds every counterparty of a default.
 
 **This is the reason no financier sits on the Coterie**, and it is a better reason than an oversight. The
-Coterie was assembled in the year the only question was who keeps the city alive until spring, by three
-people who held food, water and metal. In that year a money house is the most worthless institution in
+Coterie was assembled in the first few years after the Rending, when the only question was who keeps the city
+alive, by three people who held food, water and metal. In those years a money house is the most worthless institution in
 Kaha'an. The mechanism, and what replaced it, is in
 `Places/Kaha'an/Kaha'an_ The Desert Crossroads.md` — "Who clears the money, and why they hold no seat."
 

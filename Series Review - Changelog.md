@@ -12921,3 +12921,16 @@ Same day, at the author's request: the entry now tells the event as a full scene
 Added `Offstage/Bittek Duty.md` from the author's proposal, with the suggested scene written in full, close on the enforcer (*Wendel*, coined for this scene and added to `Names.md`). One constraint added to the proposal: the arrangement is known inside the cartel and not outside it, because Book 6 needs Tiberian, Kai and Melina's file not to know. Pointers added on `People/Bittek.md` and `People/Ronas Dermir.md`; README row; ruling in master list §6. `book6_outline.md` is unchanged.
 
 Same day, from the author's follow-up: added *How it started* to the entry, a second scene, close on Ronas, set before the arrangement existed. Ronas lowers the difficulty job by job until the job is one word; a minder works; a man caught dicing on watch gives him the idea. The author's closing thought is kept, with the dropped *-ing* that `People/Ronas Dermir.md` locks for him. The failures are all kept inside the cartel so that Book 6's outsiders still do not know. The original scene is now headed *Wendel's two weeks*. *Joss*, *Dask*, *Hob* and *Pell* added to `Names.md`; master list §6 extended.
+
+### 2026-12-22 - The Government of Balisha
+
+On the author's approval, created `Places/Balisha/The Government of Balisha.md`: the imperial government, its collapse, the Coterie and the restored monarchy. The new structural history is how the surviving Imperial Council passed its authority to the Coterie; see the master list §6 ruling of the same date.
+
+Eight source corrections, approved with it:
+- `houses_of_kahaan.md`: the court moved five centuries ago, not two; Valanar rule lasted a thousand years, not seven centuries; the Coterie formed in the first few years after the Rending, not within one; the regency bid was Rosik's own.
+- `Kaha'an_ The Desert Crossroads.md`: the same two date corrections; the courts still sit but are not independent, where the file had said there was no functioning legal system.
+- `Global Historical Timeline.md`: the 900 and 1020 BR entries no longer call Kaha'an a city-state or independent, because it was still the capital of Litrava.
+- `People/Ronas Dermir.md`: a surviving "a month" for the labor stoppage is now two months.
+- Book 2 ch7, prose and beat draft: "pre-imperial statute" is now "pre-Rending statute", matching Melina's *imperial law, from before the Rending*. Royal Road output regenerated.
+
+Pointers added to `Offstage/The Forming of the Coterie.md` and to the Rosik, Tania and Sa Ko sheets.

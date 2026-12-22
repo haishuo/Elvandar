@@ -1274,7 +1274,10 @@ Aurelia.md`; the full comparison and the ruling are `Alternate Universes/Tiberia
 Uratha is an academic oligarchy with an elected Scholar-King. Its Council of Provosts and Ilhamori are documented in
 [The Government of Uratha](Places/Uratha/The%20Government%20of%20Uratha.md).
 
-The national profile introduces the High Exam. The government document is the reference for
+Balisha is a hereditary, bureaucratic monarchy, documented from the empire to the restoration in
+[The Government of Balisha](Places/Balisha/The%20Government%20of%20Balisha.md). See the 2026-12-22 ruling below.
+
+Uratha's national profile introduces the High Exam. The government document is the reference for
 [the exam and *bakarn* status](Places/Uratha/The%20Government%20of%20Uratha.md#the-high-exam-and-bakarn-status), including the military-service exception during the Compact War.
 
 Uratha's customs for accepting office and seeking reelection, the Council's vote of no confidence,
@@ -3683,6 +3686,29 @@ part of why Melina's file is wrong, because from outside she sees twenty years o
 **How it started, same day:** there was a time before it. Ronas gave Bittek simpler and simpler jobs alone, every one
 failed, a minder sent out of frustration worked, and a minor offence showed him the punishment in it. He stumbled on the
 arrangement and did not design it. **The early failures were all inside the cartel**, so the constraint above holds.
+
+### The Government of Balisha, and how the Council became the Coterie — author's ruling, 2026-12-22
+
+Single source: [The Government of Balisha](Places/Balisha/The%20Government%20of%20Balisha.md). It covers the imperial government, its collapse, the Coterie and the
+restoration. The author approved five decisions:
+
+1. **The Imperial Council lent its authority away.** Four of nine councillors survived the Rending. They used the
+   plague-and-famine clause to commission Rosik (Agriculture) and Tania (Works), and later Sa Ko (arsenals and
+   foundries, no troops), as acting ministers with votes. Rosik's regency bid failed in that chamber. The Council's last
+   act, the **Order of Interregnum**, declared the Valanars missing and passed its collective powers to the three.
+   **Rosik had therefore already watched a lawful government become ceremonial before Book 2.**
+2. **Exceptional rulings need six votes of the nine established offices**; vacancies count against, and nobody votes on
+   their own elevation. Ordinary business is a majority of those present.
+3. **Incapacity needs the assent of an adult heir in the capital.** That gives Tiberian's *My mother* its legal force in
+   Book 8, and Melina's refusal the same.
+4. **Elara could lawfully overrule the Coterie throughout Book 2.** The acting ministers held over because she had
+   nobody to replace them with, and she accepted the voting procedure by using it.
+5. **The nine offices are dormant, not abolished.** The Coterie's commissions ended with it; its property did not.
+
+**Do not kill the surviving councillors off for convenience or write them as fools.** Their decisions were reasonable, and
+that is the point. The First Counselor is not the High Chancellor, and the advisory council does not legislate.
+
+**Still open:** the franchise implied by B3 ch1; both Warrens-chair questions (§2); which ministries Elara restores.
 
 ## 7. Open questions
 

@@ -104,6 +104,8 @@ These are the operations Tania maintains. The fiction is that the cartels rule "
 
 And meanwhile, in the Noble District, the Larannas estate blazes with light, "every window glowing like a promise or a threat." The entry hall features marble floors imported from quarries three hundred miles away. Tapestries depict "Larannas family victories in trade wars that had starved thousands." Fountains occupy every alcove. Reflecting pools shimmer beneath carefully placed lights. A decorative waterfall cascades down one wall for purely aesthetic effect. Noble children swim in multi-tiered fountain pools while elsewhere people die of thirst.
 
+Her public authority over water began lawfully, as an acting commission for the Ministry of Works from the surviving Imperial Council: [The Government of Balisha](../Places/Balisha/The%20Government%20of%20Balisha.md#the-collapse).
+
 This is what Tania has built. This is what she defends. Not because she is cruel — she doesn't seem to be — but because this is what keeps House Larannas standing.
 
 ---
