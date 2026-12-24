@@ -787,7 +787,7 @@ inside *Larannas* does not make every written **-anas, -annas,** or **-nas** end
 | **Issamil** | inherited charter-name carried from Kael to Kai |
 | **Hadris** | compact native-Balishan charter-name, **HAD-riss**, /ˈhad.ris/; historically opaque |
 | **Sa Ko Ren / House Ren** | foreign personal-name structure recognized whole inside Kaha'ani House law; not Balishan morphology |
-| **Dermir** | not a House name: CON *der* “take captive” + *mir* “one who rules,” **Slaver King**; Ronas's self-given title, used as a byname |
+| **Dermir** | not a House name: CON *der* “take captive” + *mir* “one who rules,” **Slaver King**; a mocking byname Ronas adopted as his own |
 | **Fen** | common trade-word exceptionally entered where a House name normally goes; never thereby made a hereditary family |
 | **Greystone** | reader-translation of a semantically transparent Balishan charter-name; native sound-form remains uncoined |
 

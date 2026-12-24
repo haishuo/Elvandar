@@ -127,7 +127,7 @@ inside the Book 1–3 span.
 nobles carry a house name and everyone else carries a single name and a byname when a scene needs one.
 `Languages/Languages of Elvandar.md` → **Who Gets a Second Name** is authoritative; read it before coining
 anybody. Two things it settles that get re-derived otherwise: ***Dermir* is not a surname** — it is the
-native word for *Slaver King*, a title Ronas gave himself — and ***Fen* is not a surname** — it is the word for herb-work, so *Master Fen* was
+native word for *Slaver King*, first an insult, which Ronas took as his own name — and ***Fen* is not a surname** — it is the word for herb-work, so *Master Fen* was
 always a job rather than a name. The rule is **Balishan**; Erulian, Gunastran, Urathan and bakarn customs
 differ, and *Ashwood* is a clan, not a house.
 

@@ -390,8 +390,8 @@ and *Greystone* is a reader-translation whose native transparent compound remain
 - *Len* “healer” and learned *sathen* “physician” overlap; neither is a rank above the other.
 - Practical-site *-um* distinguishes *lenum* “clinic” and *fenum* “apothecary workplace” from the people
   who practice there.
-- *Dermir* /ˈder.mir/ is a title, “Slaver King,” from *der* “take captive” + *mir* “one who rules.” It is Ronas's
-  byname and not a House name.
+- *Dermir* /ˈder.mir/ is a title, “Slaver King,” from *der* “take captive” + *mir* “one who rules.” It began
+  as an insult, which Ronas adopted as his byname. It is not a House name.
 - The protected forms **Xion, Elara, Valanar, Kemvimore, and Rosik** must survive the reconstruction.
 - Their inherited etymologies remain testable; protecting a form does not protect a speculative root.
 

@@ -1374,7 +1374,8 @@ house her father bought, and that is the rule illustrating itself rather than an
 had argued the point for Garrin a week earlier without noticing it was a rule. Three exceptions existed and
 all three are resolved: **Tam** and **Arlo** lost their surnames (four prose lines, all Book 1), **Bittek**
 lost his before a word of Book 6 was written, and **Ronas Dermir** keeps *Dermir* because it is not a
-surname: it is the native word for **Slaver King**, the title he gave himself. *(Author's ruling, 2026-12-23,
+surname: it is the native word for **Slaver King**, first said by others as an insult, because the Warrens has no monarchy,
+and adopted by Ronas as his own name. *(Author's ruling, 2026-12-23,
 replacing the first account, in which he had stolen a house name.)* He was only *Ronas* until he consolidated the
 gangs, and a successor could claim the title. That is available to Book 6 and has not been adopted.
 

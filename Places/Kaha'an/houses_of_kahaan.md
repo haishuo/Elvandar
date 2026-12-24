@@ -33,7 +33,7 @@ through different histories:
 | Neo-Halauri prestige dynasty | **Valanar** | Keep; a human authority-claim, not proof of elven descent |
 | Compact native charter-name | **Hadris** /ˈhad.ris/ | Established in place of former *Valorian*, which falsely crowded and echoed *Valanar* |
 | Foreign name recognized whole under Kaha'ani law | **Sa Ko Ren / House Ren** | Keep; do not segment as Balishan |
-| Title often mistaken for a House name | **Dermir** | “Slaver King”; Ronas's self-given title and byname. Not a *seldal* name |
+| Title often mistaken for a House name | **Dermir** | “Slaver King”; an insult Ronas adopted as his byname. Not a *seldal* name |
 | Reader-translated transparent charter-name | **Greystone, Umberlow, Ashworth, Blackmoor, Silverbrook, Thornwood, Whitmore, Fairwind, Ironwood** | English semantic translations; native sound-forms remain uncoined |
 | Plausible but still unanalysed support-canon forms | **Sedranne, Altamiris, Thessalar, Valoreth, Tolvane, Malthorn, Corvallen, Nerrick, Belgrand, Vorthak, Morthen** | Retain provisionally; none establishes new morphology |
 | Learned or cross-cultural form awaiting its regional language | **Meridian** | Preserve its Silaris dependency; derive or revise during the Silarian pass |

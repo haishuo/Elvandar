@@ -12943,3 +12943,5 @@ Author's ruling: *Dermir* is the native word for **Slaver King**, not a house na
 - **Chronology:** he was only *Ronas* until he consolidated the gangs after the Rending. His sheet had him carrying the name for thirty years.
 - **Kept:** it sounds like a house name, and the Coterie has never raised the point.
 - **Conformed:** `People/Ronas Dermir.md`, six language files, `houses_of_kahaan.md`, `Names.md`, `CLAUDE.md` and the master list. No chapter prose, beat draft or Royal Road file changed.
+
+**How he got it, same day.** Author's ruling: other people called him *Dermir* first, as an insult in the manner of *King of Thieves*, because the Warrens has no monarchy. Ronas was not embarrassed and took it as his name. This replaces the line that he declared the title himself. Conformed: Ronas's sheet (two places), `Offstage/The Forming of the Coterie.md`, four language files, `houses_of_kahaan.md`, `CLAUDE.md` and the master list. No prose changed.

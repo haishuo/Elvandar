@@ -91,7 +91,7 @@ controls.
 ## Four: Ronas Dermir takes a fourth seat
 
 Later, but inside the same twenty years. Ronas consolidated the independent slaver gangs of the Warrens
-into a single organisation, styled himself the Slaver King, and **demanded a seat.**
+into a single organisation, took the insult *Slaver King* as his name, and **demanded a seat.**
 
 The three refused. The Warrens were assumed ungovernable and therefore not worth seating, and there was no
 appetite for a fourth voice in a room that had been built specifically to contain three.

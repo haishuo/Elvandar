@@ -115,7 +115,7 @@ here may later resolve as INH, SUB, HIE, NEO, or MIX.
 | **Kael Issamil** | P1 | Balishan scholar with granted/family house name | Both halves UNK |
 | **Silvanno Larannas** | P1 | Balishan noble | Given name UNK; house INH / SUB / MIX |
 | **Tania Larannas** | P1 | Balishan noble of the same house | Given name UNK |
-| **Ronas Dermir** | P1 | Warrens commoner with a self-given title as byname | Given name UNK; CON *der* “take captive” + *mir* “one who rules” = *Dermir* /ˈder.mir/ “Slaver King.” Not a house or family |
+| **Ronas Dermir** | P1 | Warrens commoner with a mocking byname he adopted as his own | Given name UNK; CON *der* “take captive” + *mir* “one who rules” = *Dermir* /ˈder.mir/ “Slaver King.” Not a house or family |
 | **Mistress Janice** | P1 | Balishan commoner with honorific plus one name | CON *sar* /sar/ + *Janice* UNK; English *Mistress* supplies gender, not Balishan morphology |
 | **Mira Fen / Master Fen / Xion Fen** | P1 | Occupational byname, working alias, and exceptional official name-entry | *Mira* UNK; CON *fen* /fen/ “prepare plant remedies; herb-work” survives unchanged and zero-derives the practitioner “herb-worker/apothecary.” *Master Fen* is *sar Fen*. Mira and Xion are also *len* “healers”; *Fen* is not a house or family. |
 | **Tam** | P1 | Balishan commoner, one name | UNK |
