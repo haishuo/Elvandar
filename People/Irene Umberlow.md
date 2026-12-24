@@ -164,6 +164,11 @@ his money. **It costs her the best account she has ever had**, and she opens her
 
 **Open:** what becomes of the deposit, which is Uratha's treasury.
 
+## Afterward
+
+She buys the empty Kemvimore estate from Xion and makes it a hospital: [The Mira Fen Memorial
+Hospital](../Offstage/The%20Mira%20Fen%20Memorial%20Hospital.md).
+
 ---
 
 ## Relationships

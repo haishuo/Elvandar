@@ -1,0 +1,29 @@
+# Bittek's Magnificent Flourish
+
+> **NON-CANON.** Rejected character concept. Bittek has no signature maneuver. Canon is [his sheet](../People/Bittek.md).
+
+## What it was
+
+The Magnificent Flourish was Bittek's signature knife maneuver, a spectacularly useless piece of theatrical blade work that
+he considered the pinnacle of martial achievement. He almost certainly named it himself after practicing in front of a
+mirror.
+
+The intended payoff was his confrontation with Tiberian. Bittek would perform the Magnificent Flourish, and the thoroughly
+bewildered Tiger Prince would raise an eyebrow and ask what exactly that was supposed to accomplish.
+
+## Why it was cut
+
+1. **It was too funny.** Unlike his offstage antics, it demanded an onscreen payoff. Readers might begin looking forward to
+   Bittek's appearances, which would undermine his intended characterization.
+2. **It might have saved his life.** Tiberian is an experienced fighter and would recognize the maneuver at once as complete
+   nonsense. Seeing how thoroughly outmatched Bittek was, he might have held back. **Bittek is supposed to die in this
+   encounter**, and he dies because neither man knows what the other can do.
+
+## The grand irony
+
+Bittek would have been absolutely correct in claiming that he would have survived had the author permitted him to use the
+Magnificent Flourish, for entirely different reasons than he imagined.
+
+Within a week, naturally, he would have convinced himself that cutting the maneuver was his own idea.
+
+> "Look, mate, I understand the boy's gotta win. But we gotta make it believable, don't we?"

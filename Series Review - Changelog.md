@@ -12982,3 +12982,14 @@ No chapter prose, beat drafts or Royal Road output changed.
 **Titled, same day.** The author chose ***A Suitable Match***. The folder is now `Novella - A Suitable Match/`, and every reference outside this changelog points at it.
 
 **The dinner opens it, same day.** On the author's decision, `novella_outline.md` now begins with the family dinner as a prologue, so that Aurelia's winning is less obvious. The dinner moves before the garden, and Aurelia learns Irene's name in their first conversation. `Offstage/The Marriage of the Tiger Prince.md` reordered to match; its dinner scene gains two lines about *the Alric girl* and is otherwise unchanged. New guardrail: do not tip the ending.
+
+### 2026-12-24 - The hospital, the duchy, and Cut Content
+
+On the author's approval:
+
+- **New folder, `Cut Content/`**, non-canon, with a README and *Bittek's Magnificent Flourish*. Pointer on Bittek's sheet.
+- **New Offstage entries:** *The Mira Fen Memorial Hospital* and *The Restoration of House Kemvimore*, from the author's text. The third entry test in `Offstage/README.md`, `CLAUDE.md` and `AGENTS.md` widened to admit events that finish something the books left standing.
+- **Kemvimore was a duchy**, recorded in `houses_of_kahaan.md`. This closes the open item on its rank. The books' *Lord Kemvimore* stands.
+- *Oakholm* added to `Names.md`. Pointers added to the Xion, Irene and Melina Valanar sheets and the Book 7 outline. Layout lists in `CLAUDE.md` and `AGENTS.md` updated.
+
+No chapter prose, beat drafts or Royal Road output changed.

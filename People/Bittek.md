@@ -193,6 +193,8 @@ see through him before the fight, and never let him exploit a weakness he has no
 itself — one exchange, a routine counter Bittek runs onto because he has never learned that a counter can
 come — is in `book6_outline.md`, *Bittek at the taps*.
 
+*(He has no signature knife maneuver. One was designed and cut: `Cut Content/Bittek's Magnificent Flourish.md`.)*
+
 **6. He is not the lieutenant who killed Melina Kemvimore.** Ronas executed that man immediately in Book 2.
 The revenge frame it would import would wreck both this design and Book 6's Act IV.
 

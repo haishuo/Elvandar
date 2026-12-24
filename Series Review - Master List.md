@@ -1289,6 +1289,16 @@ Umberlow, a prologue and the one scene outside the two women's points of view, s
 
 **Open:** how much of Aurelia the reader sees in Melina's half of Book 8.
 
+**After the last book, and cut content — author's rulings, 2026-12-24.**
+
+- **Kemvimore was a duchy**, by grant of the throne. Rosik held it by marriage and could not revoke it, so the disinheritance in
+  Book 2 never had legal force over the title. **Nobody in the books knows or says so**, and Book 2 is not softened by it.
+- **Two new Offstage entries:** *The Mira Fen Memorial Hospital* and *The Restoration of House Kemvimore*. Offstage's third test
+  now also admits an event that **finishes something the books left standing**.
+- **`Cut Content/` is new and non-canon.** Rejected ideas with the reason for each. First entry: Bittek's Magnificent Flourish.
+- **Open:** the Book 7 outline says the portrait in Rosik's locked room *will never be looked at again*, and converting the
+  estate would open that room.
+
 **Successor governments (2026-11-07).** Each national profile will link to a separate government document.
 Uratha is an academic oligarchy with an elected Scholar-King. Its Council of Provosts and Ilhamori are documented in
 [The Government of Uratha](Places/Uratha/The%20Government%20of%20Uratha.md).
@@ -3216,8 +3226,7 @@ channels and never through House Umberlow's trade**; the outline and both sheets
 doc (the surviving operation and the cartel-aligned houses), Irene's sheet (*The Paper Lords*, her father, the
 promise), the Offstage *Wedding* paragraph, the Book 8 outline and Tiberian's sheet (the channels).
 
-**Open, not recorded:** whether Irene is an only child; Kemvimore's rank (no duchy is recorded and none was
-added). **The baron now probably needs a sheet of his own** under the 2026-08-14 ruling; his characterization
+**Open, not recorded:** whether Irene is an only child. *(Kemvimore's rank was settled 2026-12-24: a duchy.)* **The baron now probably needs a sheet of his own** under the 2026-08-14 ruling; his characterization
 currently lives in Irene's sheet and the house entry.
 
 ### Baron Umberlow stayed away from Rosik — author's ruling, 2026-11-21

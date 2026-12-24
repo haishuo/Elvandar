@@ -168,6 +168,7 @@ knowing it. If Wyle appears in Book 9, say the two aloud together before draftin
 | **Master Garrett Caldris** | Backs the Erulian claim |
 | **Lord Mallory** | Vartonnese command staff attached to the Compact, and the typical Vartonnese general: hidebound, a bad commander, and obsessed with doing everything the traditional way. That is the comedy, and it is most of what Vartonne sent. See *The Officer Class* in `Places/Vartonne/Vartonne_ Glory Faded.md` |
 | **House Greystone** | The Vessel Street clearing house. Head is the **Factor-Principal**, unnamed on purpose — coin it when a chapter needs him, likely Book 8 |
+| **Oakholm** | One of the Green Cities; later the seat of the restored House Kemvimore (`Offstage/The Restoration of House Kemvimore.md`). A translated name; the native form is uncoined |
 | **House Umberlow** | Baronial line of the Paper Lords. Its banking business failed after the Rending and the family survived in poverty |
 
 ## Supporting-canon names with no book assignment

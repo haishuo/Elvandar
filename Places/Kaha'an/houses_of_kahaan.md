@@ -54,6 +54,7 @@ contains the English words *grey, stone, ash,* or *wood*.
 ### House Kemvimore - "The Grain Lords"
 **Motto**: *"From Earth, Abundance"*  
 **Sigil**: Golden wheat sheaves on a field of brown  
+**Rank**: Duchy *(author's ruling, 2026-12-24)*  
 **Current Head**: Rosik Kemvimore  
 **Political Alignment**: Continuationist (Leadership)
 
@@ -70,6 +71,13 @@ House Kemvimore represents one of the empire's oldest and most essential dynasti
 - **Rosik Kemvimore**: The current patriarch, whose mysterious background and ruthless efficiency transformed the house from agricultural nobility to merchant princes
 - **Xion Kemvimore**: Heir apparent, whose idealistic nature contrasts sharply with his father's pragmatic brutality  
 - **Melina Kemvimore**: Elder daughter, politically sophisticated and more traditionally minded than her brother
+
+**Rank and address.** Kemvimore was a duchy, by grant of the throne, and Rosik held it only by marriage. The books call its
+men *Lord Kemvimore*, which is correct for a duke and for his heir. Do not retrofit *Duke* into finished prose.
+
+**Afterward.** The house stands empty after Book 2 and is restored generations later at Oakholm, through Melina Valanar's
+descendants: [The Restoration of House Kemvimore](../../Offstage/The%20Restoration%20of%20House%20Kemvimore.md). Its estate
+becomes [the Mira Fen Memorial Hospital](../../Offstage/The%20Mira%20Fen%20Memorial%20Hospital.md).
 
 #### Current Status
 The most powerful of the four cartels, with influence extending throughout Kaha'an's political and economic systems. Controls food distribution, maintains extensive intelligence networks, and commands respect through proven competence rather than inherited privilege.

@@ -119,7 +119,7 @@ Melina Valanar has known this her entire life. She's grown up with the weight of
 
 But she has thought about it. Of course she has. She knows the broad outline of who Melina Kemvimore was: a diplomat's mind, a mediator's instincts, someone who believed deals could always be made and was proved fatally wrong by a city that had stopped making deals. Her aunt walked into a gap between the world she understood and the world that existed. Melina Valanar, who has spent her life mapping gaps exactly so she doesn't fall into them, finds a certain grim kinship in this — and a certain resolve not to make the same mistake. Her aunt trusted that intelligence and good faith would be sufficient. Melina knows they aren't always. You also need to understand what the person across the table becomes when the rules stop applying.
 
-She is not her aunt. She knows this. Her father knows this. The name is a memorial, not a blueprint.
+She is not her aunt. She knows this. Her father knows this. The name is a memorial, not a blueprint. *(Generations later House Kemvimore itself is restored, through her descendants: `Offstage/The Restoration of House Kemvimore.md`.)*
 
 ---
 

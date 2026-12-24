@@ -16,8 +16,10 @@ Three tests. An entry needs all three, and the third is the one that decides it.
    relevant outline as an open question instead.
 2. **Not depicted anywhere.** If a book's prose or beat drafts stage it, it belongs to that book and this
    folder only points at it.
-3. **Something in the books depends on it being true.** This is the real filter. If nothing downstream
-   rests on it, it is worldbuilding trivia and does not need a home here.
+3. **Something in the books depends on it being true, or it finishes something the books left standing.** This is the
+   real filter. *(Second half added 2026-12-24, author's ruling, for events after the last book.)* A person, a promise or a
+   place the series leaves unresolved can be finished here. If it does neither, it is worldbuilding trivia and does not need a
+   home here.
 
 **One source, and everything else points at it.** The full account lives here. Character sheets carry only
 the consequence for that character; book outlines carry only what that book needs. Do not restate an
@@ -53,3 +55,5 @@ One file per story. Each stands alone; cross-references between them are links.
 - [The Western Border](The%20Western%20Border.md)
 - [The Two-Day Murderer](The%20Two-Day%20Murderer.md)
 - [Bittek Duty](Bittek%20Duty.md)
+- [The Mira Fen Memorial Hospital](The%20Mira%20Fen%20Memorial%20Hospital.md)
+- [The Restoration of House Kemvimore](The%20Restoration%20of%20House%20Kemvimore.md)
