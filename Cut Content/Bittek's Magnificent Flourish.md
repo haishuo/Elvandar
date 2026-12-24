@@ -13,6 +13,13 @@ bewildered Tiger Prince would raise an eyebrow and ask what exactly that was sup
 
 ## Why it was cut
 
+**It was cut because it was good.** This is a darling, killed as one. The Flourish is *extremely* in character, exactly the sort
+of thing Bittek would do, and the payoff is magnificent. **That is the problem.** It hands him the scene: Tiberian becomes the
+straight man, and Bittek gets the audience he has wanted all his life. In canon he dies in one exchange, with no time for a
+performance.
+
+Two things follow from that:
+
 1. **It was too funny.** Unlike his offstage antics, it demanded an onscreen payoff. Readers might begin looking forward to
    Bittek's appearances, which would undermine his intended characterization.
 2. **It might have saved his life.** Tiberian is an experienced fighter and would recognize the maneuver at once as complete

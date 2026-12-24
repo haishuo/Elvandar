@@ -5,7 +5,8 @@ Ideas that were tried for this series and taken out.
 **NON-CANON.** Nothing here happened in Elvandar. Never cite it, and never let a sheet, outline or chapter depend on it.
 
 **It is not an alternate universe.** `Alternate Universes/` holds complete versions of the world that could have worked. This
-folder holds single ideas that did not fit the one we have.
+folder holds single ideas that did not fit the one we have. **Not fitting is not the same as being bad.** Some were cut because they
+were good.
 
 **Every entry says what it was and why it went.** The reason is the part worth keeping: it usually records something true
 about a character, and it stops the same idea from being reinvented later. An entry can come back only on the author's

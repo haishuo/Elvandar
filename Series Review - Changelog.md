@@ -13001,3 +13001,7 @@ On the author's approval, *"The portrait in the locked room will never be looked
 ### 2026-12-24 - Lady Kemvimore's portrait hangs at Oakholm
 
 On the author's ruling, the portrait from Rosik's locked room is kept when the estate is converted and hangs at Oakholm among the restored house's ancestors. Recorded in both Offstage entries; the open item on the portrait is closed in the master list.
+
+### 2026-12-24 - The Flourish was cut because it was good
+
+On the author's reasoning, added the lead reason to `Cut Content/Bittek's Magnificent Flourish.md`: it is completely in character and the payoff is magnificent, and that is the problem, because it gives Bittek the scene. A line in the folder's README says that not fitting is not the same as being bad.
