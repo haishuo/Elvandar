@@ -13017,3 +13017,7 @@ On the author's design and ruling:
 - **Novella outline:** new beat 13, *The curtsy*, from Aurelia's point of view, after the betrothal and before Lucien's arrest. *Tea* becomes beat 14 and opens on Irene's practiced curtsy. Both exchanges are the author's lines. Celestine's last appearance moves from the ball to the curtsy, and the Great Hunt guardrail is renumbered to match.
 - **Celestine's sheet:** the friendship was not real on her side, though she was not pretending; a guardrail never to explain the curtsy.
 - **Aurelia's sheet:** the Celestine relationship rewritten. She believed in the friendship and understands the truth only years later.
+
+### 2026-12-24 - Three more entries in Cut Content
+
+On the author's approval, added *Bittek Begs*, *Venn's Hunger* and *Hedrin Vall*, from the original text in git and the recorded reasons for each cut. Indexed in the folder's README; pointer added in `Names.md`. Nothing canonical changed.

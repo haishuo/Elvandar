@@ -336,7 +336,8 @@ over because it carries a Restorationist alignment this character does not need.
 ***Hedrin Vall*** was a named Urathan antagonist in an early draft of B3 ch10 (*Bequest*, then titled *The Repository*), **cut on
 purpose**: Book 3 has no named Urathan villain, and the contingent is written as scholars doing
 scholarship. The political seed is *the scholars cannot stop themselves*, which Uratha-the-state
-weaponizes later — a named villain would convert that into ordinary malice and lose it.
+weaponizes later — a named villain would convert that into ordinary malice and lose it. Full account:
+[Cut Content](Cut%20Content/Hedrin%20Vall.md).
 ***Kaiden Voss*** is retired as well; see above.
 
 ## Names already spent, and how

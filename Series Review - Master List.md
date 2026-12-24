@@ -1298,7 +1298,8 @@ Umberlow, a prologue and the one scene outside the two women's points of view, s
   Book 2 never had legal force over the title. **Nobody in the books knows or says so**, and Book 2 is not softened by it.
 - **Two new Offstage entries:** *The Mira Fen Memorial Hospital* and *The Restoration of House Kemvimore*. Offstage's third test
   now also admits an event that **finishes something the books left standing**.
-- **`Cut Content/` is new and non-canon.** Rejected ideas with the reason for each. First entry: Bittek's Magnificent Flourish.
+- **`Cut Content/` is new and non-canon.** Rejected ideas with the reason for each. Entries: Bittek's Magnificent
+  Flourish, Bittek Begs, Venn's Hunger, Hedrin Vall.
 - **The locked room is opened when the estate is converted.** The Book 7 outline and Rosik's sheet now say that *Rosik* will
   never look at the portrait again, not that nobody will. **Xion keeps the portrait**, and it hangs in the end at Oakholm, seat of the restored house.
 
