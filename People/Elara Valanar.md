@@ -283,7 +283,7 @@ She couldn't have predicted it. Neither could Xion. They made a sound decision t
 not lift a hand for Draskin**, the man whose government's "hospitality" she has just come home from. When
 Uratha's civil war breaks out, Balisha is seen in Book 9 only from outside, as a foreign power's choice.
 
-**When he is found hiding in her own city**, through Irene's ledger, **she and Xion extradite him to Uratha by
+**When he is found hiding in her own city**, through a story Aurelia repeats at dinner, **she and Xion extradite him to Uratha by
 proper procedure**, and a Sapphire court tries him and sentences him to death. She does not try him herself.
 
 **That restraint costs her, and the page must charge her for it.** She has every claim: he imprisoned her and

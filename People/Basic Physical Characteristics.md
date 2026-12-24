@@ -90,6 +90,7 @@ if image perspective, posture, hair, or footwear creates an apparent discrepancy
 | **Melina Valanar** | Sixteen throughout Book 5 **A/T** | **5′8″ / 173 cm at sixteen** **A** | Slender, composed adolescent; not a front-line fighter's build **A/S** | Dark, worn in the loose practical braid of the 2026-09-26 facial anchor **A** | Royal blue at rest; the Kaleidoscope cycles prismatic colours during complex cognition **A/S** | Natural complexion of the approved 2026-09-26 parent-based facial anchor **A** | Facial structure favors Xion — longer/narrower face, observant eyes, nose and mouth — with Elara's royal composure and colouring **A** |
 | **Kai Issamil** | Tiberian's generation **S** | Unset **U** | Unset; the *Iron Boar* epithet may suggest stockier than Kael, but the text does not establish it **S/U** | Unset **U** | Unset **U** | Unset **U** | Practical, unobtrusive presentation inherited from Kael is suggested, not physically fixed **S/U** |
 | **Irene Umberlow** | About eighteen at the courtship, between Books 7 and 8; exact age open **A/U** | Unset **U** | Unset **U** | Dark **A** | Dark **A** | Olive **A** | Beautiful. Image direction: the daughter of a Renaissance Venetian banking family. One good blue dress through the courtship **A** |
+| **Aurelia Alric** | About eighteen between Books 7 and 8; exact age open **A/U** | Unset **U** | Unset **U** | Very pale platinum blonde **A** | Grey-green **A** | Unset **U** | Delicate features; often wears lavender **A** |
 
 ## Source anchors
 
@@ -120,6 +121,8 @@ The tables are concise by design. These are the principal textual anchors behind
   the author's 2026-08-22 approved visual rulings.
 - **Irene Umberlow:** `People/Irene Umberlow.md` and `Offstage/The Marriage of the Tiger Prince.md`. Hair,
   eyes, complexion and the Venetian image direction are the author's 2026-11-21 ruling. No art exists yet.
+- **Aurelia Alric:** `People/Aurelia Alric.md`. Developed as alternate-universe material and made canon on 2026-12-24.
+  Images are in `Character Art/Alternate Universes/Tiberian and Aurelia/`.
 - **Bittek:** `People/Bittek.md` and `Book 6 - Necessary Measures/book6_outline.md` establish the cowardice,
   counterfeit fighting-man identity, conspicuous knife, borrowed reputation, and inability to enter a fair
   contest. Age range, comparative height, build, colouring, facial structure, total absence of scars, padded

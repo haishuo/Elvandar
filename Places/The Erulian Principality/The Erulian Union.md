@@ -93,9 +93,9 @@ the relationship needs the Alliance. It is two governments that do a great deal 
 have every reason to keep it going.
 
 **What depends on it.** In Book 8 the Crown pays for the rescue, and the money has to move without Uratha
-seeing it (`Book 8 - Shattered Mirror/book8_outline.md`, *The Ledger*). The Union borders Uratha, and a
+seeing it (`Book 8 - Shattered Mirror/book8_outline.md`, *The Money*). The Union borders Uratha, and a
 long, friendly, well-regulated trade makes Balishan money and cargo in Port Valen unremarkable. That is
-the kind of cover Irene, Melina and Nessa can use. How exactly they use it is not yet set.
+the kind of cover Nessa and Melina can use. How exactly they use it is not yet set.
 
 ### With the rump: less than geography would predict
 

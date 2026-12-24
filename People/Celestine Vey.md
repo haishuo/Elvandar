@@ -38,6 +38,11 @@ have meant his death, and she does not. By the time she knows better, he is in p
 will not let her see him. The conventions she can usually turn
 to her advantage give her very little room to act when her own family is the one drawing away.
 
+**She loses the prince to the friend standing next to her.** *(Author's ruling, 2026-12-24.)* At a ball before Lucien's arrest,
+Tiberian walks past her to Aurelia. She had mistaken Aurelia's lack of assertiveness for a lack of significance. She is
+composed outside and furious within. She was prepared to accept boredom as the price of the crown, and she would probably
+have been the most accomplished wife of the three.
+
 See [The Marriage of the Tiger Prince](../Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md) for the
 courtship, Lucien's arrest and the blue dress.
 

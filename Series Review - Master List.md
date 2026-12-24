@@ -25,7 +25,7 @@ them before it is proposed against the prose.
 | **Craft — Book 2** | 0 | — |
 | **Book 3 — in draft** | 1 | Places-vs-map audit unfinished |
 | **Book 6 — in draft** | 0 | — |
-| **Open questions** | 4 | Uratha after Book 8; Urath IV's academy; the twins' long conversation; Book 9's contents (the war, Belus's fate) |
+| **Open questions** | 3 | Uratha after Book 8; Urath IV's academy; Book 9's contents (the war, Belus's fate) |
 
 **Nothing outstanding in either finished book.** Every item ever filed against Books 1 and 2 is closed,
 withdrawn, or applied. Book 3 is live work rather than review findings — see [§3](#3-outstanding-work).
@@ -1265,12 +1265,25 @@ line is **live chess imagery applied to a person**, not chess etymology.
 
 ## 6. Settled rulings
 
-**Tiberian's wife is Irene Umberlow — author's ruling, 2026-12-06.** Weighed against Aurelia Alric from
-2026-12-04 and decided for Irene **by a hair**. The deciding loss was Book 9: Draskin caught in Kaha'an by his own
-choice of the soundest small house, which is the Crown Prince's wife's, against the Orb Weaver catching him by
-attrition. The Aurelia version is kept as a valid alternate universe in `Alternate Universes/Tiberian and
-Aurelia.md`; the full comparison and the ruling are `Alternate Universes/Tiberian's Wife - Decision.md` §10.
-**Do not reopen it unasked, and do not reconcile the AU with canon.** Nothing in canon changed.
+**Tiberian's wife is Aurelia Alric, and Irene Umberlow is her closest friend — author's ruling, 2026-12-24.** Reverses the
+2026-12-06 ruling for Irene.
+
+- **Why.** With Irene as his wife, everyone around the Valanars is extraordinary, and the implication is that only the
+  extraordinary are suitable. **He is looking for a wife, not interviewing candidates.** Aurelia is ordinary and that is right.
+  **Never make her secretly exceptional, and never hand her a plot job to justify her.**
+- **Both women stay.** Tiberian courts Irene with Aurelia's help; both fall in love with him; Irene refuses to win by default,
+  loses, and stays Aurelia's friend. He is dense and not deceitful. The story is a **companion novella**, two points of
+  view, between Books 7 and 8: `Novella - Irene and Aurelia/novella_outline.md`. **Books 8 and 9 never depend on it.**
+- **Book 8.** Irene is not in it. *The Ledger* is gone: Nessa handles the money, nobody discovers the Orb Weaver, and
+  **Tiberian never learns of it.** Aurelia is at the send-off as his wife.
+- **Book 9.** Draskin still banks with House Umberlow. Irene mentions the deposit over tea, Aurelia repeats it at dinner, and
+  Tiberian puts down his fork.
+- **Nessa tells Tiberian** about Aurelia's laugh at the blue dress, and later about the time Aurelia didn't laugh.
+- **Rejected:** the Great Hunt in the novella; Aurelia visiting Celestine after the executions; Irene sending Celestine the dress.
+- **Archive.** The marriage to Irene is kept whole in `Alternate Universes/Tiberian and Irene.md`. Reasons in `Alternate
+  Universes/Tiberian's Wife - Decision.md` §11.
+
+**Open:** the novella's title; how much of Aurelia the reader sees in Melina's half of Book 8.
 
 **Successor governments (2026-11-07).** Each national profile will link to a separate government document.
 Uratha is an academic oligarchy with an elected Scholar-King. Its Council of Provosts and Ilhamori are documented in
@@ -3081,6 +3094,9 @@ survive as a costume. The son is **unnamed**; coin him from `Names.md` if a page
 
 ### The courtship reordered, and Irene tells Tiberian — author's ruling, 2026-11-21
 
+> **Partly superseded 2026-12-24** (*Tiberian's wife is Aurelia Alric*, above). The balls, the harbor, the dinner and Irene's
+> appearance stand. The dance with Irene, the wedding vow and the Orb Weaver disclosure do not.
+
 **The courtship, in order** (`Offstage/The Marriage of the Tiger Prince.md`). His parents want him married
 for love and use the balls because nothing better exists. **Tiberian goes willingly and hopefully**, and a
 dozen balls wear him down: the women are not the problem, the format is, because every one of them is
@@ -3113,6 +3129,8 @@ phrase); the Irene, Tiberian, Melina and Nessa sheets; *Basic Physical Character
 
 ### Melina tells Tiberian herself — author's ruling, 2026-12-24
 
+> **Superseded the same day** (*Tiberian's wife is Aurelia Alric*, above). Nobody tells him; he never learns.
+
 **Irene still forces it; Melina does the telling** (`book8_outline.md`, *The Ledger*). The old version skipped a step:
 *if you won't tell him, I will* offers Melina a choice, and she never made it. Now she asks Irene for time, until
 their parents are home; Irene refuses even one night; and Melina goes to Tiberian the same day. She would not have
@@ -3122,6 +3140,9 @@ Hunt.md` says nobody ever learns that, and it stands; she knows she is leaving s
 Irene Melina.** The author's dialogue is unchanged, but Melina is now the one leaving when he says *please find them*.
 
 ### Tiberian puts it off, and *Melly* — author's ruling, 2026-11-21
+
+> **Superseded 2026-12-24 except for the name.** *Melly* stands, and its Book 8 use is in *The Rescue*. The deferral scene and the
+> long conversation it promised are gone.
 
 *(Staging revised 2026-12-24: she comes to him.)* **After Melina tells him, Tiberian defers the reckoning** (`book8_outline.md`, *The
 Ledger*). A long silence; then he sets the priority himself: a million questions, but their parents are
@@ -3151,7 +3172,7 @@ reader first sees past Melina's composure, and one remark, not analysis, that Si
 before it can be seized, the way a minor house sells its silver. **Household, not council**: not in the family
 debate, no scene with Tiberian.
 
-***Melly* is seeded three times:** Nessa in that private scene (the first time the reader hears it);
+*(2026-12-24: Book 8's use is now* The Rescue*, not* please find them*.)* ***Melly* is seeded three times:** Nessa in that private scene (the first time the reader hears it);
 Tiberian answering Melina in the Silaris debate; and Tiberian in Book 6's working-late confrontation, which
 Book 8's *please find them* echoes. **Not Book 7**: a third earnest use from him before Book 8 would make it
 louder, not different.
@@ -3212,7 +3233,7 @@ growing, he may need a sheet of his own.
 
 **The grain trade grew into a warm relationship.** By Book 7 Kaha'an and the Erulian Union are on good
 terms, through bilateral agreements or simply good diplomatic standing. **The Union is still not in the
-Tripartite Alliance.** In Book 8 this is cover that Irene, Melina and Nessa can use for moving the Crown's
+Tripartite Alliance.** In Book 8 this is cover that Nessa and Melina can use for moving the Crown's
 rescue money without Uratha seeing it. Recorded in `The Erulian Union.md`, *By Book 7: a friend, not an ally*.
 
 **Open:** whether the relationship rests on formal agreements; whether anyone in the Union government
@@ -3247,6 +3268,10 @@ words in eleven entries. Every reference across the repository points at the ent
 changelog keeps its old references as history. `CLAUDE.md` and `AGENTS.md` record the new path.
 
 ### The Marriage of the Tiger Prince — author's design, 2026-11-19
+
+> **Largely superseded 2026-12-24** (*Tiberian's wife is Aurelia Alric*, above). Still standing: the blue dress's origin, the Vey
+> siblings, Nessa's history, Irene's stack and house, and the Offstage move. **The betrothal still precedes Lucien's arrest**,
+> now because of the ball where Tiberian passes Celestine over. Irene never sends the dress and has no Book 8 role.
 
 **Moved into Offstage and Irene enters Book 8 as a major character — author's ruling 2026-11-19.**
 The account now lives in `Offstage/The Marriage of the Tiger Prince.md`; the standalone root file is
@@ -3483,6 +3508,9 @@ ending is still open** beyond that: whether and how he is taken, Belus's fate an
 
 ### Book 9's ending: the ledger in Kaha'an — author's design, 2026-11-21
 
+> **The finding of Draskin was revised 2026-12-24**: tea with Aurelia, then dinner, and the scene is Aurelia's. His flight, the
+> bank and the extradition stand.
+
 **Draskin's side loses the war.** He flees incognito with Ivory's liquidated treasury, to **Kaha'an**, deposits
 his coin at a small house that turns out to be **House Umberlow**, and does not know it is Irene's. **She is not
 at the counter**: a clerk takes the deposit and records everything, his lodging included. **Irene finds him in
@@ -3546,7 +3574,7 @@ day, are why none of this can be shortcut.
 
 **Carried into the sheets and place files the same day:** `People/Corran Wyle.md` (new); the relay's reach in
 `Places/Kaha'an/Hauren_ The Lost City of Gears.md` (*Where it reaches, and where it stops*) and Uratha's unfinished
-network in `Places/Uratha/The Physical Geography of Uratha.md`; Irene (she stays for the money), Kess (*Book 8: Uratha*),
+network in `Places/Uratha/The Physical Geography of Uratha.md`; Irene (she stayed for the money; superseded 2026-12-24), Kess (*Book 8: Uratha*),
 Tiberian (the governance scene, the rescue force), Draskin (*Book 8: The Patches*). The Story Timeline's Book 8 intervals followed the same day. **Nothing from the review is still owed.** *(The open item on which royal house Tiberian withdrew to was closed the same day: the author struck the cover entirely.)*
 
 ### The Tripartite Alliance binds states, not office-holders — author's ruling, 2026-12-04
@@ -3752,7 +3780,7 @@ Wastes as a short ride from the city.** The imperial party died on the road towa
 
 **Uratha after Book 8.** The crisis is settled through the failed removal vote, the Ilhamori approach to Belus, Draskin's proposed unanimity amendment, Belus's failed strike on the Ivory Tower and Draskin's declaration that he is in rebellion ([Book 9](Book%209%20-%20Fair%20Game/book9_outline.md)). What follows remains open: whether Belus escapes, how the four other Towers answer, what Balisha does, and how it ends.
 
-**Book 9's contents.** Book 9 (*Fair Game*) is adopted, and the series outline and Book 8 outline now describe nine books (2026-11-21). Still open: strict single POV or a secondary thread; where the twins' long conversation is paid; how it ends. The rest is in `Book 9 - Fair Game/book9_outline.md`, *Open*.
+**Book 9's contents.** Book 9 (*Fair Game*) is adopted, and the series outline and Book 8 outline now describe nine books (2026-11-21). Still open: strict single POV or a secondary thread; how it ends. The rest is in `Book 9 - Fair Game/book9_outline.md`, *Open*.
 
 **One language-history foundation is open:** the founding date and local population of Urath IV's academy.
 Urathan's genealogy, Balishan's deeper Halauric ancestry, Vartonne's settlement history, Valan I Valanar's
@@ -3761,7 +3789,7 @@ The open foundation is described in
 `Languages/Urathan.md` and `Languages/Ethnolinguistic History.md`; it is a design question rather than an
 error in prose.
 
-**The twins' long conversation after Book 8.** Tiberian promises it in *The Ledger* (`book8_outline.md`); what he decides about the Orb Weaver and about Melina's omission is unset, and where it is paid (Part 3's close or `Offstage/`) is unset. It must be paid somewhere.
+**The twins' long conversation after Book 8 is closed, 2026-12-24:** the scene that promised it was cut.
 
 **Previously open items remain closed.** The three items opened on 2026-08-02 were all ruled on the same day
 and are recorded in the changelog: the birthdays are pinned (`Story Timeline.md`), the Mistress's relation

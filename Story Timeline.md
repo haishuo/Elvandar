@@ -236,7 +236,7 @@ From the outlines; placeholders, not locked:
 
 - **Book 4 (Harkim's War):** the Compact War (~6 months), following the Book 3 alliance.
 - **Between Book 4 and Book 5:** reparations and refused austerity grind on for over a decade. The Erulian army walks away, unpaid, **~4–5 years before Book 5**, and the **Erulian Union secedes within a year**, so it is ~3–4 years old when Book 5 opens *(author's ruling, 2026-11-02; `Places/The Erulian Principality/The Erulian Union.md`)*.
-- **Books 5–8 (next generation):** **compressed generational jump** — Tiberian and Melina Valanar are **16** in Book 5, roughly **18 years after Book 1** (~1062 BR). Book 5 spans several months; Book 6 follows without a substantial gap and spans approximately eighteen months; Book 7 follows promptly with the twins about 18. Kess Ashwood is also approximately eighteen when Tiberian frees her near the end of Book 6, making her their contemporary. Tiberian marries Irene Umberlow between Books 7 and 8. [The Marriage of the Tiger Prince](Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md). Book 8 adds only the interval its story requires.
+- **Books 5–8 (next generation):** **compressed generational jump** — Tiberian and Melina Valanar are **16** in Book 5, roughly **18 years after Book 1** (~1062 BR). Book 5 spans several months; Book 6 follows without a substantial gap and spans approximately eighteen months; Book 7 follows promptly with the twins about 18. Kess Ashwood is also approximately eighteen when Tiberian frees her near the end of Book 6, making her their contemporary. Tiberian marries Aurelia Alric between Books 7 and 8. [The Marriage of the Tiger Prince](Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md). The [companion novella](Novella%20-%20Irene%20and%20Aurelia/novella_outline.md) falls in the same interval, whose length canon does not fix; its betrothal precedes Lucien Vey's arrest and the wedding follows the executions. Book 8 adds only the interval its story requires.
 
 - **Book 8 (*Shattered Mirror*) — the crisis outside the Ivory Tower** *(author's rulings, 2026-12-04; events in
   `Book 8 - Shattered Mirror/book8_outline.md`)*. Approximate, counted from **day A**, the night Elara finds the
@@ -249,14 +249,14 @@ From the outlines; placeholders, not locked:
   | A | Discovery, the lock, the arrest; **that night the transfer to the Onyx Tower**, underground. The Ilhamori deployment changes. |
   | A+2 → A+5 | The escort's captain asks to see her and is the first to be lied to; Draskin improvises. Dispatches sent before A are still arriving in Kaha'an. |
   | ~A+7 | The captain's report reaches Kaha'an (**two or three days** by rider to Balisha's relay head, instant from there). Week 1 is not alarming at home. |
-  | A+7 → A+14 | Week 2: unusual. Tiberian asks through Ambassador Wyle; the extension comes back *at the Empress's request*. Irene's question about the return arrangements. Departure was due ~A+12. |
+  | A+7 → A+14 | Week 2: unusual. Tiberian asks through Ambassador Wyle; the extension comes back *at the Empress's request*. The return arrangements were never changed. Departure was due ~A+12. |
   | ~A+14 | Kaha'an asks for a word in her own hand and gets reported speech. |
   | ~A+20 | Melina's pivot; Tiberian's march impulse, braked; the Orb Weaver turns east. |
   | ~A+26 | The date they were due home passes. |
   | ~A+35 | The ambassador's *three weeks* exchange with Melina (counting from ~A+14). |
   | weeks 1 → 7 | The uninvolved Towers' questions: administrative from the first week, political as the answers fail to agree. Foreign inquiry from about week 4. |
   | ~A+50 → A+60 | **The closure**, when the patching runs out. |
-  | ~A+45 → A+60 | The Ledger: the closure raises the price of information inside Uratha, and the payments grow large enough for Irene to see. |
+  | ~A+45 → A+60 | The Money: the closure raises the price of information inside Uratha, and Nessa learns to pay it. |
   | ~A+55 → A+75 | Harkim makes contact. |
   | thereafter | Melina knows her parents are probably alive and on a floor of the Onyx Tower, not what Ivory is hiding; the rescue is planned and paid for; Melina is deputed to hold the chair and months of planning narrow the target to a floor; then Tiberian rides hard for the border, unannounced, and the strike takes days, because twenty armed foreigners cannot stay secret once they arrive. |
 

@@ -380,6 +380,7 @@ Magic/               metaphysics, incl. the authoritative The Rending.md
 Languages/           linguistic history, naming systems, grammars, scripts, and lexicons
 Templates/           document patterns
 Tools/               royalroad_export.py — regenerates every Royal Road/ folder
+Novella - Irene and Aurelia/  companion novella between Books 7 and 8 (working title); outline only
 Offstage/            canon that never got a scene, one file per story — see below
 Names.md                     the cast register — every named person, Books 1-9; check before coining
 Story Timeline.md            in-series chronology (authoritative on timing)

@@ -137,10 +137,10 @@ day. Neither has ever said so to the other on the page.
 
 | Name | Who |
 |---|---|
-| **[Irene Umberlow](People/Irene%20Umberlow.md)** | Daughter of the old Baron Umberlow, working to restore the house; marries Tiberian Valanar |
+| **[Irene Umberlow](People/Irene%20Umberlow.md)** | Daughter of the old Baron Umberlow, working to restore the house. Courted by Tiberian Valanar; closest friend of Aurelia |
 | **[Celestine Vey](People/Celestine%20Vey.md)** | A marquis's daughter who seeks to marry Tiberian; Lucien's elder sister |
 | **[Lucien Vey](People/Lucien%20Vey.md)** | Principal financier of the Children of the Great Hunt; executed for high treason |
-| **[Aurelia Alric](People/Aurelia%20Alric.md)** | Young woman of Count Alric's house, whose family presses for a match with Tiberian |
+| **[Aurelia Alric](People/Aurelia%20Alric.md)** | Only daughter of Count Alric; **marries Tiberian Valanar** and becomes Crown Princess |
 
 See [The Marriage of the Tiger Prince](Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md).
 

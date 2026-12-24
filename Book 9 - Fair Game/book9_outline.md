@@ -326,9 +326,9 @@ sees the logic. **Balisha does not invade.** It must never be staged in this boo
 
 ---
 
-## THE ENDING: THE LEDGER IN KAHA'AN
+## THE ENDING: TEA IN KAHA'AN
 
-*(Author's design, 2026-11-21.)* **The middle of the book, the war itself, is not yet worked out. Draskin's side
+*(Author's design, 2026-11-21; the finding of Draskin revised 2026-12-24.)* **The middle of the book, the war itself, is not yet worked out. Draskin's side
 loses it**, and afterward Uratha has a government Balisha recognises and courts it trusts.
 
 ### He flees
@@ -353,37 +353,42 @@ strongbox**, somewhere you deposit money, not a house that reads it. He reckons 
 among them, would be too discerning and ask too many questions, and that a smaller house would be eager for
 his business. He chooses one. **Over the door it says Umberlow.**
 
-**He does not know whose house it is, and nobody in his position would.** *(Author's ruling, 2026-11-21.)*
-The gap is two steps and he would need both. **First, that House Umberlow has an heir at all.** A Scholar-King
-may know the name by reputation (the Paper Lords, a respected banking house, *good to see they've revived*),
-but knowing a house is not knowing its family; for all he knows it has four sons and is expanding into
-carpentry. **Second, that the heir is the Crown Prince's wife.** In Uratha the marriage was news only as *the
-prince found a pretty young wife, and by all accounts she's quite nice*, and even a name would not help: *Irene*
-is not rare, and this series has never kept names unique (Melina Valanar is named for Melina Kemvimore).
-**And he cannot ask.** A fugitive does not go round Kaha'an enquiring who owns the money house he is about to
-use, because questions are what get a stranger noticed. The one way he could have found out is closed to him by
-the reason he is there.
+**He does not know whose house it is, and nobody in his position would.** *(Author's ruling, 2026-11-21; revised
+2026-12-24.)* A Scholar-King may know the name by reputation (the Paper Lords, a respected banking house, *good to see
+they've revived*), but knowing a house is not knowing its family; for all he knows it has four sons and is expanding into
+carpentry. **What he would have to know is that the heir has tea with the Crown Princess**, and that is not a thing anyone
+could tell him. **And he cannot ask.** A fugitive does not go round Kaha'an enquiring about the money house he is about to
+use, because questions are what get a stranger noticed.
 
-**Irene is not there.** She is the Crown Prince's wife and is rebuilding a house; she has clerks, and she is
+**Irene Umberlow is not there.** She runs the house and has clerks, and she is
 not at the counter. **A clerk takes the deposit** and asks him nothing, which is exactly the welcome Draskin
 chose a small house for. **He takes *no questions* to mean *no knowledge*.** A Kaha'an money house does not
 ask, because it writes everything down: the coin, its stamps, the name he gives, and **where he is staying,
 which the house records.** It is the fair-game assumption one last time: he reads someone else's institution
 by his own country's rules.
 
-### She reads the ledger
+### Tea, and then dinner
 
-**Irene meets him in her books, never in person.** She reads accounts, and in a small house the newest and
-largest is the first she reads. **A fortune in zhenel coin from a foreign gentleman, the same week Uratha's
-treasury goes missing**, stops her. She could not have known his face anyway; she was a small child at most when
-he came to Kaha'an in Book 3, and she was not at the rescue in Book 8. **Book 8 was her sister-in-law at the door
-with a ledger; this is her own desk and her own ledger, and he never knows.** The ledger gives his lodging, so
-the finding needs nobody else. **She tells Tiberian at once**, as her vow and her guardrail 7 require; there is
-no conflict in it, and Book 8's argument does not re-run.
+*(Author's design, 2026-12-24.)* **Nobody is trying to catch anyone.**
+
+**At the palace Aurelia is having tea with a friend.** The friend owns a small bank, and she is very pleased with herself:
+a foreign gentleman has just brought her the largest deposit she has ever taken, in zhenel, in chests. She gives no name.
+**She does not know what she has.** A rich Urathan getting his money out of a civil war is no great wonder.
+
+**Aurelia repeats it at dinner**, because it is a good story and it is about her friend. She does not know what she is
+saying either. **Tiberian puts down his fork.** He is the one at the table who knows that the Ivory Tower's treasury is gone
+and that Draskin went with it.
+
+**The rest is quick.** He asks Irene, and she opens her ledger. The clerk wrote down where the gentleman is staying. It costs
+her the best account she has ever had. **She never meets him, and he never learns how he was found.**
 
 **Merchant against Merchant.** Draskin's primary is Merchant and so is Irene's. The man who dies of a bad trade
 makes his last bad trade with a better trader: **his final mispricing is choosing which house to trust with his
-money.**
+money.** He was right that the house would ask no questions. He had not allowed for its owner having a friend.
+
+**The scene must work cold.** A reader who has never opened the companion novella needs only to know Aurelia, from Book 8.
+Irene is introduced at the tea table as a friend who owns a bank, **and *Umberlow* over the door is explained there.** A
+reader of the novella sees the name over the door and knows that he is finished. Neither version is pointed at.
 
 ### Procedure, honestly followed
 
@@ -403,11 +408,11 @@ trial before a Sapphire court and is sentenced to death (*What the war costs Dra
 
 **The move to Kaha'an is argued, not assumed.** Book 9 is told from Belus on Book 4's model, and Belus cannot
 see Kaha'an. CLAUDE.md permits moving the camera for a reason one would write down, and names *we are ending the
-entire book here and this is a cinematic pull-away*. This is that argument. **The scene is Irene's**: a woman
-reading accounts, stopping on one line, and going to find her husband. Not Draskin's, who has no interior in
-this book (his guardrail 6). The reader already knows what *Umberlow* means.
+entire book here and this is a cinematic pull-away*. This is that argument. **The scene is
+Aurelia's**, because she is the only one in both rooms: a woman hearing a good story and telling it again. Not Draskin's,
+who has no interior in this book (his guardrail 6).
 
-**It must not take the war's ending from Belus.** The war ends on his side of the book. The ledger is what
+**It must not take the war's ending from Belus.** The war ends on his side of the book. The tea is what
 follows it, and it is short. Played straight, for inevitability, never with a wink, because thousands are dead.
 
 **Then the book returns to Belus, and the last scene is his own judgment.** *(Author's ruling, 2026-12-04.)*
@@ -501,12 +506,11 @@ life, and the nod means it.
 
 - **Book 4's people.** Harkim and his network, Perrin Halmore, and above all **Neth**, the Ilhamori enforcer
   who turned. A war against the Ilhamori has obvious uses for someone who knows them from inside.
-- **The Orb Weaver, from outside.** In this book it is no longer a secret from Tiberian. From Belus's side it
+- **The Orb Weaver, from outside.** It is still a secret from Tiberian. From Belus's side it
   is a broker he buys information from and cannot identify, with the reader knowing exactly who it is. **Placed
   once**: it carries *The Letter* (above). Any further use is still open.
-- **Irene's channels.** Uratha has no banking houses of international reach, and a civil war there is in part
-  a war about how money moves. Money could reach Belus by routes he never sees. (Her part in the ending is
-  placed: *The Ending*, above.)
+- **Nessa's channels.** Uratha has no banking houses of international reach, and a civil war there is in part
+  a war about how money moves. Money could reach Belus by routes he never sees.
 - **His province.** As a Provost, Belus governs a province in all but name. If the war spreads beyond his Tower,
   it is his base.
 - **Draskin's later letters.** *Proposed, not ruled.* His first letter is exact. If a later one comes after the
@@ -528,9 +532,7 @@ life, and the nod means it.
 - **What Balisha does** is settled: it does not invade, and it holds a hard border with an open hand (*The
   Letter*; [The Western Border](../Offstage/The%20Western%20Border.md)). The Alliance's terms are checked: they permit all of it.
 - **Strict single POV or a secondary thread.** Book 4's strictness is the leaning; a Melina thread would bring
-  back the Orb Weaver and Irene from inside, at the cost of what makes the book distinctive.
-- **The twins' long conversation** (`book8_outline.md`, *The Ledger*): paid here, in Book 8's close, or in
-  `Offstage/`. A strict Belus POV cannot show it.
+  back the Orb Weaver from inside, at the cost of what makes the book distinctive.
 - **Belus's stack** is proposed on his sheet, not ruled; his physical presence and voice are unset.
 - **How the war itself is won.** What happens to Belus, and the last beat, are settled: *The Judgment of Kandor
   Belus*.

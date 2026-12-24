@@ -12964,3 +12964,17 @@ Author's ruling: the desert is large, and the illustrated map outranks the geogr
 ### 2026-12-24 - Book 8: Melina tells Tiberian about the Orb Weaver herself
 
 On the author's ruling, revised *The Ledger* in `book8_outline.md`. Melina asks Irene for time instead of silence; Irene refuses; Melina goes to Tiberian the same day and tells him herself, including what she left out of her conspiracy account. She does not tell him that the ringleaders' list protected her, which keeps `Offstage/The Children of the Great Hunt.md` true. The author's dialogue for the deferral is unchanged; the staging is reversed, so she comes to him and is the one leaving when he asks her to find their parents. Replaces Irene telling him (2026-11-21). Updated the outline's structural note on Irene, the Melina, Irene (including guardrail 7), Tiberian and Nessa sheets, the vow line in `Offstage/The Marriage of the Tiger Prince.md`, and the master list rulings. Book 9 needed no change. No chapter prose, beat drafts or Royal Road output changed.
+
+### 2026-12-24 - Tiberian marries Aurelia, and Irene becomes her friend
+
+On the author's approval of the full proposal, reversed the 2026-12-06 ruling. The ruling and reasons are in the master list §6 and the decision document §11.
+
+- **New:** `Novella - Irene and Aurelia/novella_outline.md`, a companion novella between Books 7 and 8. `Alternate Universes/Tiberian and Irene.md` archives the removed marriage material verbatim.
+- **`Offstage/The Marriage of the Tiger Prince.md`:** the garden, Aurelia's part in the price quarrel, what Nessa tells Tiberian about the laugh, the new betrothal and wedding. *At a ball*, the dress sent to Celestine, the promise and the vow removed. The author's dialogue in *The balls* and *Six years later* is unchanged.
+- **Book 8 outline:** Aurelia replaces Irene at the send-off. *The Ledger* is replaced by *The Money* (Nessa) and *Aurelia*. This also removes the author's *please find them* exchange and the promised long conversation, and undoes the disclosure revision made earlier the same day. The unchanged return arrangements are now Melina's data point.
+- **Book 9 outline:** *Tea, and then dinner* replaces *She reads the ledger*. The pull-away scene is Aurelia's.
+- **`Offstage/The Letter from the War Provost.md`:** checked at the author's request. It holds, with one clarification: Melina says the letter came through the Orb Weaver, and does not say whose broker that is.
+- **Sheets:** Aurelia rewritten; Irene substantially revised; Tiberian, Melina, Nessa, Celestine, Draskin, Elara and the physical-characteristics table conformed.
+- **Also:** `Names.md`, `Story Timeline.md`, the series outline, the Book 6 outline's note on *Melly*, `The Erulian Union.md`, and the layout lists in `CLAUDE.md` and `AGENTS.md`.
+
+No chapter prose, beat drafts or Royal Road output changed.

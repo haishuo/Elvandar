@@ -28,10 +28,10 @@ planning documents, and nobody in Kaha'an can hear it.
 
 **To two people she is *Melly*.** *(Author's ruling, 2026-11-21.)* **Tiberian** calls her that, and so does
 **Nessa**, and the second is the point: the handmaid uses the same diminutive as the princess's blood brother
-and is allowed to, which says how close she is without anyone saying it. **Irene never calls her *Melly*.**
-What grows between them is professional respect, and the name belongs to the two people who have it by
-right. **It is seeded in Books 5 and 6**, so that Tiberian's *Melly* in Book 8's Orb Weaver scene
-(`book8_outline.md`, *The Ledger*) is a name the reader knows: **Nessa first**, in her private scene with
+and is allowed to, which says how close she is without anyone saying it. **Nobody else does**, and
+the name belongs to the two people who have it by
+right. **It is seeded in Books 5 and 6**, so that Tiberian's *Melly* in Book 8, when he asks her to stay behind
+(`book8_outline.md`, *The Rescue*), is a name the reader knows: **Nessa first**, in her private scene with
 Melina in Book 5; **Tiberian** answering her in the Silaris debate; and **Tiberian again** in Book 6's
 working-late confrontation, the scene Book 8 echoes. It is rationed: affection, never a tic.
 
@@ -213,7 +213,7 @@ Rescue*.)* Tiberian asks her to stay and hold the chair, deputing her under the 
 come back someone has to sit in it and there is no one he trusts more. She wants to go, and staying is the cost: her
 Caretaker broke through when they vanished, and now it has to wait. **Once he is in Uratha she cannot steer him**:
 word takes days each way, so the plan has to be finished before he leaves. Her thread in Part 3 is the wait in Kaha'an,
-always days behind the news. He hands her own *That's the plan* back to her, and she hears it.
+always days behind the news. He leaves her with *That's the plan*, which is not a promise, and she hears that.
 
 When Tiberian reaches their parents, the three of them face the impossible question what to do with the Globehall — thousands of minds trapped in crystalline agony, some for decades. Destroying it might kill everyone inside. Preserving it perpetuates horror. **She is not in the room for it.** Her rigor is there only as the plan that got them there, and her absence is felt, not patched.
 
@@ -280,16 +280,11 @@ her brother is Caretaker primary, he would object to the line in exactly the pla
 would act — but **it is a second secret from the person she tells everything, and the page should know
 that**, even if it never says so.
 
-**Book 8 ends it: his wife forces it, and Melina tells him herself.** *(Author's rulings, 2026-11-21 and 2026-12-24.)* Irene Umberlow finds the
-Orb Weaver by its money when it is pushed abroad, and brings it to Melina as suspected treason. Melina brings
-her in and asks for time: she will tell Tiberian once their parents are home. **Irene refuses**: they vowed at
-their wedding to keep no secrets, and she tells Melina that if she will not tell him, Irene will. **So Melina goes
-to him the same day.** She would not have chosen to tell him; once he is certain to know, he hears it from her. She
-also tells him that she left the Orb Weaver out when she told him everything about the conspiracy. She does **not**
-tell him that the list of ringleaders protected her, and she knows she is leaving something out again. What grows between Melina and Irene is professional respect. Irene keeps the books
-afterward without being an active member. **Tiberian puts it off**: the rescue comes first, and once their
-parents are home they are having a long conversation. She does not argue the terms, and when he asks her to
-find them she tells him that is the plan, which is not a promise. See `Book 8 - Shattered Mirror/book8_outline.md`, *The Ledger*.
+**He never does find out.** *(Author's ruling, 2026-12-24; replaces the Book 8 disclosure.)* When their parents vanish the
+Orb Weaver turns east, Nessa manages the money, and Melina tells him that it is being handled. He trusts her completely.
+She knows there is one thing she has never told him, and she had left it out once already, when she told him everything
+about the conspiracy against his life. **That is how it stays.** Nobody makes her correct it, and the page does not hint
+that anybody will.
 
 **And her father in particular.** She takes his judgments more seriously than anyone watching would guess,
 and a brokerage that sells to the Warrens' predators is not a thing he would approve. **She has built

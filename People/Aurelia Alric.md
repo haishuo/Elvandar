@@ -1,28 +1,105 @@
 # Aurelia Alric — The Suitable Countess
 
+*(Tiberian's wife by the author's ruling, 2026-12-24. Much of this sheet was developed in `Alternate Universes/Tiberian
+and Aurelia.md` and is canon here; where the two differ, this sheet governs.)*
+
 ## Paradigm stack
 
-Unsettled.
+**Caretaker → Creator → Engineer, with Spirited Competitor very low, possibly last.** Truth Seeker, Founder and Merchant
+are unplaced. Percentages are unset; do not assign them in passing.
+
+- **Caretaker (primary).** The happiness of the people she loves is a profound satisfaction to her. When caring for them
+  and painting collide, painting loses. **She is not a skilled caretaker**: she substitutes her assumptions about what
+  people want for what they have told her.
+- **Creator (second).** A rich inner world and a real need to express it. What matters is the vision, not how it is
+  received.
+- **Engineer (third).** She wants to master the technique. She can see that her perspective is wrong and cannot see how to
+  fix it.
+- **Spirited Competitor (very low).** She wants to be a better painter, not better than somebody. When Irene tells her to
+  compete for Tiberian, she agrees because she was told to.
+
+**The laugh is not Caretaker.** It protected nobody and hurt someone. It was conflict avoidance, a flaw beside the stack.
 
 ## Function
 
-Aurelia comes from the household of Count Alric. She is accomplished, easy in court society and
-familiar with what her family expects of her there. The Alrics want a royal marriage more urgently
-than she does. She thinks Tiberian handsome and kind and would be pleased to marry him. She can also
-imagine a perfectly good life if he chooses someone else.
+**She is an ordinary woman, and that is the point of her.** The only daughter of a wealthy count, she was raised for high
+society, and she is a competent hostess because that is what her training was for. Celestine Vey might well have been
+better at it. Aurelia is attractive, funny in private, somewhat too deferential, and loves her husband very much. **The
+Valanars have quite enough extraordinary people**, and she does not have to be one to belong with them. Nobody says so.
 
-She belongs to Celestine's circle. She enjoys being welcome there, and it is easier to laugh when
-Celestine makes a remark at Irene's expense than to risk embarrassing a friend in company. She seldom
-begins these encounters herself. Her laughter still helps Celestine establish how the room will take
-the remark. There is no established personal feud between Aurelia and Irene.
+**She paints, and she is competent and not a prodigy.** Her color and her eye are good; her perspective, proportion and
+linework are weak, and it bothers her. She improves gradually.
 
-See [The Marriage of the Tiger Prince](../Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md) for the
-Alrics' pursuit of the match and Aurelia's part in the blue-dress incident.
+**The public manner is not a mask over something cold.** It is the ordinary, agreeable court manner, worn so well that
+nobody looks behind it. Behind it she is observant and dry.
+
+## Her flaw
+
+**She cannot say no.** At the blue dress she laughed along with Celestine, knowing it was wrong, because contradicting a
+friend would have been uncomfortable. It is the opposite of Irene's flaw, which is too much backbone. **It is permanent.**
+She can grow, and there is a day when she does not laugh, but she will always be somewhat deferential, and the page
+should charge her for it.
+
+**It follows her into the marriage.** Asked whether she wants to go riding, she says yes on an afternoon when the light was
+exactly what her painting needed. *"You could have let me decide that."* Tiberian says what he means and assumes others do,
+so it takes him a while to notice; then he stops waiting for her to speak up and insists on being told. He is not bored
+watching her paint. He is watching her. **What finally convinces her is an action**: one afternoon he really has had
+enough, and says so, and goes for a walk. Now she knows he will tell her.
+
+## Between Books 7 and 8
+
+The full story is the [novella outline](../Novella%20-%20Irene%20and%20Aurelia/novella_outline.md). In short: she meets
+Tiberian in a garden during a ball, when neither is courting the other; coaches him in courting Irene; falls in love with
+him over the apology she watched him work out; tries to withdraw, and is forbidden to by Irene; and marries him. **She
+apologizes to Irene for the laugh, properly and without excuse**, once they are friends and before he chooses.
+
+## Book 8: Shattered Mirror
+
+**She is his frightened, loving wife, and that is enough.** Six people are at the door on the opening morning, and she is
+one of them. When Xion and Elara do not come home she keeps the household running, takes small things off Tiberian's hands
+and is there. **She has no plot job**: she finds nothing, funds nothing and solves nothing. She is frightened for them
+herself and hides it so as not to add to his fear.
+
+**The night it comes out.** He comes back late with no news and tells her he is not good company. *"You really aren't."*
+He says she needn't sit with him, and **the woman who cannot insist, insists**: *"Please, darling. At least give me this."*
+It is their old friction turned round, since this time he is the one deciding what she would rather be doing.
+*(Dialogue illustrative.)* Part 2 of the book is Melina's, so whether any of it reaches the page is open; see the
+outline.
+
+## Book 9: Fair Game
+
+Irene tells her over tea about a rich new customer, and she repeats it to Tiberian at dinner because it is a good story.
+**She does not know what she is saying.** Placement: `Book 9 - Fair Game/book9_outline.md`, *The Ending*.
+
+## Afterward
+
+- **Honest criticism.** As Crown Princess she can get none, so she sends her work out under an invented painter's name and
+  has it judged. Tiberian is a willing accomplice. The verdicts are accurate and unflattering. *(The name is open: *Livia
+  Varen* sits too close to Lydia Valens, and a commoner has only one name.)*
+- **The next remark.** Celestine makes one about Irene's clothes again, and Crown Princess Aurelia says the dress looks
+  lovely. Everyone agrees. It is easier with rank, and she knows it.
+- **A century later** historians read her mistakes as innovations and her lopsided fountain as a deliberate rejection of
+  symmetry. She wanted it symmetrical. **They cannot accept that the Tiger Prince married an ordinary woman who painted for
+  fun. Never make them right.**
+
+## Relationships
+
+- **Tiberian (husband).** Both are Caretaker primary, each liable to give up what they want for what they assume the other
+  wants. He is the first person for whom her painting and his happiness are the same thing.
+- **Irene.** Her closest friend. Irene is the first person who refused to let her give way.
+- **Celestine.** A friend, whose cruelty she went along with until she didn't.
+- **Count Alric (father).** Not cruel. He thinks painting a respectable accomplishment and does not see that it is who she
+  is. He wanted the match far more than she did.
+
+## Appearance
+
+Very pale platinum-blonde hair, delicate features, grey-green eyes. She often wears lavender.
 
 ## Guardrails
 
-- Give her the ordinary warmth and ease that make her good company. Her willingness to laugh along
-  is a real weakness and should come at Irene's expense.
-- Her family supplies most of the ambition behind the match. Aurelia can enjoy Tiberian's company
-  without being in love with him.
-- Her response to the marriage and her own future match remain open.
+1. **Never secretly extraordinary.** No hidden genius, no crisis only she can solve, and no plot job handed to her to
+   justify her place in the family.
+2. **Never condescended to, either.** She is capable, trained and good company.
+3. **The laugh was a real wrong.** Neither charm nor the apology erases it.
+4. **She does not know about the Orb Weaver.**
+5. **Nobody explains her value aloud**, and no one compares her with Irene in front of the reader.

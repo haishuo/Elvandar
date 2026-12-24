@@ -49,7 +49,9 @@ chance.** She would have told him; she cannot, for his sake.
 
 ## Tiberian
 
-**Melina reads him the letter and explains it.** Tiberian is annoyed and sees the logic: an invasion would hand
+**Melina reads him the letter and explains it.** It reached Kaha'an through the Orb Weaver, and she can tell the whole
+family so, because everyone in the city knows there is such a broker. **What she does not say is whose broker it is.**
+*(Clarified 2026-12-24: neither Tiberian nor his parents ever learn it.)* Tiberian is annoyed and sees the logic: an invasion would hand
 Draskin the perfect emergency and make Belus a foreign puppet. He does not fight it. **It was never the twins'
 argument**, and it must not be told as one: the restraint is Belus's, carried by Melina's network and read in
 Melina's voice.

@@ -77,8 +77,8 @@ unanswered question.
 
 ### Spirited Competitor (Sixth)
 
-Irene enjoys getting the last word on occasion. Sending Celestine the blue dress is one of those
-occasions. On Vessel Street she will cheerfully let a merchant think he got the better of her if
+Irene enjoys getting the last word on occasion. **Insisting that Aurelia compete for Tiberian is not this drive.** It is
+the Umberlow pride, which will not be handed a thing by default. On Vessel Street she will cheerfully let a merchant think he got the better of her if
 she leaves with terms she likes and he comes back to do business next month. The pleasure of
 winning is easy to give up when the bargain is worth more.
 
@@ -129,89 +129,40 @@ She has better things to do with an evening, and she does not think marriage to 
 goal for someone like her. On Vessel Street she knows who he is, nods, and goes back to her carts.
 When he comes back to the quay to find her, she likes his company and takes it for granted that he will eventually go back to the women whose families can offer a
 match on his scale. She is more susceptible to the court's judgments than she likes to admit.
-She can dismiss the idea that Celestine knows her worth and still assume Celestine has a much
-better chance of being wanted.
 
 The price quarrel is the first time the difference in their positions comes between them in
-private. Irene tells him about a frustrating negotiation because she enjoys talking to him.
-Tiberian goes to the merchant, gets the price and brings the news back as a kindness. Irene sees
-what the merchant will remember at the next negotiation. Her anger is partly commercial and
+private. Irene sees what the merchant will remember at the next negotiation. Her anger is partly commercial and
 partly personal. She had thought she could tell Tiberian about a bad day without setting the
-crown prince in motion. Because she already expects him to lose interest, she says what she
-thinks with very little restraint.
+crown prince in motion. The flowers matter because he comes back with a specific apology, and she can take his affection
+seriously after that. She falls in love with him.
 
-The flowers matter because he comes back with a specific apology. He understands that she should
-have been asked. She can take his affection seriously after that because he has heard a sharp
-answer from her and still wants to see her. When she asks for his word before the wedding, they
-both know what an apparently small intervention can cost her. [The Marriage of the Tiger Prince](../Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md)
-holds the courtship and the promise.
+**Then she loses him to her friend.** *(Author's ruling, 2026-12-24; she was previously his wife.)* She goes to see Aurelia
+Alric hoping to hate her, finds that she can't, and is furious when Aurelia offers to step aside. **Being handed him would
+be the tallow man's price over again.** She insists on a fair contest, polices its terms, and is the first to see how it
+ends, because every good story he tells her has Aurelia in it. When he comes to tell her, she has known for weeks: *"I was
+hoping I'd added it up wrong."* **She thought it could be won on merit, and it was never being judged.** For a woman who has
+earned everything she has, that is harder than being beaten. The story is the
+[novella's](../Novella%20-%20Irene%20and%20Aurelia/novella_outline.md); the surrounding events are in
+[The Marriage of the Tiger Prince](../Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md).
+
+**She comes to tea after the wedding**, and that is where the friendship is settled.
 
 ## Book 8: Shattered Mirror
 
-Irene enters the book as crown princess and as the woman doing the work of restoring House
-Umberlow. The title changes what other people stand to gain by offering her a favor. It makes
-an ordinary commercial concession harder for her to read, especially when the person offering it
-also does business with the Crown. Tiberian can keep his promise and she can still have to work
-out what people expect from being agreeable to his wife.
-
-She is at the send-off, and the book introduces her there, through Elara's eyes. When the parents do
-not come back, her first contribution is the one only she would think of: if Elara had extended the
-visit herself, someone would have changed the return arrangements, and nobody did.
-
-**She finds the Orb Weaver by its money.** Pushed abroad to buy information inside Uratha, the
-brokerage moves coin and goods east, and the trail lands in Irene's field. She reads it as treason in
-the household and **takes it to Melina, not to Tiberian**, because she knows what he does with a
-problem. Melina brings her in, and asks for time: she will tell Tiberian once their parents are home. **Irene refuses.** On their wedding day
-she and Tiberian vowed to keep no secrets from each other, and she will not lie to her husband, not even for a night. She tells
-Melina she thinks he may surprise her, and that with his parents missing there will never be a better time;
-*if you won't tell him, I will*. **Melina tells him herself, the same day.** *(Author's rulings, 2026-11-21 and
-2026-12-24.)* What Irene needs is that he knows, not that she is the one to say it. She puts the
-Orb Weaver's foreign payments on a sound footing. **The rescue is paid for by the Crown**, and her part
-is making the Crown's money invisible to Uratha, through the Orb Weaver's channels, which she now keeps. None of it is
-Umberlow money. Full placement in `Book 8 - Shattered Mirror/book8_outline.md`, *The Ledger*.
-
-**She stays in Kaha'an through the rescue** because its money runs through the channels she keeps. She does not hold
-the chair; Melina does.
-
-**What it costs her is Melina.** A few months into the family, she forces the hand of the most dangerous woman in the
-palace when the family most needs to hold together. She does it because she hates hypocrisy, because the
-marriage began with *he should have asked*, and because Melina is now asking her to decide what Tiberian
-can be trusted with. What grows between the two women afterward is professional respect, not sisterly
-closeness.
-
-**After the book she keeps the Orb Weaver's books.** She cannot un-know it, so she may as well do it
-properly. She is not an active member. **The Orb Weaver and House Umberlow are separate, and she is
-very careful about it**: no money, custom or credit passes between them. The brokerage trades with
-criminals, and her own house would refuse that custom. The separation is how she lives with keeping
-its books.
-
-Her possible involvement in the earlier Great Hunt investigation remains open
-in the [editorial record](../Series%20Review%20-%20Master%20List.md#the-marriage-of-the-tiger-prince--authors-design-2026-11-19).
-
----
+She is not in it. *(Author's ruling, 2026-12-24.)*
 
 ## Book 9: Fair Game
 
-*(Author's design, 2026-11-21. Full placement: `Book 9 - Fair Game/book9_outline.md`, *The Ending*.)* **She
-finds Leowin Draskin in her own ledger.** After Uratha's civil war he flees incognito to Kaha'an with the Ivory
-Tower's treasury in coin, and to hide it he chooses a small money house that will be glad of his business. It is
-hers. He does not know that, and nobody in his position would.
+**She has tea with Aurelia and tells her about an absurdly rich new customer.** Leowin Draskin, fleeing Uratha's civil war
+incognito with the Ivory Tower's treasury in coin, has chosen a small money house that will be glad of his business and ask
+no questions. It is hers. Her clerk took the deposit and wrote everything down, including where he is staying. Irene thinks
+she has done very well, gives no name, and has no idea what she has. Aurelia repeats it at dinner, and Tiberian knows.
 
-**She is not at the counter.** By now she is the Crown Prince's wife and is rebuilding a house; she has clerks.
-A clerk takes the deposit, asks nothing, and writes everything down, including where the depositor is
-staying. **She meets him the way she meets everything, in the books.** The newest and largest account in a small
-house is the first she reads, and a fortune in zhenel from a foreign gentleman, the week Uratha's treasury goes
-missing, stops her. She could not have known his face. **She tells Tiberian at once**; there is no conflict in
-it, and Book 8's argument does not re-run.
+**She never meets him, and he never knows.** Merchant against Merchant: his last mispricing is which house to trust with
+his money. **It costs her the best account she has ever had**, and she opens her ledger all the same. Placement:
+`Book 9 - Fair Game/book9_outline.md`, *The Ending*.
 
-**It is her instrument at its plainest, and the scene is hers.** Book 8 was a sister-in-law at the door with a
-ledger; this is her own desk and her own ledger, and he never knows. **Merchant against Merchant**: Draskin's
-last mispricing is which house to trust with his money, and he makes it with a better trader. Book 9 is told
-from Kandor Belus, and this is the one move away from him, argued as the book's pull-away; it is short and
-played straight.
-
-**Open:** what becomes of the deposit, which is Uratha's treasury. Guardrails 1–3 and 8 still bind it: it is
-House Umberlow's business, handled as business, and nothing about it touches the Orb Weaver.
+**Open:** what becomes of the deposit, which is Uratha's treasury.
 
 ---
 
@@ -221,8 +172,7 @@ House Umberlow's business, handled as business, and nothing about it touches the
 
 Her father holds the title. He is old, and Irene handles almost all of the house's real financial
 business. The contracts may go out in the baron's name, but the bargains are hers. **She learned the
-trade from him**, and he is entirely in favor of her practicing it. He is also delighted by the match,
-as any father would be whose daughter is marrying the most eligible man in Kaha'an.
+trade from him**, and he is entirely in favor of her practicing it. 
 
 **He kept the house independent, and it cost them.** Through the Coterie years most of Vessel Street's lending
 houses attached themselves to Grain, Water or Iron, and he attached House Umberlow to none of them, although
@@ -235,49 +185,31 @@ Ren was probably a mistake**, and Irene grew up poorer for it. He has had his do
 
 **He trained her, and did not try to make a copy of himself.** She is his heir and she wanted the work, so
 his goal and hers have always run together. **What she learned from him was more than technique: do not tie
-the house to someone else's power.** It is why she made Tiberian promise to let her restore House Umberlow
-herself, and why the Orb Weaver and House Umberlow never touch. She has his independence without all of
+the house to someone else's power.** It is why she will let nobody restore House Umberlow
+for her, Tiberian included. She has his independence without all of
 his rigidity. **He is proud enough to have refused the great cartels and loving enough to see that she may
 do what he could not.**
 
-### Tiberian Valanar (Husband)
+### Tiberian Valanar
 
-With Tiberian she can be direct enough to raise her voice and comfortable enough to bring him
-good news he has no particular expertise to assess. It means something to her that he is glad she
-got a deal she had worked for. He can ask her how she did it and be interested in the answer even
-if he would never think to arrange it that way himself.
+She loved him, and he chose someone else. **He did not wrong her**, and she would be the first to say so. With him she was
+direct enough to raise her voice and comfortable enough to bring him good news he had no particular expertise to assess, and
+the friendship keeps both. She still owes him an apology for the tallow merchant, knows it, and does not make it for six
+years.
 
-Their competence overlaps where people need things. In a conversation about shields, he can
-tell her which one he would put in a soldier's hands. She can tell him what the supplier is likely
-to concede on an order that size and what it might cost him elsewhere in the bargain. The two
-questions belong in the same conversation. There is room for affectionate exasperation when
-either of them forgets to ask the other one.
+He offers House Umberlow nothing, because she taught him not to. **She will not take Crown money, authority or favor**, from
+him or through his wife.
 
-His promise is about the restoration of the house: no Crown authority, Crown money or royal favour put to
-work for it. **It does not touch her own security**, which as his wife is not in question; the house could
-fail and she would not go without. She wants the house to succeed on its merits, not because she needs it to.
-In time she becomes readier to ask him for a
-hand, and he becomes better at hearing the size of the request. Sometimes all she wants is for
-him to sit with her while she works out what she wants to do.
+### Aurelia Alric
 
-### Melina Valanar and Vanessa Halcin
+**Her closest friend, and the least likely one.** For two years Aurelia was only the girl who laughed. They would never have
+spoken if Tiberian had not mattered to both of them. **He is why they met and not why they stayed.** Irene polices bargains
+on Aurelia's behalf because Aurelia won't, and Aurelia is the one person to whom Irene has admitted that the laugh hurt:
+*"I loved that dress."* She does not envy her the title. For a while she envied her the man.
 
-Melina keeps following the relationships in a problem until she understands the whole arrangement.
-Irene can spend half an afternoon tracking down one term because it will tell her who can afford
-to wait. If they were given the same unsettled account, Irene's first question would be who has to
-pay and by when. Melina's would be what else stops working if the money fails to arrive. They
-could give each other better questions. The wedding gives them a family relationship. **What grows
-between them is professional respect rather than sisterly closeness**, and Book 8 sets it: Irene refuses
-to keep the Orb Weaver from Tiberian, and Melina has to tell him.
+They have tea at the palace and gossip.
 
-Nessa understands the price of a favor and who will pay to keep his name out of a conversation.
-Irene's knowledge comes from doing repeat business in her own name, where it matters that the
-other party will return and know whom he is dealing with. Their judgment can agree for different
-reasons. **From Book 8 she knows Nessa and Melina are the Orb Weaver**, and keeps its books. Nessa
-remains its face and runs its commerce. Irene would like to fix Nessa's books and has to remember
-whose idea the brokerage was; the friction is real and stays light.
-
-### Celestine Vey and Aurelia Alric
+### Celestine Vey
 
 Irene understands exactly what Celestine is doing when she praises the dress. Since they were both
 about sixteen and Irene first came to the balls, the
@@ -285,10 +217,10 @@ difference in their standing has let Celestine choose the terms of those encount
 have a perfectly good evening until Celestine comes over. She can also go home and be far more
 interested in what she has to do tomorrow than in finding an answer for next time.
 
-Aurelia's laughter gives the slight an audience. Irene has reason to remember who laughed, even
-if she has little reason to make a feud of it. When she sends Celestine the dress at the betrothal,
-she borrows Celestine's gift for saying a thing with perfect courtesy and leaves her to receive
-it. Irene permits herself that one pleasure and gets on with her work.
+### Melina Valanar and Vanessa Halcin
+
+She knows them through Aurelia and is not close to either. **She does not know about the Orb Weaver.** She has no reason to
+suspect that Nessa, who once saw what Celestine did to her, is anything but a handmaid.
 
 ---
 
@@ -313,15 +245,13 @@ likes it enough to wear it repeatedly. Its use at court is established in the ma
   telling a story against herself. One way to tell she is at ease is that she can mention a
   problem before she has decided what to do about it.
 - **About hypocrisy.** She hates it, in herself most of all. She will keep a confidence and say so;
-  she will not say one thing and do another. She will not keep a secret from her husband, and the first
-  time it is asked of her, she refuses.
+  she will not say one thing and do another.
 
 ### The Central Tension
 
-Irene wants a life shared with Tiberian and work she can honestly say she did herself. Before she
-marries him, preserving that distinction looks like keeping him out of the business. The marriage
-asks more of her than that. She has to be able to tell him about a hard day, ask his help when she
-wants it and trust that she can still make the decision afterward.
+Irene wants to be loved and wants to owe nobody for anything, and she tends to treat the first as though it worked like the
+second. Everything she has, she earned. She has to learn that some things are not awarded, that losing one is not a
+verdict on her, and that a friend can hurt her and be forgiven without either of them settling an account.
 
 ## Guardrails
 
@@ -330,22 +260,16 @@ wants it and trust that she can still make the decision afterward.
 2. **She takes pleasure in making money.** The desire to provide for people shapes how she uses
    a fortune. The work of increasing it has a satisfaction of its own.
 3. **The restoration is hers to direct.** No Crown subsidy, quiet settlement of a debt or favored
-   contract can do the work for her. Asking her husband for support belongs within the marriage.
+   contract can do the work for her, and her friendship with the Crown Princess is never a way round that.
 4. **Keep her intelligence specific.** She understands terms, credit and incentives. Her sharpest
    observations should come from what she has reason to know in the course of that work.
-5. **The dress is a single act of revenge.** She meant it to land and enjoyed sending it. Her
-   life after the betrothal gives her plenty else to think about.
-6. **The dress goes before Lucien's arrest, never after.** It is a slight returned between two young
-   women at court. Sent to a woman whose brother the Crown had just executed, it would be a different
-   act by a different person. Keep it at the betrothal.
-7. **She does not keep the Orb Weaver from Tiberian.** They vowed at their wedding to keep no secrets, and
-   when Melina asks for time she refuses, and Melina tells him the same day. Never write Irene keeping it, and
-   never write the refusal as costless: it costs her Melina's goodwill.
-8. **The Orb Weaver and House Umberlow never touch.** No money, custom or credit passes between them.
-   She keeps the brokerage's books; she does not stake her house's name on it.
-9. **She never calls Melina *Melly*.** *(Author's ruling, 2026-11-21.)* That name belongs to Tiberian and
-   Nessa. Irene calls her Melina. What is between them is professional respect, and the name would claim a
-   closeness she does not have.
+5. **She is not diminished by losing.** She was not outscored, he did not find her too formidable, and she did not nobly
+   withdraw. Nobody compares her with Aurelia aloud.
+6. **She keeps the blue dress**, and she loved it. She never sends it to Celestine.
+7. **Her life is not organized around losing him.** Her business, her house and her friendship with Aurelia matter on days
+   when Tiberian is nowhere in the conversation.
+8. **She does not know about the Orb Weaver**, and House Umberlow has nothing to do with it.
+9. **She never calls Melina *Melly*.** *(Author's ruling, 2026-11-21.)* That name belongs to Tiberian and Nessa.
 10. **She never meets Draskin.** *(Author's design, 2026-11-21.)* In Book 9 he is a line in her ledger and a
-   clerk's record of his lodging. She does not confront him, interrogate him or watch him taken; she reads, and
-   she tells her husband.
+   clerk's record of his lodging. She does not confront him, interrogate him or watch him taken. She thinks he is a very
+   good customer.

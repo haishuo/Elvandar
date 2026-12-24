@@ -200,8 +200,8 @@ But then he says something quieter:
 *"I would rather make mistakes trying to help them than make none while they suffocate."*
 
 **He calls her *Melly* here** *(author's ruling, 2026-11-21)*, and it marks the turn from accusation to plea.
-This is the scene Book 8 echoes, when he turns back at the door and asks her to find their parents: here he is
-begging her to act, there he is trusting her to. **Do not point at the rhyme.**
+This is the scene Book 8 echoes, when he asks her to stay and hold the chair (*The Rescue*): here he is
+begging her to act, there he is asking her not to. **Do not point at the rhyme.**
 
 This is the line the book turns on. Not because it's a rhetorical triumph — Melina can dismantle it logically in seconds. But because the alternative has been tested for eighteen months and the result is a dead child and a water cartel in the tunnels.
 

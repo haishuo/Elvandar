@@ -1,8 +1,14 @@
 # The Marriage of the Tiger Prince
 
 **When:** Between Books 7 and 8. Tiberian is eighteen.
-**Who:** Tiberian Valanar and Irene Umberlow, Celestine and Lucien Vey, Aurelia Alric, Vanessa Halcin, Melina
+**Who:** Tiberian Valanar and Aurelia Alric; Irene Umberlow; Celestine and Lucien Vey, Vanessa Halcin, Melina
 Valanar, and Empress Elara and Xion.
+
+**He marries Aurelia Alric.** *(Author's ruling, 2026-12-24; replaces his marriage to Irene.)* He courts Irene first, with
+Aurelia's help, and both women fall in love with him. **The story of the two of them belongs to the companion novella**, and
+its [outline](../Novella%20-%20Irene%20and%20Aurelia/novella_outline.md) is the source for it. This entry holds what
+surrounds it: the balls, the family, the Veys, and the scenes already written. When the novella's prose exists, *The harbor*
+and *The price* give way to it wherever it stages them.
 
 ## The blue dress
 
@@ -89,8 +95,9 @@ what marrying the heir would do for her family, and she meant to have him. She w
 Tiberian and charming to his mother, who thought her a very nice young woman.
 
 Aurelia Alric thought Tiberian handsome and would have been content to marry him. Count Alric's family
-wanted the match a great deal more than she did. At the balls she kept company with Celestine. Aurelia
-rarely started anything with Irene, but she laughed when Celestine did.
+wanted the match a great deal more than she did, and her father had coached her in cavalry tactics for it. Elara made
+the introduction, and neither of them made much of an impression on the other. At the balls she kept company with
+Celestine. Aurelia rarely started anything with Irene, but she laughed when Celestine did.
 
 Irene Umberlow was the daughter of an impoverished baron. Baron Umberlow was old, and Irene handled
 almost all of the house's real financial business. Her house had once been the Paper Lords, the richest
@@ -168,6 +175,15 @@ quay something.
 "Lady Umberlow," the dockmaster said. "Comes down on market days. That's two days from now. You might try
 speaking to her." He went back into his office. **He gave the name and nothing else.**
 
+## The garden
+
+**In the same weeks, at the next ball, he met Aurelia properly.** Both had gone out to the garden to be away from it. She
+told him he had already told her the Silaris story, and that military affairs bored her, and he was enormously relieved.
+He told her there was a woman on the Maulom quay he could not make himself speak to. **Neither was courting the other, which
+is why they could talk.** She began to coach him. After that they met at every ball, and later outside the balls, in whatever
+garden she was painting. When the dockmaster gave him the name, he brought it to her, and she did not tell him that she
+knew it.
+
 ## The dinner
 
 The family ate together that night: his parents, Melina, Nessa. Tiberian let the soup go round and the talk go
@@ -202,13 +218,13 @@ His mother had both hands over her mouth. His father had given up on the bread. 
 on eating her dinner, and watched him, and said nothing whatsoever.
 
 **His parents were delighted, and nothing more yet.** They did not know Irene, and nobody treated her as a
-daughter-in-law. What mattered was that their son had finally found someone he wanted to know. **Melina knew too,
+daughter-in-law. As it turned out, she never would be one. What mattered was that their son had finally found someone he wanted to know. **Melina knew too,
 and said nothing.** Whom her brother married was his business. She would have stepped in for a real danger, and a
 baron's daughter with a business of her own was not one.
 
 ## Courting her
 
-On market day he came back and spoke to her. Most of the courtship happened there, along the quay and in
+On market day he came back and spoke to her, with a good deal of advice from Aurelia behind him. Most of the courtship happened there, along the quay and in
 the warehouses and counting rooms where she did business, and very little of it in a ballroom. He learned
 what she meant to do with House Umberlow. She found that the Tiger Prince was kind and funny and actually
 interested in whether she was happy, which she had not expected.
@@ -295,10 +311,9 @@ she hadn't, which made it easier to go on not doing it. This is her shadow and i
 her house its own can also keep her from the people she loves. The apology comes six years later, after Book 9;
 see *Six years later*, below.
 
-## At a ball
-
-Later in the courtship he danced with Irene at a ball. Nessa, watching from the side of the room, saw him
-smile in a way she had not seen at any of the others. He had spent a dozen of those evenings being polite.
+**Where he had been for those two days was with Aurelia**, certain that he had ruined everything. **He found the apology
+himself. The flowers were her idea.** She had watched him work out, with nobody pushing him, that he was wrong, and that
+was when she began to fall in love with him.
 
 ## What Nessa told him
 
@@ -307,6 +322,19 @@ he ought to know who he was being asked to consider. When Elara mentioned that C
 after him again, and Tiberian said she seemed very nice, Nessa said nothing against her. Afterward, and
 quietly, she told him about the blue dress, and left him to decide how nice a woman was who was lovely
 to the crown prince and not to a baron's daughter with one good gown.
+
+**She told him about the laugh as well.** *(Author's ruling, 2026-12-24.)* By then he had introduced Irene to the idea of
+Aurelia and was going about saying how well the two of them got along, and Nessa thought he should know how they had first
+been acquainted. She did not push. Celestine was the cruel one; Aurelia had lacked the backbone to stand up to a friend. He
+did not confront Aurelia about it. **Then came the day Celestine said something to Irene and Aurelia didn't laugh, and Nessa
+told him about that too.**
+
+## How it came out
+
+The two women met because of him, and became friends in spite of him. He understood at last, in the garden, that the
+friend he told everything to was the woman he loved. He went to Irene first and told her the truth, and she had already
+worked it out. At the next ball he walked past Celestine, straight to Aurelia. **The whole of it is the novella's.** What
+matters outside it is that Irene lost, that nobody had wronged her, and that she and Aurelia stayed friends.
 
 ## The Vey siblings
 
@@ -344,33 +372,26 @@ story does not ask her to.
 [The Children of the Great Hunt](The%20Children%20of%20the%20Great%20Hunt.md) records Lucien's part
 in the conspiracy and its defeat.
 
-## The betrothal and the gift
+## The betrothal
 
-Tiberian asked Irene to marry him after Celestine had refused her brother, while Lucien was still at
-liberty and nobody outside the conspiracy knew it had gone on. When the betrothal was announced, Irene
-sent Celestine the blue dress with a note.
+Tiberian asked Aurelia to marry him after Celestine had refused her brother, while Lucien was still at
+liberty and nobody outside the conspiracy knew it had gone on. **The ball at which he passed Celestine over also came
+before Lucien's arrest, and it must stay there.** After it, the same moment would have been done to a woman whose brother
+the Crown had just executed.
 
-> *You have admired this dress so often that I thought you would like to have it. Please accept it with my compliments.*
-
-Lucien's arrest came after it.
+Irene kept the blue dress.
 
 ## The wedding
 
-Before they married, Irene made Tiberian promise to let her restore House Umberlow herself. She wanted
-his word that he would leave the house's fortunes in her hands, even when he saw a way to improve them.
-He gave it. The promise was about the Crown: no imperial authority, no Crown money and no royal favour
-would be put to work for the house. It did not touch her own security, which as Tiberian's wife was never in
-doubt. In time she grew easier about asking her husband for help. The choice to ask was hers.
+They married after the trial and the executions, before Book 8. **Irene came to tea afterward**, when the contest was over
+and she had every excuse not to, and she went on coming.
 
-They married after the trial and the executions, before Book 8.
+**House Umberlow is still hers to restore.** She will take no Crown money, authority or favor for it, and Tiberian learned
+that over the tallow merchant. Her being the Crown Princess's friend does not change it.
 
-**At the wedding they vowed to keep no secrets from one another.** *(Author's ruling, 2026-11-21.)* Book 8
-tests the vow within months, and Irene keeps it by refusing to stay silent: see `Book 8 - Shattered Mirror/book8_outline.md`, *The
-Ledger*.
-
-**What depends on it.** Irene enters Book 8 as Tiberian's wife and as a major character, and the book
-introduces her on the page; this account is how she got there. *(Moved here from a standalone file,
-2026-11-19.)*
+**What depends on it.** Aurelia enters Book 8 as Tiberian's wife, and the book introduces her on the page. **Irene is not
+in Book 8.** In Book 9 a remark of hers over tea, repeated by Aurelia at dinner, is how Leowin Draskin is found
+(`Book 9 - Fair Game/book9_outline.md`, *The Ending*).
 
 ## Six years later
 
@@ -390,6 +411,10 @@ introduces her on the page; this account is how she got there. *(Moved here from
 > **Tiberian:** "Why ever not?"
 >
 > **Irene:** *(quietly)* "I don't know."
+
+**She is saying it to a friend, and to the man she did not marry**, whose wife apologized to her years ago without
+needing to be asked. *(The sketch predates the 2026-12-24 ruling and stands unchanged; the marriage was never what it
+turned on.)*
 
 **The answer is the scene.** She does know, or half knows, and cannot say it: the Umberlow pride, which she has
 had six years to watch at work in herself. *I don't know* is the most honest thing she can manage, and it is the

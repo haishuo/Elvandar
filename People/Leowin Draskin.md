@@ -159,12 +159,12 @@ loses the war, and he runs**, because he will not die. Too famous to be sheltere
 with as much liquid wealth as he can carry after one last "official" act, liquidating the Ivory Tower's
 treasury. **He goes to Kaha'an**, where nobody would expect him. His money is coin, so he must deposit it, and to
 an Urathan a bank is a strongbox; he avoids the large houses as too discerning and picks a small one eager for
-his business. **It is House Umberlow.** He does not know it is Irene Valanar's, and nobody in his position would: knowing a
-house's name is not knowing its family, and a fugitive cannot ask (Book 9's outline, *He walks into a bank*).
+his business. **It is House Umberlow.** He does not know that its heir is the Crown Princess's closest friend, and nobody in his position
+would; a fugitive cannot ask (Book 9's outline, *He walks into a bank*).
 
 **He never meets her.** A clerk takes the deposit, asks nothing, and writes everything down, including where he
-is staying. **He takes *no questions* to mean *no knowledge*.** Irene reads the ledger, stops on the line, and
-tells Tiberian. **Elara and Xion extradite him through proper procedure; a Sapphire court tries him and
+is staying. **He takes *no questions* to mean *no knowledge*.** Irene Umberlow mentions a rich
+new customer to Aurelia over tea, Aurelia repeats it at dinner, and Tiberian understands. *(Revised 2026-12-24.)* **Elara and Xion extradite him through proper procedure; a Sapphire court tries him and
 sentences him to death.**
 
 **Every part of it is him.** He flees because he will not die. He chooses the least expected city because he never
@@ -216,8 +216,8 @@ page that may be the only way the reader sees it. The narration never explains h
 available to him. Do not write his allies as loyal to him or him to them.
 
 **6. He has no on-page interior in Book 9.** The book is Belus's. Draskin is seen from outside: through his
-letters, his orders, and what happens when they are carried out. **In Kaha'an he is a line in Irene's ledger**, and
-the scene is hers, not his.
+letters, his orders, and what happens when they are carried out. **In Kaha'an he is a line in Irene's ledger and a
+story told at dinner**, and the scene is Aurelia's, not his.
 
 ---
 
@@ -229,10 +229,10 @@ His opponent. Belus wants him gone and tried; Draskin wants to live. **Neither i
 reads Belus's refusal to reaffirm exactly right. He misreads what Belus's Tower can do. See `People/Kandor
 Belus.md`.
 
-### Irene Valanar, born Umberlow
+### Irene Umberlow
 
-He has never met her and never does. He chooses her house to hide his money in without knowing it is hers, and
-she finds him in her books.
+He has never met her and never does. He chooses her house to hide his money in, and he is undone because she is pleased
+with the deposit and tells a friend.
 
 ### Onyx, Amethyst, and the implicated Ilhamori
 

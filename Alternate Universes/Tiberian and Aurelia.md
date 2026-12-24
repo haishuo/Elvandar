@@ -1,4 +1,11 @@
-# Tiberian and Aurelia — Alternate Universe
+# Tiberian and Aurelia — Development File
+
+> **The marriage is canon since 2026-12-24, and this file is not its source.** Canon is `People/Aurelia Alric.md`, the
+> [novella outline](../Novella%20-%20Irene%20and%20Aurelia/novella_outline.md), `Offstage/The Marriage of the Tiger Prince.md`
+> and the Book 8 and 9 outlines. **Where this file differs, they govern**: here Irene is absent, the courtship is Aurelia's from the
+> start, and the Orb Weaver finds Draskin. It is kept as the record of how Aurelia was developed. Cite the canon files instead.
+>
+> *The original note, from before the ruling, follows.*
 
 > **NON-CANON.** Nothing in this file is series canon, and nothing in it overrides a character sheet, an
 > outline or `Offstage/`. **Canon is unchanged: Tiberian Valanar marries Irene Umberlow between Books 7 and

@@ -1,6 +1,9 @@
 # Tiberian's Wife: Irene Umberlow or Aurelia Alric — Decision Document
 
-> **DECIDED 2026-12-06: Irene stays. By a hair.** Canon is unchanged: Tiberian marries Irene Umberlow
+> **REVERSED 2026-12-24: Tiberian marries Aurelia, and Irene stays in the story as her friend. See §11.** Everything
+> below, §10 included, is kept as the record.
+>
+> *The earlier ruling:* **DECIDED 2026-12-06: Irene stays. By a hair.** Canon is unchanged: Tiberian marries Irene Umberlow
 > between Books 7 and 8 (`Offstage/The Marriage of the Tiger Prince.md`). The author's ruling and its reason
 > are in §10. Everything above §10 is the comparison as it stood when he ruled, kept as the record; §8 argued
 > for Aurelia and was overruled. The Aurelia material is in `Alternate Universes/Tiberian and Aurelia.md`,
@@ -271,3 +274,20 @@ hers are what carry it. That is a cost canon pays knowingly, not a contradiction
 long conversation is still owed (master list §7). The Aurelia AU is not a backlog and is not to be reconciled
 with canon. Aurelia's canon sheet (`People/Aurelia Alric.md`) is unaffected: in canon she is still the girl in
 Celestine's circle who laughed.
+
+---
+
+## 11. The reversal — author, 2026-12-24
+
+**Tiberian marries Aurelia Alric. Irene loves him, loses, and becomes Aurelia's closest friend.** The comparison above
+assumed that choosing one woman meant giving up the other. Neither version considered both.
+
+**The author's reason comes first.** With Irene as his wife, everyone in and around the Valanar family is extraordinary, and
+the implication is that only the extraordinary are suitable. Tiberian is not interviewing candidates for an imperial ministry.
+He is looking for a wife, and what matters is whether they will grow old together.
+
+**What decided §10 no longer decides it.** Draskin is still undone by his own choice of bank. The bank belongs to the Crown
+Princess's friend, which is a smaller coincidence than the Crown Prince's wife.
+
+**What it costs.** Irene is almost absent from the nine books; the partnership marriage goes; so does *The Ledger*, which was
+written to give Irene a place in Book 8. The version in which he marries her is kept whole in `Tiberian and Irene.md`.

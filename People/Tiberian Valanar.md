@@ -181,10 +181,11 @@ for a moment**; do not write him doing so. Kess and the Arol Batae know within t
 are executed. **It is not the first attempt on his life, nor the last**; a target on him is an ordinary fact
 of who he is. Account in `Offstage/The Children of the Great Hunt.md`.
 
-**He marries Irene Umberlow before Book 8.** His parents want him married, and he goes to the balls
-willingly and hopefully, until a dozen of them have worn him down. He escapes the thirteenth to the harbor,
-sees Irene in the middle of a deal, and goes back until he finds her. [The Marriage of the Tiger Prince](../Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md)
-records the courtship.
+**He marries Aurelia Alric before Book 8.** *(Author's ruling, 2026-12-24.)* His parents want him married, and he goes to
+the balls willingly and hopefully, until a dozen of them have worn him down. He falls for Irene Umberlow on a quay, courts
+her with Aurelia's advice, and takes a long time to notice which of the two he is in love with.
+[The Marriage of the Tiger Prince](../Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md) and the
+[novella outline](../Novella%20-%20Irene%20and%20Aurelia/novella_outline.md) record it.
 
 ---
 
@@ -229,16 +230,9 @@ authority; here he is given it, and spends it holding a line he wants to cross.
 
 She's not wrong. Tiberian's compassion-fury, the defining synthesis of his character, is precisely what the Provosts should be afraid of. But the rescue requires Melina's intelligence work to locate their parents — spy thriller investigation, piecing together the truth about the Globehall — and when Tiberian reaches Xion and Elara, the three of them face the same impossible choice: how to end the horror of the Globehall without becoming monsters themselves.
 
-**He learns about the Orb Weaver in Book 8, from his sister.** *(Author's ruling, 2026-12-24.)* Irene finds it and
-will not keep it from him, because they vowed at their wedding to keep no secrets, so Melina comes to him and tells
-him herself, the same day. She also tells him that she left it out when she told him everything about the
-conspiracy against his life. With his parents
-missing, the rescue comes first, and he says so himself: he sets the questions aside until
-their parents are home, asks only whether the Orb Weaver can find them, and trusts her provisionally, *for
-now*. As she turns to go he asks her, as a son and not as a prince, to find them. What he decides afterward is
-the long conversation he has promised her, and it is open. The rescue he wants to lead is paid for by the Crown, and he can authorize that himself; what he cannot
-do is hide it from Uratha, and the money moves through the Orb Weaver's channels, which she now keeps. See
-`People/Irene Umberlow.md` and the Book 8 outline, *The Ledger*.
+**He never learns about the Orb Weaver.** *(Author's ruling, 2026-12-24; replaces the Book 8 disclosure.)* Melina tells him
+the search and the rescue's money are being handled, and he believes her, because that has always been good enough for him.
+He can authorize the Crown's money himself; he does not ask how Nessa hides it.
 
 ---
 
@@ -249,7 +243,7 @@ do is hide it from Uratha, and the money moves through the Orb Weaver's channels
 The emotional core of his life. Born hours apart after the Compact War, inseparable ever since. Melina is his strategic conscience — the analytical mind that tempers his aggressive instincts, the voice that asks whether the charge is wise before he makes it. He is her push to action — the emotional force that breaks her out of analysis paralysis, the reminder that perfect planning is worthless if it never becomes action.
 
 **He calls her *Melly*** *(author's ruling, 2026-11-21)*, rarely and in earnest; so does Nessa. He first does it in Book 5's Silaris debate, and again in Book 6's
-working-late confrontation. See Melina's sheet, *What she is called*. She teases him as "Tiber the Tiger" when he needs humbling. He tells her "stop analyzing and start DOING" when she needs moving. Their complementary strengths — his boldness and her brilliance, his passion and her patience — make them a formidable team when working in concert and a dangerous liability when either operates alone.
+working-late confrontation, and once in Book 8, when he asks her to stay behind. See Melina's sheet, *What she is called*. She teases him as "Tiber the Tiger" when he needs humbling. He tells her "stop analyzing and start DOING" when she needs moving. Their complementary strengths — his boldness and her brilliance, his passion and her patience — make them a formidable team when working in concert and a dangerous liability when either operates alone.
 
 Their relationship is the evolution of their parents' partnership: Xion and Elara needed each other to change the world. Tiberian and Melina need each other to run it.
 
@@ -281,30 +275,32 @@ always done and the reason any of it worked. **Full account: `Offstage/The Takin
 Caretaker primary, Spirited Competitor secondary, reading the same priorities in the same situations.
 That is compatibility, not obedience. **Do not write her as devoted, imprinted, or owing him anything.**
 
-### Irene Umberlow (Wife)
+### Aurelia Alric (Wife)
 
-**By the time he meets her, the balls have done their work on him.** He went to the first one hoping, and
-found that every young woman there was trying to show she would suit him, which hid who she was. A dozen
-balls later he escapes to the harbor. Irene is in the middle of a deal, with no reason to perform anything
-for him; she knows who he is, nods, and goes back to her carts. **That is what makes her stand out.** He does
-not know her name, keeps going back to the berth without daring to speak to her, and learns it from the
-dockmaster. The courtship happens where she works, not in a ballroom.
+**He was looking for a wife, not an imperial minister.** Nearly everyone around him is extraordinary, and every one of
+them is somebody he works beside. Aurelia is the one he wants to go home to. He never compared her with Irene or with
+anyone, and **he should never be written weighing what a wife could do for House Valanar.**
 
-**He is happy because she is happy.** That is the register of the marriage. He does not understand half
-of what she tells him about her business, and it does not matter: she is beaming, and that is enough for
-him. He will listen for two hours to a deal he could not explain afterward. Nessa sees it before he admits it,
-watching him dance with her. See the marriage entry in `Offstage/`.
+**He is dense about it, and it is not stupidity.** He says what he means, so he assumes others do. She tells him she is
+happy to help him court Irene, and he believes her. He could not cross a quay to speak to Irene and he is completely
+comfortable with Aurelia, so he takes the first for love and the second for friendship. Technically he has chosen neither,
+and **he is not stringing anyone along.** When he finally hears himself, waiting in a garden to tell Aurelia about an evening
+he has just spent dancing with her, he goes to Irene first and tells her the truth.
 
-Her primary is Merchant, which sits last in his stack, and the shadow recorded above is the instinct for
-reserves he does not have. He does not marry her for it and should never be written thinking of her as
-an asset. It is why her talk of holding a cargo for a better offer interests him instead of boring him.
+**The same blind spot follows him into the marriage.** She says yes to a ride when she wants to paint, and it takes him
+some time to see it. He learns to insist on being told. He is happy to sit for hours while she works; he is not looking at
+the painting.
 
-**The price quarrel is his intervention shadow in miniature**: someone is overcharging her, so he goes
-and stops it. With Kess he extends freedom without being told. With Irene he has to be told, because her
-bargaining looks to him like a fight he can win on her behalf. He hears it, stays away two days thinking, comes back with a
-specific apology, and never notices that she does not return it; she does, six years later. Before the wedding gives his word to leave the restoration of House Umberlow in her hands.
-**He keeps it.** Do not write the Crown's custom drifting her way, or anyone arranging it for him. See
-[The Marriage of the Tiger Prince](../Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md) and Irene's sheet.
+**Nessa told him about the laugh at the blue dress, and later about the day Aurelia didn't laugh.** He confronted her with
+neither.
+
+### Irene Umberlow
+
+He fell for her first, and she is still his friend. **The price quarrel is his intervention shadow in miniature**: someone is
+overcharging her, so he goes and stops it. With Kess he extends freedom without being told. With Irene he has to be told,
+because her bargaining looks to him like a fight he can win on her behalf. He hears it, stays away two days, comes back with a
+specific apology that he worked out himself, and never notices that she does not return it; she does, six years later. **He
+learns to ask.** Do not write the Crown's custom drifting her way, or anyone arranging it for him.
 
 ### Kai
 

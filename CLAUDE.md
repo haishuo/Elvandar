@@ -479,6 +479,7 @@ Templates/           document patterns
 Tools/               royalroad_export.py — regenerates every Royal Road/ folder
                      sync_art.sh — moves images between the repo and Backblaze B2
 Character Art/       Structured visual archive. README tracked; raster files live in B2. See below.
+Novella - Irene and Aurelia/  companion novella between Books 7 and 8 (working title); outline only
 Offstage/            canon not in the nine novels, one file per story — see below
 Alternate Universes/ NON-CANON. Explicit what-ifs the author is developing; never cited as canon
 Names.md                     the cast register — every named person, Books 1-9; check before coining
