@@ -3713,6 +3713,15 @@ that is the point. The First Counselor is not the High Chancellor, and the advis
 
 **Still open:** the franchise implied by B3 ch1; both Warrens-chair questions (§2); which ministries Elara restores.
 
+### What Melina got wrong about the lieutenants — author's ruling, 2026-12-23
+
+She assumed that when Ronas died his lieutenants would all want to be **Ronas**. A good many only wanted to be
+**Haskel** (`Offstage/The Two-Day Murderer.md`): to do as they pleased with nobody to stop them. The first kind wants a
+position and can be bargained with. The second has what he wants the moment Ronas is dead. Single source:
+`book6_outline.md`, Act III. **This refines the 2026-08-02 diagnosis and does not replace it.** The outline had said
+these men had *stopped wanting things*; it now says they already have the only thing they wanted. The violence is still not
+*for* anything. *Haskel* is shorthand for the drafter and never appears in the novels.
+
 ## 7. Open questions
 
 **Uratha after Book 8.** The crisis is settled through the failed removal vote, the Ilhamori approach to Belus, Draskin's proposed unanimity amendment, Belus's failed strike on the Ivory Tower and Draskin's declaration that he is in rebellion ([Book 9](Book%209%20-%20Fair%20Game/book9_outline.md)). What follows remains open: whether Belus escapes, how the four other Towers answer, what Balisha does, and how it ends.

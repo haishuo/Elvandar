@@ -140,6 +140,10 @@ think **I** am weak."*
 always right while Ronas lived. At the taps he takes Tiberian for a safe target and does, once, what the murderer did
 for two days. What explains his survival also explains his death.
 
+**What Melina Valanar gets wrong in Book 6.** She expects Ronas's lieutenants to want to be Ronas. A good many of them
+only want to be Haskel. While Ronas lived, wanting that lasted two days; once he is dead, nobody sends the dozen men with
+clubs. *(Author's ruling, 2026-12-23. Full account: `Book 6 - Necessary Measures/book6_outline.md`, Act III.)*
+
 ## The chain of false self-images
 
 - Ronas pretends to be what Bittek is: a man without compassion.

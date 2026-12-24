@@ -12945,3 +12945,7 @@ Author's ruling: *Dermir* is the native word for **Slaver King**, not a house na
 - **Conformed:** `People/Ronas Dermir.md`, six language files, `houses_of_kahaan.md`, `Names.md`, `CLAUDE.md` and the master list. No chapter prose, beat draft or Royal Road file changed.
 
 **How he got it, same day.** Author's ruling: other people called him *Dermir* first, as an insult in the manner of *King of Thieves*, because the Warrens has no monarchy. Ronas was not embarrassed and took it as his name. This replaces the line that he declared the title himself. Conformed: Ronas's sheet (two places), `Offstage/The Forming of the Coterie.md`, four language files, `houses_of_kahaan.md`, `CLAUDE.md` and the master list. No prose changed.
+
+### 2026-12-23 - What Melina got wrong about the lieutenants
+
+Author's ruling: she assumed Ronas's lieutenants would all want to be Ronas, and a good many only wanted to be Haskel. Added to `book6_outline.md` (Act III), with the consequence on `People/Melina Valanar.md` and a pointer in `Offstage/The Two-Day Murderer.md`. The outline and her sheet each had a sentence saying these men had *stopped wanting things*; both now say they already have the only thing they wanted. No prose changed.
