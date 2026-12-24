@@ -26,10 +26,10 @@ since the Rending. A house whose motto is *From Earth, Abundance* has earth agai
 
 The ancestral portraits are commissioned or restored wherever possible, **with one conspicuous exception.** Among them hangs a
 small one of Lady Kemvimore, Xion's mother. It is the portrait Rosik kept in a locked room, and it came out when the estate
-became a hospital. *(Author's ruling, 2026-12-24.)* **She is on the wall and he is not.**
+became a hospital. Xion kept it in the years between. **It was Rosik who could not bear to look at it, not Xion.** *(Author's
+rulings, 2026-12-24.)* She is on the wall and Rosik is not.
 
-The name *Rosik*
-quietly disappears from both Kemvimore and Valanar naming traditions. Nobody decrees it.
+The name *Rosik* quietly disappears from both Kemvimore and Valanar naming traditions. Nobody decrees it.
 
 Asked about their infamous ancestor, a modern Kemvimore might reply, curtly:
 
@@ -45,5 +45,5 @@ witnesses. The estate itself had become [the hospital](The%20Mira%20Fen%20Memori
 **What it is not.** Not a vindication of Rosik, whom legacy never moved (his sheet's contrast with a Founder), and not
 anyone's life's work. Xion never asked for it.
 
-**Open:** who kept Lady Kemvimore's portrait in the years between; which descendant, and when; whom Melina marries; how the charter is confirmed. Xion's own children are Valanars, and
+**Open:** which descendant, and when; whom Melina marries; how the charter is confirmed. Xion's own children are Valanars, and
 the two houses stay separate.

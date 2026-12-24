@@ -62,5 +62,5 @@ enough.** He asks for her name on the building, and the entry stops there.
 **Open:** how Irene learns of the estate; Xion's other conditions; whether he ever goes inside.
 
 **The locked room.** The conversion opens the room where Rosik kept a small portrait of his wife. It is not sold with his
-things. It hangs in the end at Oakholm, among the Kemvimores
+things. **Xion keeps it.** It was Rosik who could not bear to look at it. It hangs in the end at Oakholm, among the Kemvimores
 ([The Restoration of House Kemvimore](The%20Restoration%20of%20House%20Kemvimore.md)).

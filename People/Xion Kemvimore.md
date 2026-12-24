@@ -261,7 +261,7 @@ He was being everything Rosik was — calculating, strategic, weaponizing empath
 
 ### Hollow Victory
 
-Rosik fled into exile. House Kemvimore effectively ended — father exiled, sister dead, son disinherited. (In law only the throne could take the duchy from him, and he never pressed it; see `Offstage/The Restoration of House Kemvimore.md`. The estate becomes `Offstage/The Mira Fen Memorial Hospital.md`.) Xion remained cold throughout — distributing the stolen shadow funds to rebuild destroyed districts, coordinating the transition, doing the work of a man who has lost everything and deals with it by not stopping. His friends were alarmed. Farleen, who had always been able to read his emotions on his face, found nothing to read.
+Rosik fled into exile. House Kemvimore effectively ended — father exiled, sister dead, son disinherited. (In law only the throne could take the duchy from him, and he never pressed it; see `Offstage/The Restoration of House Kemvimore.md`. The estate becomes `Offstage/The Mira Fen Memorial Hospital.md`, and he keeps his mother's portrait from it.) Xion remained cold throughout — distributing the stolen shadow funds to rebuild destroyed districts, coordinating the transition, doing the work of a man who has lost everything and deals with it by not stopping. His friends were alarmed. Farleen, who had always been able to read his emotions on his face, found nothing to read.
 
 It was Farleen who sat with him through the worst nights. Not demanding he be okay. Just existing beside him in the darkness, waiting for the version of him she knew to come back.
 

@@ -13005,3 +13005,7 @@ On the author's ruling, the portrait from Rosik's locked room is kept when the e
 ### 2026-12-24 - The Flourish was cut because it was good
 
 On the author's reasoning, added the lead reason to `Cut Content/Bittek's Magnificent Flourish.md`: it is completely in character and the payoff is magnificent, and that is the problem, because it gives Bittek the scene. A line in the folder's README says that not fitting is not the same as being bad.
+
+### 2026-12-24 - Xion keeps his mother's portrait
+
+On the author's ruling, Xion keeps Lady Kemvimore's portrait between the hospital's founding and Oakholm: it was Rosik who could not bear to look at it, not Xion. Recorded in both Offstage entries, on Xion's sheet and in the master list. The open item is closed.
