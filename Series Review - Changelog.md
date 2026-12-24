@@ -12997,3 +12997,7 @@ No chapter prose, beat drafts or Royal Road output changed.
 ### 2026-12-24 - Rosik never looks at the portrait again
 
 On the author's approval, *"The portrait in the locked room will never be looked at again"* became *"Rosik will never look at the portrait in the locked room again"* in `book7_outline.md` and in both places on Rosik's sheet, because the hospital conversion opens that room. The hospital entry and the master list were updated to match.
+
+### 2026-12-24 - Lady Kemvimore's portrait hangs at Oakholm
+
+On the author's ruling, the portrait from Rosik's locked room is kept when the estate is converted and hangs at Oakholm among the restored house's ancestors. Recorded in both Offstage entries; the open item on the portrait is closed in the master list.

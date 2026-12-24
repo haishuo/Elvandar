@@ -1297,7 +1297,7 @@ Umberlow, a prologue and the one scene outside the two women's points of view, s
   now also admits an event that **finishes something the books left standing**.
 - **`Cut Content/` is new and non-canon.** Rejected ideas with the reason for each. First entry: Bittek's Magnificent Flourish.
 - **The locked room is opened when the estate is converted.** The Book 7 outline and Rosik's sheet now say that *Rosik* will
-  never look at the portrait again, not that nobody will. **Open:** what becomes of the portrait.
+  never look at the portrait again, not that nobody will. **The portrait hangs in the end at Oakholm**, seat of the restored house.
 
 **Successor governments (2026-11-07).** Each national profile will link to a separate government document.
 Uratha is an academic oligarchy with an elected Scholar-King. Its Council of Provosts and Ilhamori are documented in

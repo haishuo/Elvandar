@@ -59,6 +59,8 @@ and the house where she was condemned.
 close, and a hospital is a great many coins. **Nobody tells him that he is forgiven, that she would be proud, or that it is
 enough.** He asks for her name on the building, and the entry stops there.
 
-**Open:** how Irene learns of the estate; Xion's other conditions; whether he ever goes inside; and what becomes of the small
-portrait of Lady Kemvimore. The conversion opens the locked room where Rosik kept it. **He** never looks at it again. Somebody
-else can.
+**Open:** how Irene learns of the estate; Xion's other conditions; whether he ever goes inside.
+
+**The locked room.** The conversion opens the room where Rosik kept a small portrait of his wife. It is not sold with his
+things. It hangs in the end at Oakholm, among the Kemvimores
+([The Restoration of House Kemvimore](The%20Restoration%20of%20House%20Kemvimore.md)).
