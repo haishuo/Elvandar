@@ -12951,3 +12951,12 @@ Author's ruling: *Dermir* is the native word for **Slaver King**, not a house na
 Author's ruling: she assumed Ronas's lieutenants would all want to be Ronas, and a good many only wanted to be Haskel. Added to `book6_outline.md` (Act III), with the consequence on `People/Melina Valanar.md` and a pointer in `Offstage/The Two-Day Murderer.md`. The outline and her sheet each had a sentence saying these men had *stopped wanting things*; both now say they already have the only thing they wanted. No prose changed.
 
 **Ronas, same day.** On the author's approval, the two passages in `book6_outline.md` (Act III and the structural note on his fate) that said Ronas was wrong in the same way as Melina now say he understood these men and had only ever faced them with himself there to answer, including in Book 2, when he ended the violence himself. This also removes a contradiction inside the structural note, which already said the vacuum *"opens exactly the way he said it would."*
+
+### 2026-12-24 - The Balishan Desert is as big as the map says
+
+Author's ruling: the desert is large, and the illustrated map outranks the geography files, which had called it *small* and *a few miles* across. Distances were measured by hand from the scale bar on `Places/Elvandar.png` and are approximate; the figures are in the master list §6 ruling of the same date.
+
+- **`Places/elvandar_geography.md` and `Kaha'an_ Physical Geography.md`:** every small-desert line corrected. The Sentinels end about 260 miles north of Kaha'an, not 30. The Gray Wastes are about 140 miles north, not *just north* or *a short ride*. The desert file's *created in hours* now includes the year-long advance, matching `Magic/The Rending.md`.
+- **Book 3 ch11, prose:** the wasting stops in a desert *hundreds of miles away*, not *eight hundred miles away*; no edge of the desert is that far from the city. The beat draft gives no distance and needed no change. Royal Road output regenerated.
+- **`The Tor'anar_ Balisha's War-Magic Corps.md`:** the mage and the imperial couple died *in the same wave*, no longer *in the same instant*. The party was still on the road, as ch11 already shows.
+- **Checked and unchanged:** Book 7's 220 miles to the frontier and its battle a hundred miles east; the two-to-three-week caravan crossing.

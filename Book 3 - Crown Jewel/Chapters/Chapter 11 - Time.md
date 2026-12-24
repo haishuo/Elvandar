@@ -512,7 +512,7 @@ She watches them choose it.
 
 She watches them die.
 
-And then, at the very end, the seal: the Gray Gate coming back onto its seat, and out in the third season of a desert eight hundred miles away, a line where the wasting simply stops, and men on the edge of it who will spend the next twenty years thanking the Gods for it and building on the hole where the reason should be.
+And then, at the very end, the seal: the Gray Gate coming back onto its seat, and out in the third season of a desert hundreds of miles away, a line where the wasting simply stops, and men on the edge of it who will spend the next twenty years thanking the Gods for it and building on the hole where the reason should be.
 
 And the shockwave.
 

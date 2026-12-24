@@ -525,16 +525,16 @@ renamed from the pre-Rending Kaha Batae, “Imperial Guard”
 
 ### **The Dunes (The Transformed Desert / Balishan Desert)**
 
-**Overview:** The Dunes — formally the Balishan Desert — is the name given to the desert that surrounds Kaha'an on its three landward sides, created by the Rending twenty years ago. What was once the fertile heart of the Province of Kaha'an — farmland, forests, and thriving settlements — is now an arid ring of sand and rock pressed up against the city walls.
+**Overview:** The Dunes — formally the Balishan Desert — is the name given to the desert that surrounds Kaha'an on its three landward sides, created by the Rending twenty years ago. What was once the fertile heart of the Province of Kaha'an — farmland, forests, and thriving settlements — is now an arid waste of sand and rock that begins at the city walls and runs for hundreds of miles.
 
-**Extent:** The desert is small in the absolute sense (a determined caravan can cross it in days, not weeks), but it is utterly hostile, and that small extent is all the Rending was permitted by the surrounding geography. The Rending's effects stopped abruptly at certain geographical boundaries — particularly mountain ranges and major rivers — and the Balishan Desert is what remains. From Kaha'an, the desert extends:
+**Extent:** The desert is vast: roughly 600 miles from west to east, some 180,000 square miles, covering most of the old province. A caravan leaving Kaha'an needs two to three weeks to reach the far side of the sand in either direction. The Rending's effects stopped abruptly at certain geographical boundaries — particularly mountain ranges and major rivers — and the Balishan Desert is what remains. From Kaha'an, the desert extends:
 
-* **North:** A few miles of open dune to the southern terminus of the Sentinel Mountains, which form the desert's northern wall. Beyond the Sentinels lies impassable mountain country, not more desert.
-* **East:** A few miles of dune until the desert gives way to the western marches of the Erulian Principality, which annexed the former eastern provinces of Kaha'an after the Rending isolated the city.
-* **West:** A similar few miles until the desert fades into the eastern reaches of Vartonne, which annexed the former western provinces.
+* **North:** Roughly 260 miles of open desert to the southern terminus of the Sentinel Mountains, which form the desert's northern wall. Beyond the Sentinels lies impassable mountain country, not more desert.
+* **East:** Roughly 340 miles of dune until the desert gives way to the western marches of the Erulian Principality, which annexed the former eastern provinces of Kaha'an after the Rending isolated the city. The political frontier comes sooner, roughly 220 miles out, with sand on both sides of it.
+* **West:** Roughly 275 miles until the desert fades into the eastern reaches of Vartonne, which annexed the former western provinces.
 * **South:** The southern coast itself. The Azure Sea reaches Kaha'an's walls on the south side; the city's harbor opens directly onto it.
 
-The Balishan Desert is dwarfed by the great deserts of legend, but it does not need to be vast to be lethal — it only needs to encircle Kaha'an, and it does. The Golden Path threads through it east-to-west, and stepping off the Path is fatal regardless of how short the crossing.
+The Golden Path threads through it east-to-west, and stepping off the Path is fatal.
 
 **Characteristics:**
 
@@ -576,7 +576,7 @@ The Balishan Desert is dwarfed by the great deserts of legend, but it does not n
 * Follows ancient pre-Rending road network (where possible)  
 * Marked by cairns, standing stones, and way-markers  
 * Splits into branches leading to various destinations  
-* Total length varies (main western route: \~300 kilometers to nearest major settlement)
+* Total length varies (main western route: \~275 miles / 450 kilometers to the desert's edge and the nearest major settlement)
 
 **Maintenance:**
 
@@ -746,9 +746,9 @@ It is a story for those with nothing left to lose, and even for them, it is a ba
 
 ### **The Gray Wastes (also called "the Badlands" by older folk)**
 
-**Overview:** The Gray Wastes lie within the Balishan Desert, just north of Kaha'an in the open dune country between the city and the southern terminus of the Sentinel Mountains. This is where the Rending's effects were most intense and reality itself seems damaged. The desert here is not merely transformed — it's twisted. Older texts and folk songs sometimes call this place "the Badlands," and conflicting older sources locate it south of the city, but those accounts predate any reliable post-Rending survey: the Wastes are a small zone *within* the desert ring, not a separate southern region (no such region exists — Kaha'an's south side is open sea).
+**Overview:** The Gray Wastes lie within the Balishan Desert, roughly 140 miles north of Kaha'an in the open dune country between the city and the southern terminus of the Sentinel Mountains. This is where the Rending's effects were most intense and reality itself seems damaged. The desert here is not merely transformed — it's twisted. Older texts and folk songs sometimes call this place "the Badlands," and conflicting older sources locate it south of the city, but those accounts predate any reliable post-Rending survey: the Wastes are a small zone *within* the desert, not a separate southern region (no such region exists — Kaha'an's south side is open sea).
 
-**Extent:** A patch of warped land roughly the size of a large city, set in the open desert a short ride north of Kaha'an. Caravans on the Golden Path skirt it carefully. No one has thoroughly mapped its interior; the Wastes seem to resist surveying.
+**Extent:** A patch of warped land roughly the size of a large city, set in the open desert roughly 140 miles north of Kaha'an, about halfway to the Sentinels. The Golden Path runs far to the south of it, and caravans on the northern route skirt it carefully. No one has thoroughly mapped its interior; the Wastes seem to resist surveying.
 
 **Characteristics:**
 
@@ -803,7 +803,7 @@ It is a story for those with nothing left to lose, and even for them, it is a ba
 
 **Strategic Significance:** Kaha'an is more isolated than it first appears. The city sits on the southern coast — its south face opens onto the Azure Sea — but the other three sides are pinned in by the desert and what surrounds it:
 
-* **North:** A few miles of open desert, then the southern terminus of the Sentinel Mountains. The Gray Wastes lie in this corridor; the Golden Path crosses it laterally rather than running through it.
+* **North:** Roughly 260 miles of open desert, then the southern terminus of the Sentinel Mountains. The Gray Wastes lie about halfway up; the Golden Path runs well to the south of them, near the coast.
 * **East:** Desert giving way to the western marches of the Erulian Principality.
 * **West:** Desert giving way to the eastern reaches of Vartonne.
 * **South:** The Azure Sea, accessible by Kaha'an's harbor but offering only seaborne destinations and exposing the city to maritime threats.

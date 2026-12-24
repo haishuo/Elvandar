@@ -624,6 +624,8 @@ and stack were both settled 2026-11-02, so nothing on it is open.
   canonical painted map (`Places/elvandar_map_painted.png`). The Erulian file is corrected — Erulius
   sits far southeast on the Azure Sea and does **not** border Vartonne. **The other nations were never
   checked**, and nothing else records that the job was left half-done.
+  **Add to it (2026-12-24):** `elvandar_geography.md` disagrees with itself about who took Litrava's western land,
+  naming Terinok in some lines and Vartonne in others; the Kaha'an geography says Vartonne.
 - **Draskin's description in `Chapter 4 - Negotiations` may contradict `Hubris` and `The Scholar's
   Crown`.** Flagged when those chapters were drafted and never resolved. Check before Act III drafting
   reaches him.
@@ -3725,6 +3727,16 @@ these men had *stopped wanting things*; it now says they already have the only t
 **Ronas was not wrong, same day.** The outline had said his forecast failed in the same place as Melina's. It now says he
 understood these men perfectly well, but had only ever faced them with himself there to answer: one at a time, or in
 Book 2 all at once, when he was still alive to end it. His warning was true and gave nobody anything to use once he was dead. **Do not write him as mistaken about his own men.**
+
+### The Balishan Desert is large, and the map outranks the prose on distance — author's ruling, 2026-12-24
+
+It covers most of the old province, which the author pictures at about the size of Ontario. Approximate figures, read
+from the scale bar on `Places/Elvandar.png`: **600 miles** west to east; **340** from Kaha'an to the eastern edge and
+**275** to the western; **260** north to the end of the Sentinels; **140** north to the Gray Wastes; about 180,000 square
+miles. The frontier with Erulius is **220 miles** east, inside the sand. **Do not write the desert as small, or the Gray
+Wastes as a short ride from the city.** The imperial party died on the road toward the site, not at it.
+
+---
 
 ## 7. Open questions
 

@@ -30,7 +30,7 @@ He asked the corps first. They refused him — not because they doubted he could
 
 The Tor'anar suspected him before the Rending ever happened — suspected him specifically, by name, with enough confidence that Emperor Tiberan Valanar IV and Empress Lyra Valanar joined a Tor'anar intervention mission personally, rather than waiting for a report. The corps had spread wide across the province in the kind of dispersed search pattern a live, unlocated threat of that magnitude actually requires. They arrived too late. So did the imperial party.
 
-What the Tor'anar do not have, and will never have, is proof. The mage, the Emperor, and the Empress died in the same instant, in the same wave, and took the last confirming details with them. The corps has spent twenty years certain and unable to be certain — a harder thing to sit with than confirmed guilt, because there is no way to fully forgive or fully condemn a thing you cannot completely prove.
+What the Tor'anar do not have, and will never have, is proof. The mage, the Emperor, and the Empress died in the same wave, and took the last confirming details with them. The corps has spent twenty years certain and unable to be certain — a harder thing to sit with than confirmed guilt, because there is no way to fully forgive or fully condemn a thing you cannot completely prove.
 
 ### The Cost
 

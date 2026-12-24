@@ -2,7 +2,7 @@
 
 ## Continental Overview
 
-Elvandar is a single continent once unified under the Balishan Empire, now fractured into seven successor states. The continent is bisected lengthwise by the Sentinel Mountains, a north-south range that runs nearly the full height of the continent, terminating only thirty miles north of the city of Kaha'an. Across the top of the continent runs the Frost Spine Mountains, a west-east range that walls off the Frozen North — a vast expanse of taiga, tundra, and glacial peaks — from the populated lands south of it.
+Elvandar is a single continent once unified under the Balishan Empire, now fractured into seven successor states. The continent is bisected lengthwise by the Sentinel Mountains, a north-south range that runs nearly the full height of the continent, terminating roughly 260 miles north of the city of Kaha'an, at the northern edge of what is now the Balishan Desert. Across the top of the continent runs the Frost Spine Mountains, a west-east range that walls off the Frozen North — a vast expanse of taiga, tundra, and glacial peaks — from the populated lands south of it.
 
 The two ranges intersect at the continent's center, forming a great inverted "T" that has shaped Elvandari history more than any other geographic feature. The lengthwise Sentinel range divides the continent into a western half (Vartonne, Terinok in the north) and an eastern half (Gunastran, Uratha, Erulius); the only passable connection between the two halves at any season of the year lies south of the mountains, through Kaha'an.
 
@@ -17,16 +17,16 @@ The continent's coastlines:
 Like Constantinople's historical control of the Bosphorus, Kaha'an functions as the only viable land passage between the eastern and western halves of Elvandar. Three forces conspire to make this so:
 
 ### The Sentinel Wall
-The Sentinel Mountains run north–south for nearly the full length of the continent and end only thirty miles north of Kaha'an. North of Kaha'an, the range is impassable by any meaningful caravan: peaks too high, weather too violent, and what few passes exist are seasonal at best. The continent is effectively cut in half by this range, and Kaha'an sits at the southern terminus — the one geographic seam where east and west can meet.
+The Sentinel Mountains run north–south for nearly the full length of the continent and end roughly 260 miles north of Kaha'an. The range itself is impassable by any meaningful caravan: peaks too high, weather too violent, and what few passes exist are seasonal at best. The continent is effectively cut in half by this range, and the country between its southern end and the sea is the one geographic seam where east and west can meet. Before the Rending that gap was open country with roads through it, including a northern bypass that avoided the capital. Now all of it is desert, and the only road left runs through Kaha'an.
 
 ### The Balishan Desert
-Surrounding Kaha'an on its three landward sides — north toward the Sentinels' end, west toward Vartonne, and east toward Erulius — lies the Balishan Desert. Though small compared to the great deserts of the imagined world (a traveler can cross it in a matter of days, not weeks), the Balishan is utterly hostile:
+Surrounding Kaha'an on its three landward sides — north toward the Sentinels' end, west toward Vartonne, and east toward Erulius — lies the Balishan Desert. It runs roughly 600 miles from west to east and 260 from the coast to the foot of the Sentinels, some 180,000 square miles, and covers most of what used to be Litrava. A caravan leaving Kaha'an needs two to three weeks to reach the far side of the sand in either direction. All of it is utterly hostile:
 - Daytime heat exceeding 120°F (49°C)
 - No reliable surface water sources
 - Lethal sandstorms with little warning
 - Magical anomalies left over from The Rending that disorient navigation and disable mundane wayfinding
 
-The Balishan Desert is not the size of an ocean, but it is the size of a death sentence to any party that leaves the Golden Path.
+The Balishan Desert is a death sentence to any party that leaves the Golden Path.
 
 ### The Coastal Constraint
 The Azure Sea is navigable, but reaching Kaha'an by water from anywhere except its own harbor requires rounding the entire eastern half of the continent — a journey that bypasses the very thing Kaha'an is selling. The southern coast outside Kaha'an's bay is largely cliff-bound or reef-laden, the legacy of the Rending's effects on currents and seabed.
@@ -44,7 +44,7 @@ This geographical reality ensures that virtually all overland trade between the 
 
 ### Balisha (Greed)
 - **Location**: South-central Elvandar — the rump state of the fallen empire, now reduced to the walled city of Kaha'an and the Balishan Desert that surrounds it
-- **Terrain**: A walled coastal city in a small ring of lethal desert; no habitable countryside remains — the desert reaches Kaha'an's walls
+- **Terrain**: A walled coastal city in the middle of a vast and lethal desert; no habitable countryside remains — the desert reaches Kaha'an's walls
 - **Borders**:
   - North: Balishan Desert, then the southern terminus of the Sentinel Mountains
   - East: Balishan Desert, then Erulius
@@ -52,7 +52,7 @@ This geographical reality ensures that virtually all overland trade between the 
   - West: Balishan Desert, then Vartonne
 - **Major Features**:
   - The Golden Path: the only safe land route across the Balishan Desert, controlled by Balisha
-  - The Gray Wastes: the warped epicenter of the Rending, lying within the desert just north of the city
+  - The Gray Wastes: the warped epicenter of the Rending, lying within the desert roughly 140 miles north of the city
   - The harbor of Kaha'an: a deep-water port and one of the few safe anchorages on the southern coast
 - **Major City**: Kaha'an, the capital and only surviving city — former imperial capital and unavoidable trade nexus. The Province of Litrava, before the Rending, encompassed a much larger swath of fertile country now lost to the desert; many of its outlying territories were annexed by Terinok and Erulius once the desert isolated the city. The cartels' insistence that this single-city remnant still embodies the imperial state of Balisha is itself the purest expression of Greed — clinging to the whole after the substance has burned away.
 - **Historical Arc**: **Balisha** began as the “share-country” around Vartonne, widened into the name of Valan's polity and seven-province empire, and remained the portable state-name when the court moved east. After the other six provinces broke away, residual Balisha consisted principally of Kaha'an and its last province, **Litrava**. The Rending destroyed Litrava as a functioning country; Balisha survived institutionally inside the city and over its desert claim.
@@ -171,7 +171,7 @@ The Frozen North is not a successor state — there is no organized polity here 
 
 ### Mountain Ranges
 - **Frost Spine Mountains**: The west-east range that forms the southern boundary of the Frozen North. Runs nearly the full width of the continent. Walls off Terinok, the central reaches, and Gunastran from the tundra beyond.
-- **Sentinel Mountains**: The north-south range that bisects the continent. Runs from where it meets the Frost Spine in the north down to its terminus thirty miles north of Kaha'an. Separates Terinok and Vartonne (west) from Gunastran, Uratha, and the Balishan Desert (east). The Sentinels are the structural reason Kaha'an matters: they are the wall, and Kaha'an is the gate.
+- **Sentinel Mountains**: The north-south range that bisects the continent. Runs from where it meets the Frost Spine in the north down to its terminus roughly 260 miles north of Kaha'an. Separates Terinok and Vartonne (west) from Gunastran, Uratha, and the Balishan Desert (east). The Sentinels are the structural reason Kaha'an matters: they are the wall, the desert closes the gap beneath them, and Kaha'an is the gate.
 - **Mt. Karagh (the Red Mountain)**: A prominent active volcano in the upper Sentinel range. Visible smoke column on clear days; a landmark for navigation across half the continent. Home to the Bloodsworn Canton in Terinok's far east.
 - **Smokepeaks**: Central spine of Gunastran. Geothermally active.
 - **Ironwall Mountains** & **Gemspire Peaks**: Two ranges in the Northern Reaches of Erulius, mineral-rich.
@@ -189,8 +189,8 @@ The Frozen North is not a successor state — there is no organized polity here 
 ### Forests & Other Features
 - **The Whispering Forest**: Dense woodland in western Silaris, known for its unusual acoustics.
 - **Taiga of the Frozen North**: A vast pine belt across the southern Frozen North.
-- **The Balishan Desert**: A small but lethal desert ring surrounding Kaha'an. Created in hours by The Rending. The desert is bounded north by the terminus of the Sentinels, south by the coastline, and east/west by the limits of the Rending's effect (which stopped abruptly at certain geographical boundaries — the desert extends only a few miles past the city before fading back into territories now held by Vartonne and Erulius). It occupies the dead core of former Litrava, whose broader outlying territory was annexed by Terinok and Erulius after the Rending isolated the city. Its modern name is Balishan because the surviving state claims it, not because the province was called Balisha.
-- **The Gray Wastes**: A patch of warped reality within the Balishan Desert, north of Kaha'an. The epicenter of The Rending. Magic behaves unreliably; reality itself is thin here.
+- **The Balishan Desert**: A vast and lethal desert surrounding Kaha'an on its three landward sides, roughly 600 miles west to east and 260 south to north. Created by The Rending, which scoured the province in hours and then crept outward for the better part of a year. The desert is bounded north by the terminus of the Sentinels, south by the coastline, and east/west by the limits of the Rending's effect (which stopped abruptly at certain geographical boundaries — the desert extends roughly 275 miles west of the city and 340 miles east of it before fading back into territories now held by Vartonne and Erulius). The political frontier with Erulius falls short of the sand's edge, roughly 220 miles east of Kaha'an. It covers most of former Litrava, whose surviving outlying territory was annexed by Terinok and Erulius after the Rending isolated the city. Its modern name is Balishan because the surviving state claims it, not because the province was called Balisha.
+- **The Gray Wastes**: A patch of warped reality within the Balishan Desert, roughly 140 miles north of Kaha'an. The epicenter of The Rending. Magic behaves unreliably; reality itself is thin here.
 - **The Golden Path**: A maintained caravan route running west-to-east across the Balishan Desert, threading through Kaha'an. The continent's only safe overland east-west connection.
 
 ## Key Trade Routes and Connections
@@ -212,4 +212,4 @@ This combination of natural barrier (the Sentinels) and post-Rending barrier (th
 
 ---
 
-This overview matches the canonical map (`elvandar_map_painted.png`). Where individual nation files describe geography in more detail, those details should be reconciled to this overview and the map; the map is ground truth for location, the overview is ground truth for descriptive prose.
+This overview matches the canonical map (`elvandar_map_painted.png`). Where individual nation files describe geography in more detail, those details should be reconciled to this overview and the map; the map is ground truth for location, the overview is ground truth for descriptive prose. **Distances are read from the scale bar on the illustrated map (`Elvandar.png`)**, because the painted map has none; the desert figures above were measured from it by hand on 2026-12-24 and are approximate.
