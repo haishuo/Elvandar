@@ -229,12 +229,13 @@ authority; here he is given it, and spends it holding a line he wants to cross.
 
 She's not wrong. Tiberian's compassion-fury, the defining synthesis of his character, is precisely what the Provosts should be afraid of. But the rescue requires Melina's intelligence work to locate their parents — spy thriller investigation, piecing together the truth about the Globehall — and when Tiberian reaches Xion and Elara, the three of them face the same impossible choice: how to end the horror of the Globehall without becoming monsters themselves.
 
-**He learns about the Orb Weaver in Book 8, from his wife.** Irene finds it, refuses Melina's request to keep
-it from him, and tells him, because they vowed at their wedding to keep no secrets. He also learns that
-Melina left it out when she told him everything about the conspiracy against his life. With his parents
-missing, the rescue comes first, and he says so himself: he goes to Melina, sets the questions aside until
+**He learns about the Orb Weaver in Book 8, from his sister.** *(Author's ruling, 2026-12-24.)* Irene finds it and
+will not keep it from him, because they vowed at their wedding to keep no secrets, so Melina comes to him and tells
+him herself, the same day. She also tells him that she left it out when she told him everything about the
+conspiracy against his life. With his parents
+missing, the rescue comes first, and he says so himself: he sets the questions aside until
 their parents are home, asks only whether the Orb Weaver can find them, and trusts her provisionally, *for
-now*. Before he leaves he asks her, as a son and not as a prince, to find them. What he decides afterward is
+now*. As she turns to go he asks her, as a son and not as a prince, to find them. What he decides afterward is
 the long conversation he has promised her, and it is open. The rescue he wants to lead is paid for by the Crown, and he can authorize that himself; what he cannot
 do is hide it from Uratha, and the money moves through the Orb Weaver's channels, which she now keeps. See
 `People/Irene Umberlow.md` and the Book 8 outline, *The Ledger*.

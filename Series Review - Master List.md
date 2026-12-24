@@ -3097,7 +3097,7 @@ the balls is kept and placed at the worn-down end of the balls. The dinner is re
 
 **The wedding vow** (author's ruling): **no secrets from one another.**
 
-**Irene tells Tiberian** (`book8_outline.md`, *The Ledger*). Melina brings her in and asks her to keep the
+**Irene tells Tiberian** *(superseded in part 2026-12-24: Melina tells him; see the next entry)* (`book8_outline.md`, *The Ledger*). Melina brings her in and asks her to keep the
 Orb Weaver from Tiberian. **Irene refuses**: she will not lie to her husband, she thinks he may surprise
 Melina, and with his parents missing there will never be a better time. *If you won't tell him, I will.*
 She tells him. **It costs her Melina**, and what grows between them is professional respect. Tiberian also
@@ -3111,13 +3111,23 @@ Characteristics*.
 vow); the Book 8 outline (*The Ledger*, the rescue, the structural note, and the stale *no money trade*
 phrase); the Irene, Tiberian, Melina and Nessa sheets; *Basic Physical Characteristics*.
 
+### Melina tells Tiberian herself — author's ruling, 2026-12-24
+
+**Irene still forces it; Melina does the telling** (`book8_outline.md`, *The Ledger*). The old version skipped a step:
+*if you won't tell him, I will* offers Melina a choice, and she never made it. Now she asks Irene for time, until
+their parents are home; Irene refuses even one night; and Melina goes to Tiberian the same day. She would not have
+volunteered it, but once he is certain to know, he hears it from her. She states the conspiracy omission herself, once.
+**What she does not tell him:** that the ringleaders' list also protected her. `Offstage/The Children of the Great
+Hunt.md` says nobody ever learns that, and it stands; she knows she is leaving something out again. **It still costs
+Irene Melina.** The author's dialogue is unchanged, but Melina is now the one leaving when he says *please find them*.
+
 ### Tiberian puts it off, and *Melly* — author's ruling, 2026-11-21
 
-**After Irene tells him, Tiberian goes to Melina and defers the reckoning** (`book8_outline.md`, *The
+*(Staging revised 2026-12-24: she comes to him.)* **After Melina tells him, Tiberian defers the reckoning** (`book8_outline.md`, *The
 Ledger*). A long silence; then he sets the priority himself: a million questions, but their parents are
 missing, and once they are home *we are having a long conversation, Melly.* She understands and does not
 bargain. He asks only whether the Orb Weaver can find them; she does not know, but it may be their best
-chance. *"Good enough. For now."* (trimmed from *"Good enough for me. For now."*). He turns back from the
+chance. *"Good enough. For now."* (trimmed from *"Good enough for me. For now."*). He stops her at the
 door: *"Melly… please find them."* *"That's the plan,"* which is not a promise. **Irene is not in the room.
 The omission is not argued in this scene**; the *million questions* hold it. Rule 3 is why: the rescue keeps
 its single drive.
@@ -3248,7 +3258,7 @@ the parents off. When they do not return, Irene notices that nobody changed the 
 the extension was not Elara's. **She finds the Orb Weaver by its money** when it is pushed abroad to buy
 information inside Uratha, reads it as treason, and **takes it to Melina, not Tiberian**. Nessa's
 informant cover is useless before a palace audience, and Melina brings her in. **Her original terms are superseded (2026-11-21):**
-she refuses to keep it from Tiberian and tells him; see *Irene tells Tiberian* below. **The Crown pays for the rescue** (author's ruling 2026-11-20): the imperial treasury's money, not
+she refuses to keep it from Tiberian, and Melina tells him; see *Melina tells Tiberian herself* below. **The Crown pays for the rescue** (author's ruling 2026-11-20): the imperial treasury's money, not
 Umberlow's or the Orb Weaver's, made invisible to Uratha by Irene. It is paid for
 through channels she keeps. **After the book she keeps the Orb Weaver's books without being an active
 member, and the Orb Weaver and House Umberlow never touch.** She does not find the Globehall, is not at

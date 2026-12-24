@@ -161,10 +161,11 @@ visit herself, someone would have changed the return arrangements, and nobody di
 **She finds the Orb Weaver by its money.** Pushed abroad to buy information inside Uratha, the
 brokerage moves coin and goods east, and the trail lands in Irene's field. She reads it as treason in
 the household and **takes it to Melina, not to Tiberian**, because she knows what he does with a
-problem. Melina brings her in, and asks her to keep it from Tiberian. **Irene refuses.** On their wedding day
-she and Tiberian vowed to keep no secrets from each other, and she will not lie to her husband. She tells
+problem. Melina brings her in, and asks for time: she will tell Tiberian once their parents are home. **Irene refuses.** On their wedding day
+she and Tiberian vowed to keep no secrets from each other, and she will not lie to her husband, not even for a night. She tells
 Melina she thinks he may surprise her, and that with his parents missing there will never be a better time;
-*if you won't tell him, I will*. **And she tells him.** *(Author's ruling, 2026-11-21.)* She puts the
+*if you won't tell him, I will*. **Melina tells him herself, the same day.** *(Author's rulings, 2026-11-21 and
+2026-12-24.)* What Irene needs is that he knows, not that she is the one to say it. She puts the
 Orb Weaver's foreign payments on a sound footing. **The rescue is paid for by the Crown**, and her part
 is making the Crown's money invisible to Uratha, through the Orb Weaver's channels, which she now keeps. None of it is
 Umberlow money. Full placement in `Book 8 - Shattered Mirror/book8_outline.md`, *The Ledger*.
@@ -172,7 +173,7 @@ Umberlow money. Full placement in `Book 8 - Shattered Mirror/book8_outline.md`, 
 **She stays in Kaha'an through the rescue** because its money runs through the channels she keeps. She does not hold
 the chair; Melina does.
 
-**What it costs her is Melina.** A few months into the family, she defies the most dangerous woman in the
+**What it costs her is Melina.** A few months into the family, she forces the hand of the most dangerous woman in the
 palace when the family most needs to hold together. She does it because she hates hypocrisy, because the
 marriage began with *he should have asked*, and because Melina is now asking her to decide what Tiberian
 can be trusted with. What grows between the two women afterward is professional respect, not sisterly
@@ -267,7 +268,7 @@ to wait. If they were given the same unsettled account, Irene's first question w
 pay and by when. Melina's would be what else stops working if the money fails to arrive. They
 could give each other better questions. The wedding gives them a family relationship. **What grows
 between them is professional respect rather than sisterly closeness**, and Book 8 sets it: Irene refuses
-to keep the Orb Weaver from Tiberian and tells him herself.
+to keep the Orb Weaver from Tiberian, and Melina has to tell him.
 
 Nessa understands the price of a favor and who will pay to keep his name out of a conversation.
 Irene's knowledge comes from doing repeat business in her own name, where it matters that the
@@ -338,8 +339,8 @@ wants it and trust that she can still make the decision afterward.
    women at court. Sent to a woman whose brother the Crown had just executed, it would be a different
    act by a different person. Keep it at the betrothal.
 7. **She does not keep the Orb Weaver from Tiberian.** They vowed at their wedding to keep no secrets, and
-   when Melina asks her to keep this one she refuses and tells him herself. Never write her keeping it, and
-   never write the telling as costless: it costs her Melina's goodwill.
+   when Melina asks for time she refuses, and Melina tells him the same day. Never write Irene keeping it, and
+   never write the refusal as costless: it costs her Melina's goodwill.
 8. **The Orb Weaver and House Umberlow never touch.** No money, custom or credit passes between them.
    She keeps the brokerage's books; she does not stake her house's name on it.
 9. **She never calls Melina *Melly*.** *(Author's ruling, 2026-11-21.)* That name belongs to Tiberian and

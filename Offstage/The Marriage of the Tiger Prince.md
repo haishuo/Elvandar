@@ -365,7 +365,7 @@ doubt. In time she grew easier about asking her husband for help. The choice to 
 They married after the trial and the executions, before Book 8.
 
 **At the wedding they vowed to keep no secrets from one another.** *(Author's ruling, 2026-11-21.)* Book 8
-tests the vow within months, and Irene keeps it: see `Book 8 - Shattered Mirror/book8_outline.md`, *The
+tests the vow within months, and Irene keeps it by refusing to stay silent: see `Book 8 - Shattered Mirror/book8_outline.md`, *The
 Ledger*.
 
 **What depends on it.** Irene enters Book 8 as Tiberian's wife and as a major character, and the book
