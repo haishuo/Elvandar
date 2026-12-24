@@ -35,7 +35,7 @@ Second Name.”
 | **Kael Issamil** | 1–3, 5–6 | Diagnostic Engineer; reform group. *"Sa Ko Ren might"* | Balishan |
 | **Silvanno Larannas** | 1–3 | Founded the reform group seven years before Book 1 | Balishan |
 | **Tania Larannas** | 1–3 | Coterie | Balishan |
-| **Ronas Dermir** | 1–8 | Head of the Slaver cartel; the Warrens' power | Proto-Balishan |
+| **Ronas Dermir** | 1–8 | Head of the Slaver cartel; the Warrens' power. *Dermir* is a title, not a surname | Balishan — *"Slaver King"* |
 | **Sa Ko Ren** | 1–3, 5 | The Iron Lady. Iron cartel, Coterie. **She/her** | Far Eastern |
 | **Mistress Janice** | 1, 3 | Warrens. Calls Xion *Fen*, never anything else | Balishan *sar* + Janice UNK |
 | **Mira Fen** | 1–2, 7 | **The apothecary at the Kemvimore estate — not Xion's mother.** Raised him after his mother died in the Rending and taught him healing in secret for years. Executed by Rosik when Xion was fifteen, on two words, with Xion in the room. *Fen* is her occupational byname, the common herb-worker trade, and the source of his alias; it is not a house or family name | Mira UNK; *fen* CON substrate; also *len* “healer” |

@@ -156,7 +156,8 @@ Modern Balishan.
 - **Vartonne** is now the first controlled mixed form: CON *vart* “confluence, meeting-center” + borrowed
   LOL *onna* “established settlement.” **Marresonne** shares the settlement head but uses the LOL coastal
   stem *marreth*; it is not assigned a substrate root merely because the ending matches.
-- **Tam, Jorik, Brennek, Vesk, Dermir,** and other Balishan-common forms remain legitimate candidates for
+- **Dermir** is a substrate compound: CON *der* “take a person captive” + *mir* “one who rules,” “Slaver King.”
+- **Tam, Jorik, Brennek, Vesk,** and other Balishan-common forms remain legitimate candidates for
   substrate inheritance, ordinary Surface-Halauric development, or mixtures of both. Their period label
   does not decide the route.
 

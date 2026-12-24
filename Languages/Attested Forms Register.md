@@ -115,7 +115,7 @@ here may later resolve as INH, SUB, HIE, NEO, or MIX.
 | **Kael Issamil** | P1 | Balishan scholar with granted/family house name | Both halves UNK |
 | **Silvanno Larannas** | P1 | Balishan noble | Given name UNK; house INH / SUB / MIX |
 | **Tania Larannas** | P1 | Balishan noble of the same house | Given name UNK |
-| **Ronas Dermir** | P1 | Warrens commoner who took a house-shaped second name | Given name UNK; *Dermir* is socially house-register, route UNK |
+| **Ronas Dermir** | P1 | Warrens commoner with a self-given title as byname | Given name UNK; CON *der* “take captive” + *mir* “one who rules” = *Dermir* /ˈder.mir/ “Slaver King.” Not a house or family |
 | **Mistress Janice** | P1 | Balishan commoner with honorific plus one name | CON *sar* /sar/ + *Janice* UNK; English *Mistress* supplies gender, not Balishan morphology |
 | **Mira Fen / Master Fen / Xion Fen** | P1 | Occupational byname, working alias, and exceptional official name-entry | *Mira* UNK; CON *fen* /fen/ “prepare plant remedies; herb-work” survives unchanged and zero-derives the practitioner “herb-worker/apothecary.” *Master Fen* is *sar Fen*. Mira and Xion are also *len* “healers”; *Fen* is not a house or family. |
 | **Tam** | P1 | Balishan commoner, one name | UNK |
@@ -507,7 +507,7 @@ children, while individual charters decide succession. No universal gender or bi
 
 Fossil ***-annas*** /an.nas/ gives *Lar-annas*, “descendants or issue of Lar,” but is no longer productive.
 House names otherwise share the legal slot rather than a suffix: native opaque *Kemvimore* and ***Hadris***
-/ˈhad.ris/, neo-Halauri *Valanar*, foreign *Sa Ko Ren*, stolen *Dermir*, exceptional *Fen*, and
+/ˈhad.ris/, neo-Halauri *Valanar*, foreign *Sa Ko Ren*, exceptional *Fen*, and
 reader-translated *Greystone* all reach it by different routes.
 
 ***Hadris*** replaces P1 ***Valorian*** after a complete blast-radius check. *Valorian* falsely appeared

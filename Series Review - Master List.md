@@ -1035,7 +1035,7 @@ bear its name; he can later enter Valanar at marriage without changing his ances
 
 Fossil patronymic ***-annas*** /an.nas/ gives *Lar-annas*, “descendants or issue of Lar,” but is no longer
 productive. House names share a legal slot rather than a noble suffix: opaque native *Kemvimore* and
-***Hadris*** /ˈhad.ris/, neo-Halauri *Valanar*, purchased *Darfi*, foreign *Sa Ko Ren*, stolen *Dermir*,
+***Hadris*** /ˈhad.ris/, neo-Halauri *Valanar*, purchased *Darfi*, foreign *Sa Ko Ren*,
 exceptional *Fen*, and reader-translated *Greystone* reach it through different histories.
 
 **Tobias Valorian is now Tobias Hadris.** *Valorian* falsely implied kinship with *Valanar* and worsened
@@ -1373,8 +1373,10 @@ house her father bought, and that is the rule illustrating itself rather than an
 **The books were already doing this** — every commoner in `Names.md` already went by one name, and the file
 had argued the point for Garrin a week earlier without noticing it was a rule. Three exceptions existed and
 all three are resolved: **Tam** and **Arlo** lost their surnames (four prose lines, all Book 1), **Bittek**
-lost his before a word of Book 6 was written, and **Ronas Dermir** keeps *Dermir* because he took it, the
-same act as taking *Slaver King* and the earlier of the two.
+lost his before a word of Book 6 was written, and **Ronas Dermir** keeps *Dermir* because it is not a
+surname: it is the native word for **Slaver King**, the title he gave himself. *(Author's ruling, 2026-12-23,
+replacing the first account, in which he had stolen a house name.)* He was only *Ronas* until he consolidated the
+gangs, and a successor could claim the title. That is available to Book 6 and has not been adopted.
 
 **The load-bearing half is *Fen*, and it is not a surname.** It is the common word for herb-work — *Mira Fen*
 is *Mira the herb-woman*, and *Master Fen* was always a job rather than a name. **No prose changed for it**;

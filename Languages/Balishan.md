@@ -371,8 +371,7 @@ ancestry.
 House names share a legal slot, not a linguistic suffix. *Kemvimore* and ***Hadris*** /ˈhad.ris/ are
 opaque native charter-names; *Larannas* preserves fossil patronymic *-annas* “descendants of Lar”;
 *Valanar* is a human neo-Halauri prestige dynasty; *Sa Ko Ren* is a foreign name recognized whole;
-*Dermir* is an ungranted name Ronas forced into social fact; and *Greystone* is a reader-translation whose
-native transparent compound remains uncoined.
+and *Greystone* is a reader-translation whose native transparent compound remains uncoined.
 
 ## Names and social structure already settled
 
@@ -391,7 +390,8 @@ native transparent compound remains uncoined.
 - *Len* “healer” and learned *sathen* “physician” overlap; neither is a rank above the other.
 - Practical-site *-um* distinguishes *lenum* “clinic” and *fenum* “apothecary workplace” from the people
   who practice there.
-- *Dermir* is a house name Ronas took without grant.
+- *Dermir* /ˈder.mir/ is a title, “Slaver King,” from *der* “take captive” + *mir* “one who rules.” It is Ronas's
+  byname and not a House name.
 - The protected forms **Xion, Elara, Valanar, Kemvimore, and Rosik** must survive the reconstruction.
 - Their inherited etymologies remain testable; protecting a form does not protect a speculative root.
 

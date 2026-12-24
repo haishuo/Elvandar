@@ -221,7 +221,7 @@ Full historical account: `Offstage/The First Charge of the Long Knives.md`.
 | **Farleen** | Proto-Balishan | Native human given name |
 | **Melina** | Old Halauri | *Mel-* (honey, sweetness) + *-ina* (feminine name suffix). A Halauri-register personal name, fashionable among Balishan nobility |
 | **Fen** | CON substrate > Modern Balishan | **FEN**, /fen/. CON *fen* means “prepare plant remedies; herbal medicine as skilled work.” Zero derivation supplies both craft and practitioner. It is not general “healer”: *Mira Fen* is Mira identified as the herb-worker. There were other *fen*; English may pluralize the translation, but no native plural suffix is implied. See **Who Gets a Second Name**, below |
-| **Dermir** | Proto-Balishan | A house name on a man entitled to none. Ronas took it, the way he took *Slaver King*, and enforced it by being who he is |
+| **Dermir** | CON substrate > Modern Balishan | **DER-meer**, /ˈder.mir/. *der* “take a person captive” + *mir* “one who rules”: **Slaver King**. A title Ronas gave himself, used as his byname. It sounds like a house name and is not one. See **Dermir is a title**, below |
 | **Sa Ko Ren** | Far Eastern | Three-monosyllable structure marks origin outside the old imperial linguistic zone |
 | **Greystone** | Modern Balishan translated name | Reader-facing semantic translation of a transparent charter-name; the native sound-form remains uncoined |
 
@@ -248,8 +248,7 @@ male-preference, or firstborn rule to which Rosik, Tania, and Xion must be excep
 
 House names share the legal slot, not one suffix. They can preserve opaque native names (*Kemvimore,
 Hadris*), fossil patronymics (*Larannas*), neo-Halauri prestige formations (*Valanar*), recent purchased
-grants (*Darfi*), complete foreign names recognized in Kaha'ani law (*Sa Ko Ren*), or a stolen house-shaped
-name (*Dermir*). Semantically transparent House names may be translated for the reader, as *Greystone* is;
+grants (*Darfi*), or complete foreign names recognized in Kaha'ani law (*Sa Ko Ren*). Semantically transparent House names may be translated for the reader, as *Greystone* is;
 opaque names remain in their in-world sound-shapes.
 
 This is not a rule the books had to be bent to fit. **They were already written this way** and nobody noticed: *Cullen, Korvin, Jorik, Varris, Vex, Rykan, Sela, Deshan, Deshi, Old Taren, Grandmother Shira, Brennek, Ormuth, Lira, Garrin, Bittek* — every commoner in the register goes by one name. The rule was reverse-engineered from the practice, not imposed on it.
@@ -268,11 +267,19 @@ The English words are broader than this one native title. Noble *young master*, 
 *master of the Shadow Corps*, achieved mastery grades, and the Long Knives' unique *Mistress* do not
 establish uses of *sar*; their Balishan forms remain uncoined.
 
-### Ronas Dermir took his
+### Dermir is a title
 
-*Dermir* is a house name on a man with no house. He was a slaver lieutenant in the pre-Rending Slums who took a name the way he took the title of **Slaver King** — `People/Ronas Dermir.md`: *"The title was not granted by anyone — there was no one to grant it. He declared it, and then he enforced the declaration by being who he was."* Both are the same act, and the name is the earlier one. Nobody in the Coterie has ever said so out loud, which is its own kind of acknowledgement.
+*Author's ruling, 2026-12-23. It replaces the 2026-08-21 account, in which* Dermir *was a house name Ronas had stolen.*
 
-**The one line that already knew.** B1 ch18, Ronas to Xion: *"Also heard you been callin' yourself Master Fen down here. Patchin' people up. **Got yourself a name off it.**"* Read it literally. The only two men in Kaha'an who took their names off the work are in that room, and one of them is pointing it out.
+**Dermir is the native word for Slaver King.** *Ronas Dermir* is *Ronas the Slaver King*, exactly as *Mira Fen* is *Mira the herb-woman*. He has one name, like every other commoner. The English title and the native word are the same title, and he gave it to himself: *"The title was not granted by anyone — there was no one to grant it. He declared it, and then he enforced the declaration by being who he was."* (`People/Ronas Dermir.md`)
+
+The word joins two Ancestral Continental roots, modifier before head: ***der*** /der/, “take a person captive,” and ***mir*** /mir/, “one who rules.” The /rm/ sits across the compound boundary. This *mir* is unrelated to the Urathan numeral *mir*, “thousand”; they only sound alike.
+
+**It sounds like a house name, and both halves of the city hear what they expect.** The Warrens hear a title. The Noble District hears a surname he has no right to. The Coterie has seated him under it for twenty years, and nobody has raised the point.
+
+**He was only *Ronas* until he had consolidated the gangs**, in the years after the Rending. Narration may call him Ronas Dermir at any date, but no one before then should. And because it is a title, someone else could claim it after him, which a family name would not allow. Nobody has been written doing so.
+
+**The one line that already knew.** B1 ch18, Ronas to Xion: *"Also heard you been callin' yourself Master Fen down here. Patchin' people up. **Got yourself a name off it.**"* Read it literally. Two men who are called by their work are in that room, and one of them is pointing it out.
 
 ### Fen was never a surname
 

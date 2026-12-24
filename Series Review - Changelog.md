@@ -12934,3 +12934,12 @@ Eight source corrections, approved with it:
 - Book 2 ch7, prose and beat draft: "pre-imperial statute" is now "pre-Rending statute", matching Melina's *imperial law, from before the Rending*. Royal Road output regenerated.
 
 Pointers added to `Offstage/The Forming of the Coterie.md` and to the Rosik, Tania and Sa Ko sheets.
+
+### 2026-12-23 - Dermir means Slaver King
+
+Author's ruling: *Dermir* is the native word for **Slaver King**, not a house name Ronas stole. It works as *Fen* does, so the one-name rule for commoners no longer has an exception. This replaces the 2026-08-21 account.
+
+- **Coined:** CON *der* "take a person captive" and *mir* "one who rules"; *Dermir* /ˈder.mir/. Unrelated to the Urathan numeral *mir*.
+- **Chronology:** he was only *Ronas* until he consolidated the gangs after the Rending. His sheet had him carrying the name for thirty years.
+- **Kept:** it sounds like a house name, and the Coterie has never raised the point.
+- **Conformed:** `People/Ronas Dermir.md`, six language files, `houses_of_kahaan.md`, `Names.md`, `CLAUDE.md` and the master list. No chapter prose, beat draft or Royal Road file changed.
