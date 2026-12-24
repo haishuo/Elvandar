@@ -48,7 +48,7 @@ enough, and says so, and goes for a walk. Now she knows he will tell her.
 
 ## Between Books 7 and 8
 
-The full story is the [novella outline](../Novella%20-%20Irene%20and%20Aurelia/novella_outline.md). In short: she meets
+The full story is the [novella outline](../Novella%20-%20A%20Suitable%20Match/novella_outline.md). In short: she meets
 Tiberian in a garden during a ball, when neither is courting the other; coaches him in courting Irene; falls in love with
 him over the apology she watched him work out; tries to withdraw, and is forbidden to by Irene; and marries him. **She
 apologizes to Irene for the laugh, properly and without excuse**, once they are friends and before he chooses.

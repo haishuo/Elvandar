@@ -137,9 +137,9 @@ What follows is Uratha's civil war, seen from the side of the man who wanted to 
 
 ## Companion Novels (optional)
 
-**The Irene and Aurelia novella** *(title open; approved 2026-12-24)* is set between Books 7 and 8. Two women fall in love with
+***A Suitable Match*** *(novella; approved 2026-12-24)* is set between Books 7 and 8. Two women fall in love with
 Tiberian and become friends over it, and he marries Aurelia. Its events are canon whether or not it is ever written, and Books 8 and
-9 do not depend on a reader having opened it. [Outline](Novella%20-%20Irene%20and%20Aurelia/novella_outline.md).
+9 do not depend on a reader having opened it. [Outline](Novella%20-%20A%20Suitable%20Match/novella_outline.md).
 
 Three further optional companion books retell **Book 2, *The One You Feed*,** from other perspectives — written only if author and readers want them.
 

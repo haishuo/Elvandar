@@ -142,7 +142,7 @@ be the tallow man's price over again.** She insists on a fair contest, polices i
 ends, because every good story he tells her has Aurelia in it. When he comes to tell her, she has known for weeks: *"I was
 hoping I'd added it up wrong."* **She thought it could be won on merit, and it was never being judged.** For a woman who has
 earned everything she has, that is harder than being beaten. The story is the
-[novella's](../Novella%20-%20Irene%20and%20Aurelia/novella_outline.md); the surrounding events are in
+[novella's](../Novella%20-%20A%20Suitable%20Match/novella_outline.md); the surrounding events are in
 [The Marriage of the Tiger Prince](../Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md).
 
 **She comes to tea after the wedding**, and that is where the friendship is settled.

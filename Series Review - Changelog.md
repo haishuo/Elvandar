@@ -12978,3 +12978,5 @@ On the author's approval of the full proposal, reversed the 2026-12-06 ruling. T
 - **Also:** `Names.md`, `Story Timeline.md`, the series outline, the Book 6 outline's note on *Melly*, `The Erulian Union.md`, and the layout lists in `CLAUDE.md` and `AGENTS.md`.
 
 No chapter prose, beat drafts or Royal Road output changed.
+
+**Titled, same day.** The author chose ***A Suitable Match***. The folder is now `Novella - A Suitable Match/`, and every reference outside this changelog points at it.

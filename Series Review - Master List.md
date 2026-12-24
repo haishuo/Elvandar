@@ -1272,8 +1272,8 @@ line is **live chess imagery applied to a person**, not chess etymology.
   extraordinary are suitable. **He is looking for a wife, not interviewing candidates.** Aurelia is ordinary and that is right.
   **Never make her secretly exceptional, and never hand her a plot job to justify her.**
 - **Both women stay.** Tiberian courts Irene with Aurelia's help; both fall in love with him; Irene refuses to win by default,
-  loses, and stays Aurelia's friend. He is dense and not deceitful. The story is a **companion novella**, two points of
-  view, between Books 7 and 8: `Novella - Irene and Aurelia/novella_outline.md`. **Books 8 and 9 never depend on it.**
+  loses, and stays Aurelia's friend. He is dense and not deceitful. The story is a **companion novella**, *A Suitable Match*, two points of
+  view, between Books 7 and 8: `Novella - A Suitable Match/novella_outline.md`. **Books 8 and 9 never depend on it.**
 - **Book 8.** Irene is not in it. *The Ledger* is gone: Nessa handles the money, nobody discovers the Orb Weaver, and
   **Tiberian never learns of it.** Aurelia is at the send-off as his wife.
 - **Book 9.** Draskin still banks with House Umberlow. Irene mentions the deposit over tea, Aurelia repeats it at dinner, and
@@ -1283,7 +1283,9 @@ line is **live chess imagery applied to a person**, not chess etymology.
 - **Archive.** The marriage to Irene is kept whole in `Alternate Universes/Tiberian and Irene.md`. Reasons in `Alternate
   Universes/Tiberian's Wife - Decision.md` §11.
 
-**Open:** the novella's title; how much of Aurelia the reader sees in Melina's half of Book 8.
+**Title:** *A Suitable Match* (author's choice, same day).
+
+**Open:** how much of Aurelia the reader sees in Melina's half of Book 8.
 
 **Successor governments (2026-11-07).** Each national profile will link to a separate government document.
 Uratha is an academic oligarchy with an elected Scholar-King. Its Council of Provosts and Ilhamori are documented in

@@ -6,7 +6,7 @@ Valanar, and Empress Elara and Xion.
 
 **He marries Aurelia Alric.** *(Author's ruling, 2026-12-24; replaces his marriage to Irene.)* He courts Irene first, with
 Aurelia's help, and both women fall in love with him. **The story of the two of them belongs to the companion novella**, and
-its [outline](../Novella%20-%20Irene%20and%20Aurelia/novella_outline.md) is the source for it. This entry holds what
+its [outline](../Novella%20-%20A%20Suitable%20Match/novella_outline.md) is the source for it. This entry holds what
 surrounds it: the balls, the family, the Veys, and the scenes already written. When the novella's prose exists, *The harbor*
 and *The price* give way to it wherever it stages them.
 

@@ -185,7 +185,7 @@ of who he is. Account in `Offstage/The Children of the Great Hunt.md`.
 the balls willingly and hopefully, until a dozen of them have worn him down. He falls for Irene Umberlow on a quay, courts
 her with Aurelia's advice, and takes a long time to notice which of the two he is in love with.
 [The Marriage of the Tiger Prince](../Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md) and the
-[novella outline](../Novella%20-%20Irene%20and%20Aurelia/novella_outline.md) record it.
+[novella outline](../Novella%20-%20A%20Suitable%20Match/novella_outline.md) record it.
 
 ---
 

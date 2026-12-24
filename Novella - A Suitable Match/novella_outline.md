@@ -1,6 +1,7 @@
-# The Irene and Aurelia Novella — Outline
+# A Suitable Match — Outline
 
-> **Working title only.** The title is being workshopped with the author.
+> **Title:** the author's choice, 2026-12-24. A match is a marriage, a contest, and two people who are equals. Everyone in the
+> story is looking for a suitable one except Tiberian. **No character explains it**, or says the phrase knowingly.
 > **Status:** approved as canon by the author, 2026-12-24. No prose exists.
 
 **Narrative engine:** Two women fall in love with the same prince, and one of them insists it be a fair contest. It
