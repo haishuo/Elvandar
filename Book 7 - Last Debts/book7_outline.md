@@ -583,7 +583,7 @@ The last remnant of the cartel system's old guard dies with him. House Kemvimore
 
 **For Xion:** His father is dead. The man who trained him, groomed him, executed Mira, unleashed Ronas, got Melina killed, disinherited him, and spent years in exile plotting to kill him — that man died at the end of a spear wielded by a stranger. Xion's feelings about this are complicated and the book should respect that complexity. There is grief, because there was always a father underneath the Lord of the Grain. There is relief, because the threat is finally over. And there is something else — the recognition that Rosik died the way he lived: in motion, pursuing a goal, refusing to stop. Even at the end, he couldn't sit still with the grief.
 
-The portrait in the locked room will never be looked at again.
+Rosik will never look at the portrait in the locked room again.
 
 **For Tiberian and Melina:** They have passed the ultimate test. Not just a military threat — a personal assault on their family, by enemies who knew their weaknesses intimately. Unlike their parents, who had to compromise with the old order, the twins face no obligations to show mercy. The old order doesn't just lose — it dies completely.
 

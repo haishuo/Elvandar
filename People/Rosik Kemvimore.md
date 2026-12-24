@@ -410,7 +410,7 @@ Not in a dramatic confrontation with his son. Not in a battle of wits with Tiber
 
 The man who entered every room like gravity — who reorganized social hierarchies by his mere presence, who refused to wear a mask at a masquerade because his authority was too absolute to hide behind pretense — is killed by someone who never knew his name. The Competitor's final contest ends not with defeat but with irrelevance. He did not lose to a better opponent. He simply... didn't matter enough to notice.
 
-The portrait in the locked room will never be looked at again.
+Rosik will never look at the portrait in the locked room again.
 
 ---
 
@@ -571,4 +571,4 @@ His greatest fear is not death but being wrong. Not morally wrong — he can liv
 
 The portrait in the locked room is the only thing in Rosik's life that is not an acquisition. Everything else — the power, the efficiency, the decisive action, the ruthless pragmatism — exists in a world where *more* is the only thing that keeps the grief from reaching him. He loved one woman. She died. He responded by acquiring something so large and so endless that he never had to sit still with the loss. Twenty years later, the work has become indistinguishable from the man, and the man has become indistinguishable from the grief, and somewhere beneath all of it, a portrait gathers dust in a locked room because he cannot bear to look at it more than once a year.
 
-And then the work is taken from him, and there is nothing left to keep the grief at bay, and the man who once reorganized rooms by his mere presence dies at the end of an Arol Batae spear — killed by someone who never knew his name, in a failed assassination that was the last act of a Long Knife who couldn't stop reaching even when there was nothing left to take. The portrait in the locked room will never be looked at again.
+And then the work is taken from him, and there is nothing left to keep the grief at bay, and the man who once reorganized rooms by his mere presence dies at the end of an Arol Batae spear — killed by someone who never knew his name, in a failed assassination that was the last act of a Long Knife who couldn't stop reaching even when there was nothing left to take. Rosik will never look at the portrait in the locked room again.
