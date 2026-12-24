@@ -87,7 +87,12 @@ Irene tells her over tea about a rich new customer, and she repeats it to Tiberi
 - **Tiberian (husband).** Both are Caretaker primary, each liable to give up what they want for what they assume the other
   wants. He is the first person for whom her painting and his happiness are the same thing.
 - **Irene.** Her closest friend. Irene is the first person who refused to let her give way.
-- **Celestine.** A friend, whose cruelty she went along with until she didn't.
+- **Celestine.** Aurelia thought they were friends, and went along with her cruelty until she didn't. She took the hierarchy
+  for something they observed in public. **For Celestine it was the whole of it.** After the betrothal Celestine curtsies to
+  her in private, and Aurelia wonders for a long time what she did wrong. Lucien's execution then gives her a kinder
+  explanation, so **the truth reaches her only years later**: there was never a friendship to lose. Aurelia had her part in
+  it. She never let Celestine see the observant, dry woman behind the manner, and Celestine never looked. *(Author's ruling,
+  2026-12-24.)*
 - **Count Alric (father).** Not cruel. He thinks painting a respectable accomplishment and does not see that it is who she
   is. He wanted the match far more than she did.
 

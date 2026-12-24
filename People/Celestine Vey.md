@@ -43,6 +43,15 @@ Tiberian walks past her to Aurelia. She had mistaken Aurelia's lack of assertive
 composed outside and furious within. She was prepared to accept boredom as the price of the crown, and she would probably
 have been the most accomplished wife of the three.
 
+**Was Aurelia her friend?** *(Author's ruling, 2026-12-24.)* **Not really, and Celestine was not pretending.** She is a queen
+bee, and Aurelia was one of her circle: well-born enough, pleasant, always on her side, and never a challenge. Celestine
+would have called that friendship and meant it. She liked having Aurelia there. She never noticed that there was somebody
+behind the agreeable manner, which is why the ball took her by surprise.
+
+**So when Aurelia is raised above her, she loses a place and not a person.** She does what she did with Nessa and re-ranks her.
+At their first private meeting after the betrothal she curtsies and says *"Your Imperial Highness"* to a woman who does not
+hold the title yet (novella, beat 13).
+
 See [The Marriage of the Tiger Prince](../Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md) for the
 courtship, Lucien's arrest and the blue dress.
 
@@ -67,5 +76,7 @@ courtship, Lucien's arrest and the blue dress.
   accusation she did not deserve, and that her father feared would fall on the whole house anyway.
 - **House Vey was a hunting house**, and her father hunted before Elara's ban. She was too young to
   remember it and never saw the prey. What she thinks of it now is open; do not settle it in passing.
+- **Never explain the curtsy.** It is flawless etiquette, and whether it is spite, wounded pride or plain correctness is not
+  settled on the page. She does not mourn Aurelia, and she does not confess that she never cared.
 - Her grief is real. Let it coexist with the vanity, affection and social cruelty she brought into
   the story.

@@ -1279,6 +1279,9 @@ line is **live chess imagery applied to a person**, not chess etymology.
 - **Book 9.** Draskin still banks with House Umberlow. Irene mentions the deposit over tea, Aurelia repeats it at dinner, and
   Tiberian puts down his fork.
 - **Nessa tells Tiberian** about Aurelia's laugh at the blue dress, and later about the time Aurelia didn't laugh.
+- **Aurelia thought Celestine was her friend. Celestine was a queen bee with a pleasant hanger-on**, and was not pretending
+  otherwise. New novella beat 13, *The curtsy*, set before Lucien's arrest; tea is now beat 14 and opens on Irene's curtsy.
+  Aurelia understands only years later, outside the novella. The page never explains Celestine.
 - **Rejected:** the Great Hunt in the novella; Aurelia visiting Celestine after the executions; Irene sending Celestine the dress.
 - **Archive.** The marriage to Irene is kept whole in `Alternate Universes/Tiberian and Irene.md`. Reasons in `Alternate
   Universes/Tiberian's Wife - Decision.md` §11.

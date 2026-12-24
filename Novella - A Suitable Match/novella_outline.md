@@ -196,12 +196,42 @@ a contest she insisted on, on terms she wrote. She is too proud to complain and 
 
 Aurelia stands beside Celestine and waits to hear that he is betrothed to Irene. Celestine expects him to come to her.
 **He walks past Celestine, straight to Aurelia, and says her name.** Celestine is composed outside and furious within.
-This is her last appearance. The betrothal follows, and Aurelia's first instinct on winning is to apologize to Irene, who does not take it well.
+The betrothal follows, and Aurelia's first instinct on winning is to apologize to Irene, who does not take it well.
 
-### 13. Tea
+### 13. The curtsy
+
+*Aurelia's POV. (Author's design, 2026-12-24.)* Her first private meeting with Celestine after the betrothal, and **before
+Lucien's arrest**.
+
+> "Celestine!"
+>
+> Aurelia rose delightedly.
+>
+> Celestine curtsied.
+>
+> "Your Imperial Highness."
+>
+> "Oh, don't be ridiculous. It's me!"
+>
+> "Of course, Your Imperial Highness."
+
+**The title is early.** Aurelia is not a princess yet, and nobody owes it to her. The curtsy is perfect, so there is nothing in
+it she can object to. She is hurt, and spends a good while wondering whether she did something wrong, whether it is about
+Tiberian, and how to put it right. **She does not work it out in this book.** The page never says what Celestine means by it.
+This is Celestine's last appearance.
+
+### 14. Tea
 
 **The story skips to after the wedding.** The contest is over, the arrangement has expired, and Irene has every excuse
-not to come. **She comes anyway.** Irene sits down, and Aurelia pours. End there.
+not to come. **She comes anyway.**
+
+> "Your Imperial Highness."
+>
+> "Oh, Irene, please don't."
+>
+> "I've been practicing that curtsy for twenty minutes. You could at least have the decency to appreciate it."
+
+Irene sits down, and Aurelia pours. End there. **Nobody mentions the other curtsy.**
 
 *(It is also the table where Leowin Draskin will be caught in Book 9. The novella does not hint at it.)*
 
@@ -218,9 +248,9 @@ not to come. **She comes anyway.** Irene sits down, and Aurelia pours. End there
    understands, he acts honorably.
 5. **The friendship develops over several encounters.** Never fold the first meeting, the friendship and the apology
    into one scene.
-6. **The Great Hunt stays out.** The conspiracy, Lucien's arrest and the executions fall in the skip between beats 12 and
-   13. **The betrothal and the ball in beat 12 come before Lucien's arrest**, so that nobody humiliates Celestine in her
-   grief. See [The Children of the Great Hunt](../Offstage/The%20Children%20of%20the%20Great%20Hunt.md).
+6. **The Great Hunt stays out.** The conspiracy, Lucien's arrest and the executions fall in the skip between beats 13 and
+   14. **The ball, the betrothal and the curtsy come before Lucien's arrest**, so that nobody humiliates Celestine in her
+   grief, and so that grief cannot explain the curtsy. See [The Children of the Great Hunt](../Offstage/The%20Children%20of%20the%20Great%20Hunt.md).
 7. **Do not tip the ending.** No narration, chapter opening or side character hints that Aurelia is the one. Some readers will
    guess; they should reach the bench in beat 10 hoping they are wrong, because by then they love Irene too. The book is best
    read before Book 8, whose first morning gives it away.
