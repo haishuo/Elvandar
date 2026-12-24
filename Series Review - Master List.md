@@ -3722,6 +3722,10 @@ position and can be bargained with. The second has what he wants the moment Rona
 these men had *stopped wanting things*; it now says they already have the only thing they wanted. The violence is still not
 *for* anything. *Haskel* is shorthand for the drafter and never appears in the novels.
 
+**Ronas was not wrong, same day.** The outline had said his forecast failed in the same place as Melina's. It now says he
+understood these men perfectly well, but had only ever faced them with himself there to answer: one at a time, or in
+Book 2 all at once, when he was still alive to end it. His warning was true and gave nobody anything to use once he was dead. **Do not write him as mistaken about his own men.**
+
 ## 7. Open questions
 
 **Uratha after Book 8.** The crisis is settled through the failed removal vote, the Ilhamori approach to Belus, Draskin's proposed unanimity amendment, Belus's failed strike on the Ivory Tower and Draskin's declaration that he is in rebellion ([Book 9](Book%209%20-%20Fair%20Game/book9_outline.md)). What follows remains open: whether Belus escapes, how the four other Towers answer, what Balisha does, and how it ends.

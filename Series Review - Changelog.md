@@ -12949,3 +12949,5 @@ Author's ruling: *Dermir* is the native word for **Slaver King**, not a house na
 ### 2026-12-23 - What Melina got wrong about the lieutenants
 
 Author's ruling: she assumed Ronas's lieutenants would all want to be Ronas, and a good many only wanted to be Haskel. Added to `book6_outline.md` (Act III), with the consequence on `People/Melina Valanar.md` and a pointer in `Offstage/The Two-Day Murderer.md`. The outline and her sheet each had a sentence saying these men had *stopped wanting things*; both now say they already have the only thing they wanted. No prose changed.
+
+**Ronas, same day.** On the author's approval, the two passages in `book6_outline.md` (Act III and the structural note on his fate) that said Ronas was wrong in the same way as Melina now say he understood these men and had only ever faced them with himself there to answer, including in Book 2, when he ended the violence himself. This also removes a contradiction inside the structural note, which already said the vacuum *"opens exactly the way he said it would."*
