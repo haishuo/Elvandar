@@ -7,8 +7,8 @@ Valanar, and Empress Elara and Xion.
 **He marries Aurelia Alric.** *(Author's ruling, 2026-12-24; replaces his marriage to Irene.)* He courts Irene first, with
 Aurelia's help, and both women fall in love with him. **The story of the two of them belongs to the companion novella**, and
 its [outline](../Novella%20-%20A%20Suitable%20Match/novella_outline.md) is the source for it. This entry holds what
-surrounds it: the balls, the family, the Veys, and the scenes already written. When the novella's prose exists, *The harbor*
-and *The price* give way to it wherever it stages them.
+surrounds it: the balls, the family, the Veys, and the scenes already written. When the novella's prose exists, *The harbor*,
+*The dinner* and *The price* give way to it wherever it stages them.
 
 ## The blue dress
 
@@ -175,19 +175,15 @@ quay something.
 "Lady Umberlow," the dockmaster said. "Comes down on market days. That's two days from now. You might try
 speaking to her." He went back into his office. **He gave the name and nothing else.**
 
-## The garden
-
-**In the same weeks, at the next ball, he met Aurelia properly.** Both had gone out to the garden to be away from it. She
-told him he had already told her the Silaris story, and that military affairs bored her, and he was enormously relieved.
-He told her there was a woman on the Maulom quay he could not make himself speak to. **Neither was courting the other, which
-is why they could talk.** She began to coach him. After that they met at every ball, and later outside the balls, in whatever
-garden she was painting. When the dockmaster gave him the name, he brought it to her, and she did not tell him that she
-knew it.
-
 ## The dinner
 
-The family ate together that night: his parents, Melina, Nessa. Tiberian let the soup go round and the talk go
-twice round the table before he said, as idly as he could manage, "Father, have you heard of House Umberlow?"
+The family ate together that night: his parents, Melina, Nessa.
+
+"And the Alric girl?" his mother asked, over the soup.
+
+"Very nice, Mother."
+
+Tiberian let the talk go twice round the table before he said, as idly as he could manage, "Father, have you heard of House Umberlow?"
 
 His father looked up. "The Umberlows? An old banking house. The richest in the city, once. The Paper Lords.
 They lost nearly everything in the Rending." He went back to his bread. "Baronial now, I think."
@@ -222,9 +218,18 @@ daughter-in-law. As it turned out, she never would be one. What mattered was tha
 and said nothing.** Whom her brother married was his business. She would have stepped in for a real danger, and a
 baron's daughter with a business of her own was not one.
 
+## The garden
+
+**He had her name, her berth and her market days, and on market day he still could not speak to her.** At the next ball he
+met Aurelia properly. Both had gone out to the garden to be away from it. She told him he had already told her the Silaris
+story, and that military affairs bored her, and he was enormously relieved. He told her about the woman on the Maulom quay.
+**Neither was courting the other, which is why they could talk.** When he said the name, she did not tell him that she knew
+it. She began to coach him. After that they met at every ball, and later outside the balls, in whatever garden she was
+painting.
+
 ## Courting her
 
-On market day he came back and spoke to her, with a good deal of advice from Aurelia behind him. Most of the courtship happened there, along the quay and in
+The market day after that, he came back and spoke to her, with a good deal of advice from Aurelia behind him. Most of the courtship happened there, along the quay and in
 the warehouses and counting rooms where she did business, and very little of it in a ballroom. He learned
 what she meant to do with House Umberlow. She found that the Tiger Prince was kind and funny and actually
 interested in whether she was happy, which she had not expected.

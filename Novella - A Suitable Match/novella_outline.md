@@ -7,8 +7,8 @@
 **Narrative engine:** Two women fall in love with the same prince, and one of them insists it be a fair contest. It
 was never a contest. By the time they find that out, they are friends.
 
-**POV:** Irene Umberlow and Aurelia Alric, and nobody else. **A scene neither of them is in is not shown.** Tiberian
-is seen only from outside.
+**POV:** Irene Umberlow and Aurelia Alric. **After the prologue, a scene neither of them is in is not shown.** The prologue is
+the one exception, and it is not repeated. Tiberian is seen only from outside, there included.
 
 **Timeline:** between Books 7 and 8. Tiberian is eighteen, and both women are about the same age.
 
@@ -37,31 +37,52 @@ see it. He was never comparing them. **Nobody says any of this on the page.**
 
 ## The beats
 
-### 1. Before
+### Prologue. The dinner
+
+*(Author's decision, 2026-12-24. The scene is written: [The Marriage of the Tiger
+Prince](../Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md), *The dinner*.)*
+
+**The book opens on the Tiger Prince trying to ask about a bank.** For twelve balls his family has had to drag out of him
+any word about the young ladies he meets. Tonight, for the first time, he raises a woman himself, as idly as he can manage,
+and it is Irene Umberlow. His whole family sees through him.
+
+**It sets the reader to wanting Irene.** Without it, it is too obvious that Aurelia will win. **It is honest evidence**: he
+really is smitten, and the page never lies about it.
+
+**The clue is what he doesn't ask.** Elara mentions the Alric girl, whom he has already been made to meet. *"Very nice,
+Mother."* On a first read she is one more name he has forgotten. He never needs to ask about Aurelia, now or later. **Nobody
+remarks on it**, here or anywhere else in the book.
+
+### 1. The quay
+
+*Irene's POV.* A prince has taken a remarkable interest in one empty berth. He comes, looks at papers he does not need to
+look at, and goes away. Now he has her name and her market days, **and on market day he still cannot say hello.** We meet
+her at work: the deals, the house she is rebuilding, the one good dress.
 
 **The blue dress, two years earlier.** Celestine compliments Irene on wearing it so often. Aurelia laughs, knowing it
-is cruel. She and Irene have been in the same rooms ever since and have never had a conversation. Neither has a reason
-to begin one. **Without Tiberian they never would**, and the triangle is the only thing that could make them.
-
-**The quay.** Worn down by twelve balls, Tiberian skips the thirteenth and sees Irene in the middle of a deal. He
-keeps coming back and cannot speak to her. From Irene's side he is a prince with a remarkable interest in one empty berth.
+is cruel. The two of them have been in the same rooms ever since and have never had a conversation. Neither has a reason
+to begin one. **Without Tiberian they never would.**
 
 ### 2. The garden
 
-At the next ball he escapes outside, and so does Aurelia. She has done her duties for the evening and is off duty. **The
-match is her father's idea, mostly**; she thinks Tiberian handsome and kind, and if he married somebody else she would
-think it a shame and wonder about buying brushes. He starts the Silaris story and she tells him he has told her that
+*Aurelia's POV.* At the next ball he escapes outside, and so does she. She has done her duties for the evening and is off
+duty. **The match is her father's idea, mostly**; she thinks Tiberian handsome and kind, and if he married somebody else she
+would think it a shame and wonder about buying brushes. He starts the Silaris story and she tells him he has told her that
 one. She admits that military affairs bore her, and he is enormously relieved.
 
-**They can be honest because neither is courting the other.** He tells her there is a woman on the quay and that he cannot
-make himself say hello. She finds him a good deal more interesting than she had thought.
+**They can be honest because neither is courting the other.** He tells her there is a woman on the quay, that he knows her
+name and her berth and when she will be there, and that he cannot make himself say hello. Aurelia finds him a good deal more
+interesting than she had thought. **Then he says the name**, and she knows exactly who that is.
 
 ### 3. Cupid
 
 **Aurelia coaches him.** They meet at every ball after that, and then outside the balls, in whatever garden she is
-painting. When the dockmaster gives him the name *Umberlow* and he brings it to her, she knows exactly who that is.
-**Part of why she helps is that she laughed at her**, and she does not tell him so. He speaks to Irene at last, and
+painting. **Part of why she helps is that she laughed at Irene**, and she does not tell him so. He speaks to Irene at last, and
 begins to court her where she works.
+
+**The courtship of Irene must be lovely**: funny, warm, with real chemistry on the quay. The reader should want him to win
+her. **Aurelia does not pine**, because at this point there is nothing to pine for. Her chapters are about brushes, her father
+and this ridiculous prince who cannot talk to a girl.
 
 ### 4. The tallow quarrel
 
@@ -188,7 +209,7 @@ not to come. **She comes anyway.** Irene sits down, and Aurelia pours. End there
 
 ## Guardrails
 
-1. **Two points of view.** No Tiberian interior, no Nessa, no Celestine.
+1. **Two points of view after the prologue.** No Tiberian interior anywhere, no Nessa, no Celestine.
 2. **Nobody is outscored and nobody nobly withdraws.** He does not turn Irene down for being formidable, as though
    exceptional women were for admiring and ordinary ones for marrying. He loves Aurelia.
 3. **Aurelia is never secretly extraordinary.** No hidden genius, and no crisis only she can solve.
@@ -200,7 +221,10 @@ not to come. **She comes anyway.** Irene sits down, and Aurelia pours. End there
 6. **The Great Hunt stays out.** The conspiracy, Lucien's arrest and the executions fall in the skip between beats 12 and
    13. **The betrothal and the ball in beat 12 come before Lucien's arrest**, so that nobody humiliates Celestine in her
    grief. See [The Children of the Great Hunt](../Offstage/The%20Children%20of%20the%20Great%20Hunt.md).
-7. **Neither flaw is cured.** Aurelia stays deferential. Irene still owes an apology when the book ends.
+7. **Do not tip the ending.** No narration, chapter opening or side character hints that Aurelia is the one. Some readers will
+   guess; they should reach the bench in beat 10 hoping they are wrong, because by then they love Irene too. The book is best
+   read before Book 8, whose first morning gives it away.
+8. **Neither flaw is cured.** Aurelia stays deferential. Irene still owes an apology when the book ends.
 
 ## Considered and rejected
 

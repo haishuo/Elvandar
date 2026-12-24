@@ -12980,3 +12980,5 @@ On the author's approval of the full proposal, reversed the 2026-12-06 ruling. T
 No chapter prose, beat drafts or Royal Road output changed.
 
 **Titled, same day.** The author chose ***A Suitable Match***. The folder is now `Novella - A Suitable Match/`, and every reference outside this changelog points at it.
+
+**The dinner opens it, same day.** On the author's decision, `novella_outline.md` now begins with the family dinner as a prologue, so that Aurelia's winning is less obvious. The dinner moves before the garden, and Aurelia learns Irene's name in their first conversation. `Offstage/The Marriage of the Tiger Prince.md` reordered to match; its dinner scene gains two lines about *the Alric girl* and is otherwise unchanged. New guardrail: do not tip the ending.

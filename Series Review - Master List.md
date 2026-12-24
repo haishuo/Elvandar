@@ -1283,7 +1283,9 @@ line is **live chess imagery applied to a person**, not chess etymology.
 - **Archive.** The marriage to Irene is kept whole in `Alternate Universes/Tiberian and Irene.md`. Reasons in `Alternate
   Universes/Tiberian's Wife - Decision.md` §11.
 
-**Title:** *A Suitable Match* (author's choice, same day).
+**Title:** *A Suitable Match* (author's choice, same day). **It opens on the family dinner** where Tiberian asks about House
+Umberlow, a prologue and the one scene outside the two women's points of view, so that the reader does not see Aurelia coming
+(author's decision, same day). The dinner therefore precedes the garden.
 
 **Open:** how much of Aurelia the reader sees in Melina's half of Book 8.
 
