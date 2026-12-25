@@ -16,6 +16,10 @@ much is canon. But the Warrens has plenty of real knife fighters, and he has pro
 He thought it looked dangerous. His version is karate as performed by a man who has never been in a fight in his life and whose
 only lessons were watching *The Karate Kid*.
 
+It belongs with the padded shoulders and the missing scars on [his sheet](../People/Bittek.md): wherever the real thing costs
+something, he substitutes a version that doesn't. A real flourish costs years of handling a blade. His cost him some time in front
+of a mirror. **It is cargo cult badassery**, except that Feynman's islanders made careful copies.
+
 ### The setup
 
 Bittek used the Flourish to "intimidate" bound prisoners and slaves. They showed an appropriate amount of terror, for two

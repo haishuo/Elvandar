@@ -220,6 +220,14 @@ At a glance, the construction works: he looks hard, powerful and dangerous. Look
 **He copies what power *looks like* and assumes the rest comes with it.** The leather, the knife, the borrowed voice and the use he
 makes of Ronas's reputation are all the same act.
 
+**And he copies it badly, always in the same direction.** *(Author's design, 2026-12-24.)* Wherever the real thing costs something,
+he substitutes a version that doesn't:
+
+- **The leather.** Dangerous men wear leather. He wears far more of it than they do, because he is overcompensating.
+- **The shoulders.** Dangerous men get theirs from hard labor. He dislikes discomfort, so he buys padding.
+- **The scars.** Dangerous men have them. They hurt, so he has none.
+- **The knife.** A used one shows its use. His is spotless.
+
 ### Voice — not yet locked, and a warning about locking it
 
 **He has no designed register yet**, and one should not be invented casually. Two constraints exist already.

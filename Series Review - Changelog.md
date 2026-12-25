@@ -13041,3 +13041,7 @@ On the author's reasoning, `Cut Content/Bittek's Magnificent Flourish.md` now sa
 ### 2026-12-24 - Bittek copies what power looks like
 
 On the author's approval, added to `People/Bittek.md`, *Physical Presence*: he copies what power looks like and assumes the rest comes with it.
+
+### 2026-12-24 - Bittek copies it badly, too
+
+On the author's design, added to `People/Bittek.md`, *Physical Presence*: the leather, shoulders, scars and knife each replace something costly with something that isn't. The flourish follows the same pattern and is recorded only in `Cut Content/Bittek's Magnificent Flourish.md`.
