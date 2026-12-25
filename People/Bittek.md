@@ -217,6 +217,9 @@ The intimidation is manufactured with great care. Bittek wears blackened leather
 
 At a glance, the construction works: he looks hard, powerful and dangerous. Looking longer reveals the soft body under the padding, the unmarked skin, the rehearsed breadth of his stance and the way his eyes keep checking whether the performance has landed. Ronas occupies space without effort. Bittek is always trying to occupy more space than he possesses.
 
+**He copies what power *looks like* and assumes the rest comes with it.** The leather, the knife, the borrowed voice and the use he
+makes of Ronas's reputation are all the same act.
+
 ### Voice — not yet locked, and a warning about locking it
 
 **He has no designed register yet**, and one should not be invented casually. Two constraints exist already.

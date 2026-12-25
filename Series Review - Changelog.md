@@ -13037,3 +13037,7 @@ The same addendum had been written into `Cut Content/Bittek's Magnificent Flouri
 ### 2026-12-24 - What Bittek was copying
 
 On the author's reasoning, `Cut Content/Bittek's Magnificent Flourish.md` now says where the Flourish comes from: Bittek has never learned to fight, and is imitating real knife fighters he has seen in the Warrens.
+
+### 2026-12-24 - Bittek copies what power looks like
+
+On the author's approval, added to `People/Bittek.md`, *Physical Presence*: he copies what power looks like and assumes the rest comes with it.
