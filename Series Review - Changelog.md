@@ -13049,3 +13049,7 @@ On the author's design, added to `People/Bittek.md`, *Physical Presence*: the le
 ### 2026-12-24 - Rosik is not particularly remembered
 
 On the author's ruling, added to `Offstage/The Restoration of House Kemvimore.md`: in later centuries people know Xion, and Rosik is known mainly to historians. The question about the "infamous ancestor" now comes from someone who has read some history.
+
+### 2026-12-24 - Rosik is option C
+
+Added the author's exam question to `Offstage/The Restoration of House Kemvimore.md`. *Hadrik* and *Demetrius* are invented wrong answers, not Kemvimore ancestors.

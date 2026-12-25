@@ -36,6 +36,21 @@ reigning when she burned, or which pope finally made her a saint, and most have 
 others**: important, certainly, and known mainly to historians, who come across him while reading about his son. Mira Fen's name is
 on a hospital, and people say it every day.
 
+He survives as an exam question, and students notoriously get it wrong:
+
+> **Who was the Grain Lord during the interregnum?**
+>
+> A) Lord Hadrik Kemvimore
+>
+> B) Lord Demetrius Kemvimore
+>
+> C) Lord Rosik Kemvimore
+>
+> D) Lord Xion Kemvimore
+
+**Xion is the distractor, because his is the famous name.** *(Hadrik and Demetrius are the examiner's inventions. No such
+Kemvimores existed.)*
+
 Asked about their infamous ancestor by someone who has read some history, a modern Kemvimore might reply, curtly:
 
 > "Rosik is not the sum total of House Kemvimore. He is merely one member of it."
