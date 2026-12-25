@@ -13045,3 +13045,7 @@ On the author's approval, added to `People/Bittek.md`, *Physical Presence*: he c
 ### 2026-12-24 - Bittek copies it badly, too
 
 On the author's design, added to `People/Bittek.md`, *Physical Presence*: the leather, shoulders, scars and knife each replace something costly with something that isn't. The flourish follows the same pattern and is recorded only in `Cut Content/Bittek's Magnificent Flourish.md`.
+
+### 2026-12-24 - Rosik is not particularly remembered
+
+On the author's ruling, added to `Offstage/The Restoration of House Kemvimore.md`: in later centuries people know Xion, and Rosik is known mainly to historians. The question about the "infamous ancestor" now comes from someone who has read some history.

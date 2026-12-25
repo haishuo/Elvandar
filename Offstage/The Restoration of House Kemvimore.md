@@ -31,7 +31,12 @@ rulings, 2026-12-24.)* She is on the wall and Rosik is not.
 
 The name *Rosik* quietly disappears from both Kemvimore and Valanar naming traditions. Nobody decrees it.
 
-Asked about their infamous ancestor, a modern Kemvimore might reply, curtly:
+**Rosik is not particularly remembered.** *(Author's ruling, 2026-12-24.)* People know Joan of Arc. Ask them which kings were
+reigning when she burned, or which pope finally made her a saint, and most have to look it up. **Xion is Joan. Rosik is one of the
+others**: important, certainly, and known mainly to historians, who come across him while reading about his son. Mira Fen's name is
+on a hospital, and people say it every day.
+
+Asked about their infamous ancestor by someone who has read some history, a modern Kemvimore might reply, curtly:
 
 > "Rosik is not the sum total of House Kemvimore. He is merely one member of it."
 
