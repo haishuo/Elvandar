@@ -13033,3 +13033,7 @@ On the author's addendum, `Cut Content/Bittek's Magnificent Flourish.md` now rec
 ### 2026-12-24 - One setup, not two
 
 The same addendum had been written into `Cut Content/Bittek's Magnificent Flourish.md` twice, in two commits. Merged into one *setup* section; nothing lost.
+
+### 2026-12-24 - What Bittek was copying
+
+On the author's reasoning, `Cut Content/Bittek's Magnificent Flourish.md` now says where the Flourish comes from: Bittek has never learned to fight, and is imitating real knife fighters he has seen in the Warrens.

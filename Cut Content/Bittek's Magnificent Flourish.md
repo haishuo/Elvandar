@@ -11,6 +11,11 @@ mirror.
 **There is no such technique.** Bittek is too incompetent to have invented one. The Magnificent Flourish is Bittek waving his
 knife around semi-randomly. It is, in effect, procedurally generated: no two performances are alike, and he has never noticed.
 
+**It is what Bittek thinks a knife fighter does.** He has no training, formal or informal. He has never learned to fight, and that
+much is canon. But the Warrens has plenty of real knife fighters, and he has probably seen one of them do a flourish now and then.
+He thought it looked dangerous. His version is karate as performed by a man who has never been in a fight in his life and whose
+only lessons were watching *The Karate Kid*.
+
 ### The setup
 
 Bittek used the Flourish to "intimidate" bound prisoners and slaves. They showed an appropriate amount of terror, for two
