@@ -22,7 +22,22 @@ for two reasons:
 
 **So as far as Bittek knew, it had never failed.** Tiberian would have been the first audience free to ask a question.
 
-The intended payoff was his confrontation with Tiberian. Bittek would perform the Magnificent Flourish, and the thoroughly
+### The setup
+
+Bittek used the Flourish to "intimidate" bound prisoners and slaves. They showed an appropriate amount of terror, for two
+excellent reasons:
+
+1. **They were bound and helpless.** If they failed to show Bittek what he wanted to see, he could have them beaten half to death
+   by the enforcers standing behind him.
+2. **An incompetent man was waving a very large knife very close to their faces.** The blade wobbled quite alarmingly,
+   particularly when he changed grip, which was entirely unnecessary. They were justifiably terrified that the damned thing would
+   come flying out of his hand and embed itself in them somewhere unfortunate.
+
+**Bittek put their terror down to awe of his superior martial technique**, because he is Bittek.
+
+### The payoff
+
+It was to come in his confrontation with Tiberian, the first audience he had ever had that was neither bound nor afraid of him. Bittek would perform the Magnificent Flourish, and the thoroughly
 bewildered Tiger Prince would raise an eyebrow and ask what exactly that was supposed to accomplish.
 
 ## Why it was cut

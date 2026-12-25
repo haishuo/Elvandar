@@ -13029,3 +13029,7 @@ On the author's correction, `Cut Content/Bittek's Magnificent Flourish.md` now s
 ### 2026-12-24 - Where the Flourish came from
 
 On the author's addendum, `Cut Content/Bittek's Magnificent Flourish.md` now records the original idea: Bittek used it to intimidate bound prisoners and slaves, and the two reasons they were terrified.
+
+### 2026-12-24 - The setup for the Flourish
+
+On the author's addendum, `Cut Content/Bittek's Magnificent Flourish.md` now records the setup: Bittek performs it at bound prisoners and slaves, who are terrified for two good reasons, and he takes it for awe of his technique. That is what Tiberian's reaction pays off.
