@@ -13053,3 +13053,7 @@ On the author's ruling, added to `Offstage/The Restoration of House Kemvimore.md
 ### 2026-12-24 - Rosik is option C
 
 Added the author's exam question to `Offstage/The Restoration of House Kemvimore.md`. *Hadrik* and *Demetrius* are invented wrong answers, not Kemvimore ancestors.
+
+### 2026-12-24 - Hadrik and Demetrius may be real
+
+On the author's suggestion, `Offstage/The Restoration of House Kemvimore.md` no longer calls the exam question's other two names inventions. They may be Kemvimores from before Rosik or from Oakholm; which is open. This replaces the last sentence of the previous entry.
