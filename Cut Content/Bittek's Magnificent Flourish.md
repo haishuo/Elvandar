@@ -8,6 +8,9 @@ The Magnificent Flourish was Bittek's signature knife maneuver, a spectacularly 
 he considered the pinnacle of martial achievement. He almost certainly named it himself after practicing in front of a
 mirror.
 
+**There is no such technique.** Bittek is too incompetent to have invented one. The Magnificent Flourish is Bittek waving his
+knife around semi-randomly. It is, in effect, procedurally generated: no two performances are alike, and he has never noticed.
+
 The intended payoff was his confrontation with Tiberian. Bittek would perform the Magnificent Flourish, and the thoroughly
 bewildered Tiger Prince would raise an eyebrow and ask what exactly that was supposed to accomplish.
 

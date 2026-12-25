@@ -13021,3 +13021,7 @@ On the author's design and ruling:
 ### 2026-12-24 - Three more entries in Cut Content
 
 On the author's approval, added *Bittek Begs*, *Venn's Hunger* and *Hedrin Vall*, from the original text in git and the recorded reasons for each cut. Indexed in the folder's README; pointer added in `Names.md`. Nothing canonical changed.
+
+### 2026-12-24 - The Flourish is procedurally generated
+
+On the author's correction, `Cut Content/Bittek's Magnificent Flourish.md` now says that the Flourish is not a real technique, only Bittek waving his knife around semi-randomly.
