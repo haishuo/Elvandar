@@ -11,17 +11,6 @@ mirror.
 **There is no such technique.** Bittek is too incompetent to have invented one. The Magnificent Flourish is Bittek waving his
 knife around semi-randomly. It is, in effect, procedurally generated: no two performances are alike, and he has never noticed.
 
-**It began as something he did to bound prisoners and slaves**, to "intimidate" them. They showed an appropriate amount of terror,
-for two reasons:
-
-1. They were bound and helpless, and if they failed to show Bittek what he wanted to see, he could have them beaten half to death
-   by the enforcers standing behind him.
-2. An incompetent man was waving a very large knife very close to their faces. The blade wobbled quite alarmingly, particularly
-   when he changed grip, entirely unnecessarily, and they were justifiably terrified that the damned thing would come flying out
-   of his hand and embed itself somewhere unfortunate.
-
-**So as far as Bittek knew, it had never failed.** Tiberian would have been the first audience free to ask a question.
-
 ### The setup
 
 Bittek used the Flourish to "intimidate" bound prisoners and slaves. They showed an appropriate amount of terror, for two
@@ -33,12 +22,14 @@ excellent reasons:
    particularly when he changed grip, which was entirely unnecessary. They were justifiably terrified that the damned thing would
    come flying out of his hand and embed itself in them somewhere unfortunate.
 
-**Bittek put their terror down to awe of his superior martial technique**, because he is Bittek.
+**Bittek put their terror down to awe of his superior martial technique**, because he is Bittek. As far as he knew,
+it had never failed.
 
 ### The payoff
 
-It was to come in his confrontation with Tiberian, the first audience he had ever had that was neither bound nor afraid of him. Bittek would perform the Magnificent Flourish, and the thoroughly
-bewildered Tiger Prince would raise an eyebrow and ask what exactly that was supposed to accomplish.
+It was to come in his confrontation with Tiberian, the first audience he had ever had that was neither bound nor afraid of him.
+Bittek would perform the Magnificent Flourish, and the thoroughly bewildered Tiger Prince would raise an eyebrow and ask what
+exactly that was supposed to accomplish.
 
 ## Why it was cut
 

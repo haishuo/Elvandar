@@ -13033,3 +13033,7 @@ On the author's addendum, `Cut Content/Bittek's Magnificent Flourish.md` now rec
 ### 2026-12-24 - The setup for the Flourish
 
 On the author's addendum, `Cut Content/Bittek's Magnificent Flourish.md` now records the setup: Bittek performs it at bound prisoners and slaves, who are terrified for two good reasons, and he takes it for awe of his technique. That is what Tiberian's reaction pays off.
+
+### 2026-12-24 - One setup, not two
+
+The same addendum had been written into `Cut Content/Bittek's Magnificent Flourish.md` twice, in two commits. Merged into one *setup* section; nothing lost.
