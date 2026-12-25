@@ -68,6 +68,7 @@ House Kemvimore represents one of the empire's oldest and most essential dynasti
 **Post-Rending Transformation**: Under Rosik's leadership, House Kemvimore reinvented itself from agricultural producers to food importers and distributors. The house that once grew Kaha'an's food now controls every grain that enters the desert city.
 
 #### Notable Members
+- **Hadrik Kemvimore**: Lady Kemvimore's father and Rosik's father-in-law; Lord Kemvimore before him
 - **Rosik Kemvimore**: The current patriarch, whose mysterious background and ruthless efficiency transformed the house from agricultural nobility to merchant princes
 - **Xion Kemvimore**: Heir apparent, whose idealistic nature contrasts sharply with his father's pragmatic brutality  
 - **Melina Kemvimore**: Elder daughter, politically sophisticated and more traditionally minded than her brother

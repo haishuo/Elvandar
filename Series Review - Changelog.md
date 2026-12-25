@@ -13057,3 +13057,7 @@ Added the author's exam question to `Offstage/The Restoration of House Kemvimore
 ### 2026-12-24 - Hadrik and Demetrius may be real
 
 On the author's suggestion, `Offstage/The Restoration of House Kemvimore.md` no longer calls the exam question's other two names inventions. They may be Kemvimores from before Rosik or from Oakholm; which is open. This replaces the last sentence of the previous entry.
+
+### 2026-12-24 - Hadrik and Demetrius settled
+
+On the author's ruling: Hadrik Kemvimore was Lady Kemvimore's father and Rosik's father-in-law, and Demetrius Kemvimore was a later lord at Oakholm. Recorded in `Offstage/The Restoration of House Kemvimore.md`, `houses_of_kahaan.md` (Hadrik) and `Names.md`. Closes the point left open in the previous entry.

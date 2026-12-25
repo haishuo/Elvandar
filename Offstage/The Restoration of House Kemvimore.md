@@ -48,9 +48,11 @@ He survives as an exam question, and students notoriously get it wrong:
 >
 > D) Lord Xion Kemvimore
 
-**Xion is the distractor, because his is the famous name.** Hadrik and Demetrius may well be real
-Kemvimores too: an older one, such as Rosik's father-in-law or someone further back, or a later one from Oakholm, long dead but
-recent enough for the name to ring a bell. *(Possibilities, not settled.)*
+**Xion is the distractor, because his is the famous name.** All four were real, and each
+wrong answer catches a different student. *(Author's ruling, 2026-12-24.)*
+
+- **Hadrik** was Lady Kemvimore's father, and so Rosik's father-in-law: the right title, too early.
+- **Demetrius** was a later lord, from Oakholm, long dead but recent enough for the name to ring a bell.
 
 Asked about their infamous ancestor by someone who has read some history, a modern Kemvimore might reply, curtly:
 
@@ -66,5 +68,5 @@ witnesses. The estate itself had become [the hospital](The%20Mira%20Fen%20Memori
 **What it is not.** Not a vindication of Rosik, whom legacy never moved (his sheet's contrast with a Founder), and not
 anyone's life's work. Xion never asked for it.
 
-**Open:** whether Hadrik and Demetrius were real, and when they lived; which descendant, and when; whom Melina marries; how the charter is confirmed. Xion's own children are Valanars, and
+**Open:** which descendant, and when; whom Melina marries; how the charter is confirmed. Xion's own children are Valanars, and
 the two houses stay separate.

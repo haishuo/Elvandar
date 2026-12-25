@@ -202,6 +202,8 @@ outline. They are registered to prevent accidental reuse, but remain P3 material
 | **Wendel** | Slaver enforcer sentenced to two weeks of minding Bittek. One scene: `Offstage/Bittek Duty.md` |
 | **Joss**, **Dask**, **Hob**, **Pell** | Slavers and crew in the origin scene of `Offstage/Bittek Duty.md`: the first minder, the first man sentenced, the keeper of the low door, the debtor. Same scene only |
 | **Captain Salvian Ostrus** | Last captain of the Aspirant Guard. *Salv-* = *keeping in trust*; he preserved nothing, and nobody remarks on it |
+| **Lord Hadrik Kemvimore** | Lady Kemvimore's father, Rosik's father-in-law. **Named only in an exam question**, `Offstage/The Restoration of House Kemvimore.md`. His daughter still has no given name and keeps none. Do not put him in a scene with *House Hadris*, whose name sits one letter away |
+| **Lord Demetrius Kemvimore** | A later lord of the restored house, at Oakholm. Same exam question only. The *-ius* is Erulian, from a later marriage or fashion |
 | **Emperor Urath IV Valanar** | Founded Uratha and named it after himself |
 | **Aurelan III** | Sat the Ruby Throne four hundred years ago; Kalden copies his collar |
 | **Emperor Tiberan II** | Granted House Meridian the charter that established Silaris, per the Silaris dossier |
