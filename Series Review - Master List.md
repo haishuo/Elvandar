@@ -3058,8 +3058,11 @@ assumes she resents the succession is a misreading by the people in it, not by t
 [First outline](Novella%20-%20A%20Man%20of%20His%20Word/novella_outline.md). Author's title and sole POV,
 Lucien Vey. The decision below to keep Melina's investigation off the page stands. The companion
 follows the man losing his coalition, outside the nine novels and outside *A Suitable Match*.
-The Offstage accounts remain authoritative. **Proposed, not settled** — Lucien as the prisoner,
-how long he means his promise, the friend who offers him the chair and the word *pardon* as a clue.
+**Author's ruling.** Lucien is the prisoner who identifies Melina as the Orb Weaver and calls her a
+lying bitch. His insistence on getting things done gives the circle direction and eventually makes him
+insufferable. Without him they would probably never have acted. Melina and Nessa exploit the damage.
+**Proposed** — the customs papers, how long he means his promise, the friend who offers him the chair
+and the word *pardon* as a clue.
 No change to the unnamed lesser house or to Nessa's cover.
 
 ### The Children of the Great Hunt — author's design, 2026-11-02
@@ -3095,7 +3098,7 @@ unacknowledged son of Kalden's**, a face with no faction who never wanted it, an
 twenty-year case as a mask. The finding, the peeling and the telling stand, now told to the whole family. **The
 ending inverts.** Melina spends the Orb Weaver to convict, and the ringleaders she names are **publicly
 executed for high treason**. It is justice, and it also buries the only men who guessed her; she knew that when
-she wrote the list, and the text charges her for it in one sentence. One of them calls her the Orb Weaver in
+she wrote the list, and the text charges her for it in one sentence. Lucien Vey calls her the Orb Weaver in
 the cells, and she tells him he will take it to the grave. **Kalden's son is spared, publicly.** *(Cut on review
 the same day: an earlier draft left the waverers unnamed and had nobody remark the son's pardon. Neither
 survives a public treason trial.)* **Then the coup made explicit**, in a new section *The morning after, as they

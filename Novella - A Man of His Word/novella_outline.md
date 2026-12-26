@@ -1,8 +1,8 @@
 # A Man of His Word — Outline
 
 **Status.** Companion novella between *Last Debts* and *Shattered Mirror*, in the same months as
-*A Suitable Match*. First outline. The events of the conspiracy are settled. The staging here is
-proposed, including the identification of the prisoner in the last scene as Lucien Vey.
+*A Suitable Match*. First outline. Lucien is the prisoner who recognizes Melina in the cells.
+The particular scenes by which he gets there remain proposed.
 
 **POV.** Close third on Lucien, all the way through. No exception at either end. A reader coming
 from Book 6 knows who runs the Orb Weaver. Lucien has every reason to be pleased with the service.
@@ -47,23 +47,35 @@ since. Lucien gets them talking again, on the safe ground of what their fathers 
 Marquis's Hunt is one of the good stories in his house. Lucien knows who rode beside his father,
 whose invitation was sought and how far men came for it. He never saw the prey.
 
-The news from the Golden Path has put an end to a comfortable habit of waiting for men their
-fathers knew to put things right. Somebody asks who, exactly, is supposed to do it now. Lucien
-has an answer ready this time.
+They have been having this conversation for so long that Lucien knows who will call for the
+Coterie back, who will say the customs houses would never take orders from it now and who will
+say somebody ought to look up the old warrants and see. Even the news from the Golden Path has
+only given them a new way to begin it.
+
+This time Lucien asks the last man how long it would take him to lay hands on one. The man
+looks at the friend beside him. His father kept every customs paper the house ever received.
+Between them they can have it by Thursday. Lucien offers his own family's papers for comparison,
+fixes the hour and undertakes to have supper sent up. They have been asking for somebody to
+do something for months. **On Thursday they all come.**
 
 ### 3. The morning after
 
-Let the cleverest objection come from a friend whose company he particularly likes. Suppose
-tomorrow morning the entire Imperial House is dead. Who gets the palace open?
+Start with supper going cold. The friend who brought his father's papers has found a warrant
+issued in the very week the Coterie took power. Lucien has the corresponding one from House
+Vey. Half the table is leaning across him to see the signatures. For once they can settle an
+argument. His friend wants to settle another. Suppose tomorrow morning the entire Imperial
+House is dead. Who gets the palace open?
 
 They spend a happy, absorbed evening on the problem. The customs houses ran for twenty years
 without a reigning Valanar. Lucien can tell them whose orders were honoured on Vessel Street in
 his father's day and whose name was on the paper. By the time they part, they have a job for a
 living Valanar and the beginnings of a council to govern in her name.
 
-**His friend asks Lucien to take the chair** at their next meeting. Somebody has to get them
-through the business before dawn. He goes home and tells Celestine how late they sat up. For
-once he has nothing funny to tell her about it.
+As they break up Lucien does it again. At every *somebody ought to* he stops them long enough
+to get a man and a day. He takes the most time-consuming job himself. **His friend asks Lucien
+to take the chair** at their next meeting. He wants another evening like this one.
+
+Lucien goes home and tells Celestine how late they sat up. For once he has nothing funny to tell her.
 
 ### 4. The reasonable one
 
@@ -113,10 +125,14 @@ doubts among his friends. A lesser house will undertake the work. He takes consi
 over the terms and gets a commitment while the others are still arguing about whether to try the
 Long Knives again. Their relief is real.
 
-Then he instructs the man who stayed late over the accounts to attend to a piece of business in
-the morning. The man has business of his own. Lucien reminds him, in company, whose money is
-standing in for his. The errand gets done. Lucien is delighted with how much faster things go
-now that somebody is prepared to take responsibility.
+His friend sees a loose end in the agreement and says somebody ought to see to it. Lucien gives
+him the job and fixes the hour. He used to wait for the man to supply the day. His friend has
+business of his own in the morning and offers the afternoon. Lucien reminds him, in company,
+whose money is standing in for his.
+
+**The errand gets done in the morning.** It saves them a second round of negotiations. Lucien
+has every reason to be pleased. At the next meeting his friend lets a loose end go by and Lucien
+has to catch it himself.
 
 ### 8. His sister
 
@@ -177,6 +193,11 @@ whether she will be that generous twice. He shows Lucien the broker's offer that
 to buy the figures. The heading annoys Lucien before he gets to the price. *The extent of the pardon.* His friend was bound
 to buy a thing called that. Lucien offers to carry him for the whole remaining sum.
 It is a generous offer. The man would sooner settle what he owes Lucien now, before he goes.
+
+In the quarrel Lucien finally says what he has been thinking for weeks. Left to themselves
+they'd still be sitting round somebody's supper table arguing about the customs houses.
+His friend agrees at once. He's the man who asked Lucien to take the chair. He still wants
+to know how much he owes.
 
 Lucien begins comparing what the departed men knew. Each seems to have had one particular piece
 of bad news, always true, always the very thing most likely to frighten him. He suspects somebody
@@ -275,10 +296,12 @@ Celestine, no return to the palace.
 
 ## Before drafting
 
-- **The identification in the cells is the principal open choice.** The account names no prisoner.
-  This version gives Lucien the exchange. He can reach a strong suspicion and put it to her.
-  A palace informant could also explain a great deal. Let him risk the accusation. Nessa stays
-  secure and the reader knows how much of the business he has missed.
+- **Lucien is right twice.** Without him they would probably still be complaining. He also
+  identifies the Orb Weaver to her face. How he works it out remains open. Nessa stays secure.
+- **Keep the work useful.** Lucien cannot leave a room with the business hanging. At first the
+  others are grateful somebody will hold them to what they offer. Soon a man cannot raise a
+  difficulty without having his next morning disposed of for him. Melina and Nessa still have
+  to find those men and give them good reasons to leave.
 - **Track the friend.** Try the man who raises the palace objection, offers him the chair, helps
   with the books and eventually settles up as one person. Give him a name and a house before
   drafting. His withdrawal costs Lucien the one man he once liked arguing with. Leave his fate

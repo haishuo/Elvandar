@@ -13091,3 +13091,10 @@ On the author's ruling, the partnership stays at seven years, as in B1 ch3 and `
 Added the first [companion outline](Novella%20-%20A%20Man%20of%20His%20Word/novella_outline.md) and indexed it
 in the series outline and master list. Seventeen beats, Lucien Vey throughout. The proposed cell scene
 identifies the unnamed prisoner as Lucien. No change to the Offstage accounts or existing novels.
+
+### 2026-12-26 - Lucien Vey takes the chair
+
+The author confirmed Lucien as the prisoner who identifies Melina and specified how his leadership
+both makes the conspiracy possible and drives his peers away. Updated the Offstage identification,
+Lucien's sheet, the master list and the companion outline. Beats 2–3, 7 and 11 propose the customs
+papers and the friend's withdrawal to show both consequences of the same habit.

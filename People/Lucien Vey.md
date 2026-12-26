@@ -11,10 +11,11 @@ more his family had mattered when the Grain sat on the Coterie. He knows that wo
 of people who did well in it. He wants the Coterie back and expects to be among the men who govern
 through it.
 
-Lucien turns a circle of disaffected young nobles into a group capable of acting. He puts his own
-money into it and takes on work that the others had been content to discuss. He can find people who
-share his grievance, commit resources and press a decision to a conclusion. Once he has paid for
-something, he assumes everyone involved owes him obedience. The peers he needs hear themselves
+Left to themselves, the young nobles would probably have spent their evenings complaining indefinitely.
+Lucien cannot let a matter drop until somebody has undertaken to see to it. He puts up his own money
+and takes on work himself. He holds the others to their undertakings, then begins making those
+undertakings for them. Once he has paid for something, he assumes everyone involved owes him
+obedience. The peers he needs hear themselves
 addressed as dependents. He admires Rosik's power and has little sense of the work that held Rosik's
 alliances together.
 
@@ -39,6 +40,8 @@ holds his dealings with Celestine and the consequences for her.
 - **House Vey was a hunting house.** The Marquis hunted before Elara's ban, and the ban is part of the
   grievance Lucien inherits. He was too young to remember it and never saw the prey; he knows the Hunt
   as a privilege his family lost, not as what it was.
+- **He recognizes Melina as the Orb Weaver** and calls her a lying bitch in the cells. He never
+  exposes Nessa.
 - **He never names Celestine**, under questioning or at trial. It is the one loyalty in the venture
   he did not buy, and the only one that holds.
 - His pressure makes the wavering men susceptible to an approach. Melina and Nessa do the work

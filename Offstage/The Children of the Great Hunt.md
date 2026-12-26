@@ -211,7 +211,7 @@ the men who had run the buying, and the men who had run the buying were the ring
 the list was correct, and it suited her. **She does not pretend to herself otherwise, and nobody else ever
 learns it.**
 
-**One of them did put it together.** In the cells he called her the Orb Weaver to her face, and a lying bitch.
+**Lucien Vey put it together.** In the cells he called Melina the Orb Weaver to her face, and a lying bitch.
 *Perhaps,* she said. *But you will take that secret to the grave. Your execution is scheduled for tomorrow
 morning. Enjoy your final meal, good sir.* It is the only thing anyone remembers her saying about the whole
 affair.
