@@ -137,7 +137,7 @@ These are the spine. Each is already working; each could be broken by an unwary 
 
 *(A fourth instance was written into B3 ch4's closing beat on 2026-08-02 — *"an interesting thing to feel in a room, at a table, with clean hands"* — and cleared here on the argument that it inverted the image rather than repeating it. **The whole closing beat was then cut the same day** as summary, and the fourth instance went with it. **Three remains the shape**, and the standing note stands: do not add a fourth without a reason written down here first.)*
 
-**Frozen silence → chosen silence.** B1 ch1: rooted to the paving stones while Tam is taken, because acting means saying his own name. → B1 ch8: Elara asks him at the gate why he didn't, and *"nothing came out of it. The same nothing, arriving in the same order."* → B1 ch19: Farleen argues him down a maze in five stages and he answers none of them. → B2 ch16: he refuses Rosik the argument, and the text distinguishes the two explicitly. **This is the arc, and it spans two books.** Book 1 not closing it is correct.
+**Frozen silence → chosen silence.** B1 ch22: at fifteen, too frightened to say one word for Mira. → B1 ch8: Elara asks him at the gate why he didn't, and *"nothing came out of it. The same nothing, arriving in the same order."* → B1 ch19: Farleen argues him down a maze in five stages and he answers none of them. → B2 ch16: he refuses Rosik the argument, and the text distinguishes the two explicitly. **This is the arc, and it spans two books.** Book 1 not closing it is correct. *(B1 ch1 used to head this thread and was removed 2026-12-26: in the square he chose to speak and was late, which is not a freeze.)*
 
 **The Crown, and what Uratha does about it.** B3 ch9: the scholars stop asking *what does this say* and start
 asking *is this important*, and Elara becomes **"a phenomenon they orbit rather than a colleague"** — planted
@@ -185,7 +185,7 @@ eighteen months, and blind in Act III for the same reason the model is. → **B8
 Melina investigates with** — her own, not one inherited from Farleen *(author's ruling, 2026-11-02)*.
 Authority: `People/Melina Valanar.md`, *The Orb Weaver*; `book8_outline.md`, Part 2.
 
-**The Warrens chair.** B1 ch1: Xion frozen while Tam is taken. → B3 ch1: he asks that the council's first
+**The Warrens chair.** B1 ch1: Xion too late to stop Tam being taken. → B3 ch1: he asks that the council's first
 sitting be about the Warrens, *"because there was a chair in this room that nobody was sitting in and it
 was going to stay empty until somebody went down there and asked."* → B3 ch3: deferred, and nobody argues,
 because *the Warrens will keep.* → **B3 ch6: he goes down and asks, and the chair is granted as the price
@@ -238,7 +238,7 @@ same rule as the father verdict applies, and for the same reason.
 | Silence | Defence | He says |
 |---|---|---|
 | Mira, at fifteen — B1 ch22 | terrified of his father, and it would have changed nothing | *"I didn't even try."* |
-| Tam, in the square — B1 ch1 | speaking ends Master Fen and eight years of work | *"I nearly said them."* — and then, B1 ch11: *"I still don't know whether I decided or whether I couldn't move."* |
+| Tam, in the square — B1 ch1 | speaking ends Master Fen, and everyone he would ever have treated. **He overrules this on the page and is late** | *"I nearly said them."* — and then, B1 ch11: *"I still don't know whether I decided or whether I couldn't move."* |
 | Tam, on the cot the same night — B1 ch1 | he did not know where they had taken the boy, and could not have found out | **he does not offer it.** The triage returns *no* and he never names the reason. See the constraint below. |
 | Elara, at the gate — B1 ch8 | he still can't tell her what he is | *"I couldn't."* — and she answers *"You just did."* |
 | Rosik's study — **B2** ch5 | Rosik feeds on arguments; it would move nothing | **he agrees** |
@@ -252,15 +252,10 @@ that was *removed* (recorded so it is not reintroduced) or a compression marked 
 slash. **If you add a quotation here, grep it first.** The register is not exempt from the rule it
 enforces on everything else.
 
-**The ch1 cot beat is a hard constraint on this thread (added 2026-08-03).** He now attempts the rescue on
-the page and fails, which is what makes the ch2 substitution legible instead of offstage. **The failure may
-never resolve into a verdict about his name.** Any sentence of the form *the one thing that would have
-worked was saying who I am* converts the freeze into an alibi, gives him an answer to Janice's
-*"you couldn't say your own name out there"* — which must stay unanswerable — and pre-spends ch11. The
-permitted maximum is what is on the page: *the true one had already been handed to him that evening, in a
-market square, by his own body, standing still.* Outcome named, reason refused. **He also may not name
-Mira there**; the reader has *"two words, that was all it had taken"* sixty lines earlier and does not need
-help, and ch22's *"I didn't even try"* is the only place that parallel gets spoken.
+**The ch1 cot beat (added 2026-08-03, rewritten 2026-12-26).** He attempts the rescue on the page and fails
+because he does not know where they took the boy, which is what makes the ch2 substitution legible. He does
+not offer himself the name as an excuse, and he never answers Janice's *"you couldn't say your own name out
+there."* He also does not name Mira there; nothing in that room would make him think of her.
 
 **Both accepted silences are in Book 2, and both are protecting Xion himself.** That is the whole of the difference.
 
@@ -287,7 +282,7 @@ Note the **order** in that paragraph: he reasons his way to the decision, and *t
 
 **Do not write this silence as contamination, and do not write it as ambiguous.** Xion is not stupid. Knowing your opponent is not the same as becoming him.
 
-**The name.** B1 ch1: he cannot say *"I am Xion Kemvimore"* to save Tam. → B1 ch8: he says it at a district gate to save himself a walk, and it works instantly — the guard never touches the ledger, while the man ahead of him is written down and turned away. Elara watches, and convicts him for it. → B1 ch11: the trade gets named — four words free the boy and end Master Fen in the same breath. → B2 ch3: he says it to save Sela, it works, and *"Master Fen could not get one cup past this man's ledger. Only the other one could do that."* The price of the outcome is the thing he was. **ch8's use must stay trivial.** The moment it costs him something there, B2 ch3 has nothing left to spend.
+**The name.** B1 ch1: he decides to say who he is to save Tam, knowing it ends Master Fen, and is too late. → B1 ch8: he says it at a district gate to save himself a walk, and it works instantly — the guard never touches the ledger, while the man ahead of him is written down and turned away. Elara watches, and convicts him for it. → B1 ch11: the trade gets named — four words free the boy and end Master Fen in the same breath. → B2 ch3: he says it to save Sela, it works, and *"Master Fen could not get one cup past this man's ledger. Only the other one could do that."* The price of the outcome is the thing he was. **ch8's use must stay trivial.** The moment it costs him something there, B2 ch3 has nothing left to spend.
 
 **Two words.** B1 ch1 *"Two words. That was all it had taken."* → B1 ch22 *"Execute her."* → B1 ch13 Janice's *"My choice"* (a decision imposed, then a decision reclaimed). The compression is the unit of measurement in this world.
 
@@ -347,11 +342,11 @@ is about.
 had never been made to guard**, because it had never been a threat, and so it came straight through."*
 In ch21 that costs him a flush up the neck. In ch20 it costs him the ground he was standing on.
 
-**Corollary — the freeze is the same machinery returning *no*.** B1 ch1: *"He stopped, and stayed
-stopped, and it was the correct decision, and being correct did nothing for him at all."* The
-assessment completes and the answer is *don't move*, which is worse. **This reading stays in the
-notes.** Putting it on the page would hand him the structural alibi for his paralysis that
-[§5](#5-character-guardrails) prohibits.
+**Corollary — the delay in the square (rewritten 2026-12-26, author's ruling).** This entry used to call B1 ch1
+a freeze and forbid the page any reason for it. Both were wrong. **He thinks of his future patients, because
+he does have to; he chooses the patient in front of him, because he always does; and the time it took costs
+him the boy.** He wanted to help Tam, was going to help Tam, and did not help Tam. The page may show what
+speaking would cost. **That cost may never be what stopped him, and the page may never say he had no choice.**
 
 **"The other thing" — CLOSED, and the phrase is deliberately *not* reserved.** Take-over uses: B1 ch18
 (the healer), B2 ch11 (Rosik's sight), B2 ch8 (**Kalden's**). Plain idiom: B2 ch4 ×2, ch9, ch10.
@@ -1136,8 +1131,7 @@ has never once allowed himself.
 **What this earns.** Xion quotes his father's exact two words; under any version where he is absent he
 has no way to have heard them. It also makes ch22's *"I watched what happens when someone plays judge
 over who deserves care and who deserves death"* literal rather than figurative. And it sets the rhyme
-the series runs on: **frozen silence → chosen silence.** B1 ch1, rooted to the paving stones while Tam
-is taken. B2 ch16, the same hall-silence in front of the same man, chosen this time and named as
+the series runs on: **frozen silence → chosen silence.** B1 ch22, the hall at fifteen. B2 ch16, the same hall-silence in front of the same man, chosen this time and named as
 different in the text. Both are silences in front of Rosik; only one is a failure.
 
 **Keep the slippage in his vow at the grave.** What he failed to do was *speak*; what he swears is that

@@ -507,8 +507,10 @@ arc in ch1, which is ch22's job and ch22's alone.
 himself tomorrow, which is presumably what he told himself after Mira. And ch2 ironises it
 immediately: he does act, and it is for the princess, not for the boy. Xion's defining wound is
 that when it mattered he froze, and then froze **again**; the chapter has to close on the freeze,
-not on a reason for it. Recorded so this is not re-attempted: **do not give Xion a structural
-explanation for his own paralysis anywhere in Book 1.**
+not on a reason for it. ~~Recorded so this is not re-attempted: do not give Xion a structural
+explanation for his own paralysis anywhere in Book 1.~~ **That ruling was wrong and is withdrawn,
+2026-12-26.** The objection was to a line saying he *had no choice*; the rule written from it banned
+any reason at all, and left the chapter reading as selfishness. See the entry of that date.
 
 **Third ch1 pass — Janice becomes sound before she becomes sight**
 
@@ -13061,3 +13063,13 @@ On the author's suggestion, `Offstage/The Restoration of House Kemvimore.md` no 
 ### 2026-12-24 - Hadrik and Demetrius settled
 
 On the author's ruling: Hadrik Kemvimore was Lady Kemvimore's father and Rosik's father-in-law, and Demetrius Kemvimore was a later lord at Oakholm. Recorded in `Offstage/The Restoration of House Kemvimore.md`, `houses_of_kahaan.md` (Hadrik) and `Names.md`. Closes the point left open in the previous entry.
+
+### 2026-12-26 - Tam in the square: a delay, not a freeze
+
+**B1 ch1, on the author's ruling** (3,421 → 3,725 words). The chapter read as though Xion kept quiet to protect his own identity. He now weighs what his name would cost his patients, chooses Tam anyway, is caught by the woman's eyes with the breath already drawn, and is too late. He runs after them and finds three lanes and nobody who has seen a boy; the old text had him watch the corner and not follow. The journals no longer stay hidden because *"producing it meant producing himself,"* and the bedroom scene's *"by his own body, standing still"* became that lane.
+
+**This also fixes a contradiction:** ch11 has always said he had his mouth open and counted *"the clinic, eight years, every name in the book,"* and ch1 showed neither.
+
+**Rules:** *The rules outrank the record* added to §1 of `CLAUDE.md` and `AGENTS.md`. The third-pass ruling against explaining his "paralysis" is withdrawn where it stands. In the master list, ch1 leaves the *frozen silence* thread, and the cot-beat and corollary entries are rewritten.
+
+**Documents:** ch1 beat draft (beats 15, 16, 16b, 18, 19, 21b and footers) and skeleton, which also had two enforcers for three and stitches "a week" old. Footers in the ch8, ch9, ch11, ch12 and ch13 drafts no longer treat the square as a repeat of Mira.

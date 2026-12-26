@@ -126,7 +126,7 @@ No one stepped forward to back him up.
 
 The slaver's grin was slow and practiced. "Documentation says otherwise. Boy's word against the city books. You have proof, friend?"
 
-He had proof. It was four streets away on a shelf, six bound journals in a cipher two people alive could read, and producing it meant producing himself. He kept his mouth shut and let the silence do what silence does.
+He had proof. It was four streets away on a shelf, six bound journals in a cipher two people alive could read, which made it no proof at all. He opened his mouth and shut it again, and let the silence do what silence does.
 
 "He didn't charge me!" Tam's voice shook. "I swear it!"
 
@@ -135,6 +135,16 @@ The enforcer took hold of the boy's arm to move him along, and took it just abov
 His hands closed. He took a half step forward.
 
 Then he did the arithmetic. Three men. A square emptying by the second. A boy who could be hurt a great deal worse in the time it would take anyone to cross to him. He stopped, and stayed stopped, and it was the correct decision, and being correct did nothing for him at all.
+
+That left his name.
+
+Not the one he had shouted. The other one. He could say it from where he stood, and the big man would let go of that arm as though it had burned him.
+
+He had his mouth open to do it when the rest arrived. Forty people would carry it home. By morning there would not be a street in four districts that didn't know Master Fen was the Grain's own son, and nobody who had gone hungry on his father's prices would ever sit down in that back room again. The dyer whose lungs he listened to every ninth day. The carter whose foot he was still trying to save. The next boy with a rag round his hand, and the one after that, and all the ones after him.
+
+One boy, against every one of them. It was not close.
+
+But the dyer was not here, and the carter was not here, and Tam was, with the linen gone dark to the wrist. Xion took the breath to say it.
 
 That was when he saw her.
 
@@ -148,7 +158,7 @@ Her irises shifted in the failing light — blue, then amber, then violet — an
 
 He never saw her face. He would keep coming back to that, afterward, for a long time: that he had not once seen her face.
 
-He got two steps after her. Then Tam cried out behind him, and the two steps were the whole of the argument, and he turned back.
+He got two steps after her. Then Tam cried out behind him, and the two steps were the whole of the argument, and he turned back, and found that the breath had gone out of him with nothing in it.
 
 The slaver had been through the boy's pockets and come up with the silver. He held it to the light and turned it over, and Xion watched the man's face change and knew the change, because it was one he had seen across a hundred bedsides. Not surprise. Confirmation.
 
@@ -160,9 +170,13 @@ He had put it into the boy's hand himself. He had been told what it would do, th
 
 The enforcer shrugged and slipped the coin into his vest. "It is now. Unless you want to take it off me." The other two laughed, and it was not really laughter.
 
-They took Tam out of the square. Xion watched until the corner took him, and did not follow, and could never afterward account for the time between the corner and the light going.
+They took Tam out of the square fast, the way men go when they have what they came for.
 
-The stalls came down around him. A woman swept her step. Somewhere off the square a child was called in to eat.
+It had been a dozen breaths, perhaps, and he had spent them on a dyer and a carter and a stranger's eyes. The boy was hurt and the boy was his, and there was nothing left to weigh. He filled his chest to say it, and the wall had nobody standing against it, and the corner had already taken them.
+
+He ran. Past the corner the lane went three ways, with carts jammed in all of them, and there was no one there to say a name to. He tried the left one, and then the others, and he asked, and nobody had seen a boy. He went on asking until the light was going.
+
+When he came back through the square the stalls were coming down. A woman swept her step. Somewhere out of sight a child was called in to eat.
 
 ---
 
@@ -218,7 +232,7 @@ What he needed: where they had taken the boy, which he did not know. Somebody to
 
 And the day, which was not his. The Terriks were coming to the house tomorrow, and he was expected at that table, and had been expected at that table since he was old enough to sit at one. He had been gone the whole of today already. A day could be absorbed. Two would not be — and it would not arrive as an accusation, it would arrive as a mild question over the plates, in the voice his father used for weather, and Xion had watched that voice take a warehouse off a man.
 
-He went at it the way he went at a chest that would not clear, taking away the easy answers until only the true one was left standing — and the true one had already been handed to him that evening, in a market square, by his own body, standing still.
+He went at it the way he went at a chest that would not clear, taking away the easy answers until only the true one was left standing — and the true one had already been handed to him that evening, in a lane that went three ways, where nobody had seen a boy.
 
 He turned it over twice more looking for what he had missed.
 

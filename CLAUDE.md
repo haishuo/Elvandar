@@ -63,6 +63,24 @@ scene, and build it. **Never phrase a gap as a prohibition** ("no one in Uratha 
 recently it nearly argued the Book 9 judgment of Kandor Belus out of existence, on the grounds that no file mentioned
 clemency.*
 
+### The rules outrank the record — author's ruling, 2026-12-26
+
+**These rules override every ruling, note and constraint in the changelog, the master list, a beat draft's
+footer, or anywhere else.** Those record decisions made under the rules; they never bind against them. **If a
+recorded ruling forces Xion to stop acting like Xion, the ruling is wrong: change the ruling, not Xion.** Say
+which entry is wrong and correct it where it stands, so that nobody obeys it again.
+
+**An echo never wins against rules 1 and 2.** A mirror to another scene is nice to have. If keeping it needs
+something that doesn't make sense, or a person who isn't himself, the mirror loses, every time.
+
+**Write it as a simulation.** Define the character, then think hard about what *this* person does in *this*
+situation, and write that. Do not optimize for narrative benefit: if there is no arc, there is no arc. In
+particular, **not everything that happens to Xion is Mira again.** Where a situation really is that, let it be;
+never bend one until it is.
+
+*This entry exists because a recorded ruling against explaining Xion's "freeze" in B1 ch1 was obeyed until the
+chapter made him look selfish, and the first fix still left him standing in the square to protect an echo.*
+
 ### Corollaries
 
 **The Jurassic Park principle (under rule 3).** Some scenes take a single emotion and nothing

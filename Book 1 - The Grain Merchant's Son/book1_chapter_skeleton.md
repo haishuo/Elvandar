@@ -34,13 +34,15 @@ a cup set down, a tunic she made and never priced. He does not look at her while
 busy, and so neither does the reader.
 
 Afternoon: the market square. He reads the crowd the way he reads a bedside, and the grip that
-lands on the boy's arm lands on the seven stitches Xion put in that hand a week ago. A fabricated
-debt, two enforcers, and a twelve-year-old taken in front of forty people. Xion does not move.
-Acting would mean saying his own name, and he cannot.
+lands on the boy's arm lands on the seven stitches Xion put in that hand that morning. A fabricated
+debt, three enforcers, and a twelve-year-old taken in front of forty people. His own name would stop
+it, and it would finish Master Fen, and every patient Master Fen would ever have seen. He weighs that,
+and chooses the boy in front of him anyway, and the weighing has taken too long.
 
 And in the crowd, a woman in a brown cloak whose eyes go blue to amber. He never sees her face.
 He gets two steps after her, the boy cries out, and he turns back — which is the choice the
-ending then has to charge him for.
+ending then has to charge him for. By the time he has the breath to speak again Tam is round the
+corner, and he runs after them and finds three lanes and nobody who has seen a boy.
 
 Night: he changes out of Master Fen in a rented room that is a changing room and not a home, and
 goes up the hill to the **Kemvimore estate**, in at the delivery gate by a procedure eight years old,
@@ -53,14 +55,14 @@ the chapter previously ended in the rented room, which read as estrangement.* **
 and is not seen until ch10** — he is present only as the voice a mild question would arrive in.
 
 He goes home — and home, the chapter finally shows, is up the hill — and works the rescue the way he works a case: what he has, what he needs, and the
-easy answers taken away until the true one is left, which is the one his own body already gave
-him in the square. It fails on *where they took the boy*, which he does not know and will not
+easy answers taken away until the true one is left, which is the one he already had, in a lane where
+nobody had seen a boy. It fails on *where they took the boy*, which he does not know and will not
 know until ch12. Then he notices, without interpreting it, that he stopped thinking about Tam
 some time ago and is thinking about a hood coming down. The promise to act tomorrow closes it,
 now with the swap visible underneath it.
 
 **Sets up:** Everything. Tam, the verbana, the coded journals, the permission question (*"Can I
-have a look?"*), the freeze, the alias, Janice's economy of not-asking, and the question the last
+have a look?"*), the delay, the alias, Janice's economy of not-asking, and the question the last
 line of the book answers.
 
 ---
@@ -652,8 +654,8 @@ heist in ch16, the rescue attempt in ch17 — and a fourth, ch19's trance, happe
 not present to report on it. In every case the restriction produces the better scene, because what
 the book is about is a man who reads bodies and cannot read intentions.
 
-**The movements are deliberate and the length profile is load-bearing.** Ch1–8 run 1,214–2,772 with a
-mean near 1,865; ch9 nearly triples the floor; ch13–16 all exceed 3,100; ch17 contracts to 1,680. Long-then-
+**The movements are deliberate and the length profile is load-bearing.** Ch1–8 run 1,214–3,725 with a
+mean near 1,990; ch9 nearly triples the floor; ch13–16 all exceed 3,100; ch17 contracts to 1,680. Long-then-
 short is the signature for a disaster and its aftermath and fires three times (ch9–10 → ch11,
 ch16 → ch17, ch18–19 → ch20). **Check the profile before proposing any cut.** Two structural cuts
 proposed during the beat-draft pass — ch6's temple courtyard and ch8's middle conversation — were
