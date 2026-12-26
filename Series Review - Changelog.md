@@ -13073,3 +13073,7 @@ On the author's ruling: Hadrik Kemvimore was Lady Kemvimore's father and Rosik's
 **Rules:** *The rules outrank the record* added to §1 of `CLAUDE.md` and `AGENTS.md`. The third-pass ruling against explaining his "paralysis" is withdrawn where it stands. In the master list, ch1 leaves the *frozen silence* thread, and the cot-beat and corollary entries are rewritten.
 
 **Documents:** ch1 beat draft (beats 15, 16, 16b, 18, 19, 21b and footers) and skeleton, which also had two enforcers for three and stitches "a week" old. Footers in the ch8, ch9, ch11, ch12 and ch13 drafts no longer treat the square as a repeat of Mira.
+
+### 2026-12-26 - Three invitations, not four
+
+**B1 ch2, raised by the author.** Xion sent four identical notes to a meeting with three guests. The 2026-08-03 rewrite introduced the number, and the household note added on 2026-08-07 was counted on top of it as a fifth. Now three notes, three runners, and a fourth note for the house; beat draft 1b matches.
