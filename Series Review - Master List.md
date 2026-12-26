@@ -3067,6 +3067,9 @@ is sound even where his complaint about the work is justified. The four men appe
 [Kaha'ani register](Places/Kaha'an/houses_of_kahaan.md). Fabian Hadris, Orsino Tolvane and Quintus
 Malthorn come from Grain families. Bastian Morthen belongs to the house that backed Kalden.
 Orsino heads Tolvane in the next generation. Celia holds it in the Coterie years.
+**Quintus knows the three are to die.** He expects a bloodless coup for his own side. What
+appals Lucien is discovering that Quintus never reckoned on risking his own life even in victory.
+The proclamation and the question about Kess are proposed staging.
 **Proposed** — the customs papers, how long he means his promise and the word *pardon* as a clue.
 No change to the unnamed lesser house or to Nessa's cover.
 

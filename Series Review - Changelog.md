@@ -13112,3 +13112,9 @@ Added Vey and Alric entries to the Kaha'ani house register. Alric's Coterie alle
 Replaced the four new house names in the novella and Names.md with existing families. Fabian Seldrin
 became Fabian Hadris, Bastian Westmere became Bastian Morthen, Quintus Bellor became Quintus Malthorn
 and Orsino Redbrook became Orsino Tolvane. Added next-generation notes to the four house entries.
+
+### 2026-12-26 - Whose blood Quintus means
+
+Revised beats 6 and 11 of *A Man of His Word*, the register and the master list. On the author's
+clarification, Quintus objects to personal danger even if the coup succeeds. The proposed exchange
+turns on what Kess might do after Tiberian's death. Her response remains unknown.

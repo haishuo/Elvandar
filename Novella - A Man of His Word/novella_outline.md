@@ -138,7 +138,9 @@ princess says it too.
 
 **Settle it here.** They want her to poison her family and marry the man. Failing that, they
 will have the three killed and take her alive. Lucien has considered the possibility that both
-parties to the marriage will refuse. It changes what he will have to spend.
+parties to the marriage will refuse. It changes what he will have to spend. Quintus wants to be
+among the first signatories to the proclamation. Lucien has already reserved the first place
+for himself. The only difficulty either anticipates over the names is precedence.
 
 **Three weeks after the offer**, Lucien needs the figure for ready money. Bastian has forgotten.
 He is perfectly candid about it. He had a splendid dinner, saw every one of the men and never
@@ -228,16 +230,26 @@ Bastian makes his excuses privately afterward. He liked having a secret worth ke
 full table on a dull night. Lucien can cover his share. It takes him longer to discover how
 many men would take an invitation from Bastian and leave one from him unanswered.
 
-**Quintus lasts until the news about Kess.** The broker's answer leaves no interval since the
-Green Cities in which she has been away from Tiberian. Quintus had counted on the princess
-agreeing. There was to be an announcement one morning, and by supper they would be the
-government. Now he wants to know what happens to the men who paid for the attempt if even
-one of the three survives. Lucien has already lost a day to Bastian and has no patience left.
+**Quintus lasts until the news about Kess.** The broker confirms that Kess has never left
+Tiberian's side since the Green Cities. Quintus wants to know what becomes of her afterward.
+Lucien starts to go through the arrangements in case the prince survives. Quintus interrupts.
+He means if they succeed. Tiberian is dead, Kess is alive, and the men responsible for his
+death have just announced their names to the whole city. What makes Lucien so sure she will
+accept the new government?
+
+Lucien isn't sure. He wants to know when he ever said he was. Quintus had understood the
+whole point of getting Melina to do it was that the coup could be bloodless.
+
+**Let Lucien take a moment over that word.** Quintus was in the room when they agreed on
+the three deaths. Lucien goes back over what he has just heard until he understands whose
+blood Quintus has been counting.
 
 > “What do you think a coup involves?! Just walk up and ask the Valanars nicely if they wouldn’t mind dying for us?!!”
 
 Give Quintus the ordinary instant in which he expects the rest of the table to laugh. Lucien
 would have laughed with him a few months ago. Quintus asks him to take his name off the list.
+
+Lucien had always intended to put his own name first on the proclamation. Leave it there.
 
 **Leave Fabian for last among the friends who go.** He has learned how many houses the Empress
 could have proceeded against when she banned the Hunt. He has no wish to discover whether she
@@ -356,7 +368,7 @@ Celestine, no return to the palace.
   difficulty without having his next morning disposed of for him. Melina and Nessa still have
   to find those men and give them good reasons to leave.
 - **Leave room between the withdrawals.** Beat 11 runs over several meetings. Bastian found
-  the work tedious, Quintus took fright and Fabian made a judgment. Orsino takes as much
+  the work tedious, Quintus expected victory to keep him safe and Fabian made a judgment. Orsino takes as much
   exception to the orders as any of them and stays. Leave the fate of the waverers open.
 
 - **The promise.** This pass lets Lucien mean it long enough to price withdrawal. The first
