@@ -13077,3 +13077,7 @@ On the author's ruling: Hadrik Kemvimore was Lady Kemvimore's father and Rosik's
 ### 2026-12-26 - Three invitations, not four
 
 **B1 ch2, raised by the author.** Xion sent four identical notes to a meeting with three guests. The 2026-08-03 rewrite introduced the number, and the household note added on 2026-08-07 was counted on top of it as a fifth. Now three notes, three runners, and a fourth note for the house; beat draft 1b matches.
+
+### 2026-12-26 - Xion and Silvanno: seven years, confirmed
+
+On the author's ruling, the partnership stays at seven years, as in B1 ch3 and `Story Timeline.md`. The Kael and Silvanno sheets had Kael arriving two years after it began; corrected to one. No prose changed.
