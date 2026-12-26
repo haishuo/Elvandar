@@ -13124,3 +13124,9 @@ turns on what Kess might do after Tiberian's death. Her response remains unknown
 Added the Ashwood exchange to beat 11 of *A Man of His Word*. Lucien genuinely cannot answer
 Quintus. The fear that makes Quintus withdraw leaves his objection sound. Updated the master
 list and register. Kess's hypothetical response stays open.
+
+### 2026-12-26 - Initially
+
+Expanded the public trial in *A Man of His Word* to beats 15–20 and moved the cell scene to
+beat 21. Preserved the author's chosen exchange verbatim. Beats 5 and 13 introduce the failed
+inquiry and the council clerk's post. Recorded the trial decisions in the master list.

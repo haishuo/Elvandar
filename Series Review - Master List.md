@@ -3072,6 +3072,13 @@ appals Lucien is discovering that Quintus never reckoned on risking his own life
 **Quintus is right about Kess.** Lucien has no answer to what would bind her to the new
 government after they kill Tiberian. Keep the exchange in beat 11. Her actual response remains
 unknown. The proclamation is proposed staging.
+
+**The public trial, beats 15–20.** Keep the full exchange ending in *“Initially, yes.”* Lucien is
+present throughout, never on the stand. The magistrate establishes Orsino's intended authority.
+Lucien hears what his associates discussed in his absence. The clerk, the timing of the discussion,
+the Kess remark and the unanswered customs inquiry are proposed staging. The reader hears Lucien's
+earlier account of his borrowing after the Tolvane testimony. He never names Celestine. The
+identification in the cells follows in beat 21.
 **Proposed** — the customs papers, how long he means his promise and the word *pardon* as a clue.
 No change to the unnamed lesser house or to Nessa's cover.
 

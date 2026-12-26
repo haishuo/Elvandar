@@ -119,7 +119,10 @@ recommend the house when another member needs a quite different question answere
 A few of the men already head their houses and bring resources of their own. Most are waiting on
 inheritances. Lucien advances Fabian's share without making him ask in front of the others.
 Fabian stays late to help him put the accounts in order. They have a better time over the
-figures than they did at the party.
+figures than they did at the party. Their one dispute is over a fruitless inquiry Fabian
+paid for out of the advance. Who gave the first order honoured at customs after the Rending?
+The warrant names the man who signed it. Fabian wants the man who told him to sign. Even the
+Orb Weaver can't give him that. They finally enter the loss against Lucien, amount only.
 
 Bastian volunteers to find out which of the promises made at his last supper were for ready
 money and which for money the men expect to have next quarter. Lucien asks if a week will do.
@@ -317,7 +320,8 @@ for her again.**
 
 The men who remain are the men most willing to proceed. The room is easier to manage than it has
 been in weeks. At last Lucien gets through an entire meeting without anybody asking him to defend
-a decision twice. When they come to money Orsino states what Tolvane will supply before
+a decision twice. Orsino has even offered to find a clerk to keep the new council's minutes.
+Lucien is glad to leave it to him. When they come to money Orsino states what Tolvane will supply before
 Lucien can open his mouth. They have learned how to work together just in time.
 
 They have no undertaking from Melina. They vote to use the arrangement they made against her
@@ -335,39 +339,135 @@ name.
 He has a moment to see what Celestine understands when she hears the charge. No opportunity
 for a private word. He expects to see her when visitors are allowed.
 
-The distances come out in evidence later. Nobody got within fifty feet of any of the three.
-Nobody touched Melina. This is as close as the reader comes to the fighting.
+The first time he hears how close they came is in open court.
 
-### 15. The evidence
+## The trial
 
-The investigators are extraordinarily well informed about some things. They know where to look
-for purchases several men removed from the people who paid. Elsewhere they ask him perfectly
-genuine questions to which he could easily supply the answers. One such gap covers the interval
-between exhausting his purse and borrowing against his inheritance.
+Lucien sits through the prosecution. The magistrate questions the witnesses. Lucien never takes
+the stand. Let him be a very good judge of the evidence for as long as he knows more than the
+man giving it. Every conversation he missed reaches him in somebody's account of it, with all
+the inconvenience of a witness who cannot remember the part Lucien most wants to hear.
 
-He accounts for the lenders. **He never names Celestine.** No offer of mercy, no bargain over
-her, no examiner who has somehow guessed. Give him the ordinary difficulty of answering a
-question about where he looked for money in the order in which he looked for it, with one
-conversation missing.
+### 15. The distance
 
-He keeps expecting her. He is free to be hurt by her absence. He never learns on the page that
-she tried to come and the Marquis would not let her.
+He has been expecting Celestine since the arrest. He has had time to be hurt by her absence
+and to prepare several quite different answers to the question she will ask him. He looks for
+her when they bring him in. He never learns why she couldn't come.
 
-### 16. The man who said no
+An Arol Batae officer gives the distances. Lucien has spent his confinement trying to work out
+which of the three they nearly got. The magistrate has to take the officer back over the ground
+because the first answer covers only the Empress. Her consort was farther off. So was the
+prince. **Fifty feet was the nearest anybody came.** Nobody laid a hand on Melina.
 
-At the public proceedings the crown makes a point of sparing Kalden's son. Lucien hears the
-man's refusal given the weight of evidence. He remembers the conversation very well. The account
-is accurate. So is the account of what Lucien did afterward.
+Lucien wants the magistrate to ask how long the guard had been expecting them. He gets the
+names of the men taken alive instead. He knows several by the sums beside them in the accounts.
+Until this morning he had never seen their faces.
+
+### 16. Who paid
+
+The first part of the case he could put straight in five minutes. A man who carried a payment
+can identify the buyer and the man he handed it to. He has no idea whose money it was. Lucien
+could tell them the sum, who advanced it and when it was repaid. He is still keeping a running
+total when the questions turn to the purchases that brought back nothing.
+
+**Give him one he remembers particularly well.** At the accounts evening in beat 5, Fabian
+paid for an inquiry out of Lucien's advance and got back word that the information could not
+be had. They spent longer deciding whose loss that was than on all the other entries put
+together. Now the magistrate has the exact wording of Fabian's question and needs two
+witnesses to establish who found the money. Lucien is gratified when they finally get it right.
+
+The questioning separates the men who came to supper from the men who could commit the
+circle to a course of action. It suits Lucien very well to hear how often a witness had to
+refer something to him. He would dispute very little of the account of his authority.
+He is particularly interested to hear how little discretion Orsino claims to have had.
+
+### 17. Initially
+
+The magistrate is establishing what Orsino expected to get for Tolvane's money. Bring in a
+man who had good reason to ask him directly. A clerk in Orsino's service had been offered
+the work of keeping the new council's minutes. He wanted to know whom he would answer to.
+Lucien had been pleased when Orsino undertook to find them a man. He is surprised to learn
+how early Orsino had filled the post.
+
+> "And who was to preside over this council?"
+>
+> "Lord Tolvane."
+>
+> Lucien frowned.
+>
+> "You are certain of that?"
+>
+> "Yes, Magistrate."
+>
+> "We have heard considerable testimony to the effect that Lord Vey was to occupy that position."
+>
+> "Initially, yes."
+
+**Let the clerk wait for the next question.** Lucien's first thought is that the man has
+the offices mixed up. There was to be a deputy. He can remember precisely where Orsino was
+sitting when they settled it.
+
+The magistrate asks when Lord Tolvane expected to succeed Lord Vey. The clerk can't give him
+a date. Vey was to preside until the council had the disposal of the revenues and could meet
+its own expenses. After that they could afford to lose him.
+
+What if Lord Vey declined to give up the chair? The clerk heard one of the gentlemen
+present ask Orsino whether they expected to have any more difficulty with Vey than with the three
+Valanars. **Orsino's answer was that
+Vey had no Kess Ashwood.**
+
+### 18. The interruption
+
+The magistrate wants the names of the other gentlemen. Lucien wants to know whether Orsino
+laughed. He can hear the line either way. The magistrate has no reason to ask.
+
+One thing the clerk can place exactly. He had stayed late to enter the extra sum his master
+had agreed to supply that evening. Lucien knows the sum. It was the night Orsino made him
+ask nicely. It takes him a moment to put the two parts of that evening in order. When he picked up with
+Quintus where he had left off, he thought the interruption was over. Orsino went home
+that evening and discussed how long Lucien had to live.
+
+Let Lucien remember the considerable relief of the last meeting, when Orsino had announced
+his contribution before Lucien could ask and left him the chair without discussion. He had
+gone home that night thinking how well the two of them would govern together.
+
+**Keep the limits of the evidence.** Orsino intended to succeed him. At least two men were
+prepared to discuss killing him if he resisted. How far they had agreed, and who else knew,
+Lucien may never learn. Give him the quite practical difficulty of listening for the next
+name while trying to remember every man who had been pleasant to him since that evening.
+
+### 19. The other application
+
+Back to the money. A lender is giving the dates of Lucien's applications for advances against
+his inheritance. There is a gap between the exhaustion of his purse and the first application.
+The magistrate asks the lender whether Lucien had sought help anywhere else. Lucien knows
+the answer to the day. For the first time since the clerk sat down he gives a witness his full attention.
+
+The lender cannot say. The examiner who questioned Lucien after the arrest reads back the
+relevant part of his account. **This is where the reader hears how he answered.** He gave the careful houses on
+Vessel Street in the order in which they turned him down, then the names of the men who would
+lend. He left out the first person he asked. Nobody in the room supplies the omission.
+
+He had given that account before he knew what Orsino said. He has stood by it through the
+trial. No offer of mercy, no invitation to trade her name for anything. The magistrate moves
+on to the terms of the loan. Lucien realizes he has been looking for Celestine again.
+
+### 20. The man who said no
+
+Kalden's son is spared in public. Give Lucien the particular discomfort of hearing the man's
+refusal accepted on the evidence of people who were there. The account is accurate. He can
+still hear Quintus pointing out that the fellow had said no. He remembers how little difference
+it made to the evening's business.
 
 Conviction for high treason. The ringleaders are to die in the morning. Give him some time in
 which the only thing he can think about is the morning.
 
-What draws him back to the proceedings is a small surprise in the accounts. The investigators
-knew exactly what Fabian had asked for and had to ask who paid. Lucien paid. He remembers
-the evening they spent together over the figures. For that purchase he can put the buyer, the
-inquiry and the answer together. He starts on the others.
+Back in the cell he finds himself trying to remember whether Fabian ever paid him back for
+that useless inquiry. The question comes back to him word for word in the magistrate's voice.
+He and Fabian had entered it in their accounts as a loss, with a figure beside it. **They
+never wrote down what Fabian asked.**
 
-### 17. The last customer
+### 21. The last customer
 
 Work back through purchases the reader saw him make or reimburse. What the authorities knew
 with such precision was **what the circle had asked**, down to inquiries that came to nothing.
