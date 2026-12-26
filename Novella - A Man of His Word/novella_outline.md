@@ -231,14 +231,43 @@ full table on a dull night. Lucien can cover his share. It takes him longer to d
 many men would take an invitation from Bastian and leave one from him unanswered.
 
 **Quintus lasts until the news about Kess.** The broker confirms that Kess has never left
-Tiberian's side since the Green Cities. Quintus wants to know what becomes of her afterward.
-Lucien starts to go through the arrangements in case the prince survives. Quintus interrupts.
-He means if they succeed. Tiberian is dead, Kess is alive, and the men responsible for his
-death have just announced their names to the whole city. What makes Lucien so sure she will
-accept the new government?
+Tiberian's side since the Green Cities. Quintus has the proposed proclamation in front of
+him. He was very particular about where his name went on it.
 
-Lucien isn't sure. He wants to know when he ever said he was. Quintus had understood the
-whole point of getting Melina to do it was that the coup could be bloodless.
+> "What happens to Ashwood?"
+>
+> "What about her?"
+>
+> "Afterward."
+>
+> Lucien frowned. "The prince will be dead."
+>
+> "Yes, Lucien. That's rather the part I'm concerned about."
+>
+> "She'll have to accept the new government like everyone else."
+>
+> "Why?"
+>
+> "Because—"
+>
+> Lucien stopped.
+>
+> "Because what?"
+>
+> "There'll be a Valanar on the throne."
+>
+> "Splendid. Does she work for the Valanars?"
+>
+> "She protects the Crown Prince."
+>
+> "Yes. And we'll have killed him."
+
+**Give Lucien time to try.** He has a perfectly good argument about the Arol Batae. He tries
+to think of a single occasion on which he has seen anybody give Ashwood an order.
+Quintus waits. Lucien has nothing.
+
+Quintus looks down at the names again. He'd understood the whole point of getting Melina
+to do it was that the coup could be bloodless.
 
 **Let Lucien take a moment over that word.** Quintus was in the room when they agreed on
 the three deaths. Lucien goes back over what he has just heard until he understands whose
@@ -250,6 +279,9 @@ Give Quintus the ordinary instant in which he expects the rest of the table to l
 would have laughed with him a few months ago. Quintus asks him to take his name off the list.
 
 Lucien had always intended to put his own name first on the proclamation. Leave it there.
+**Quintus loses his nerve and wins the argument.** Lucien can tell himself all the way home
+that he'd never ask another man to take a risk he wouldn't take himself. He still can't
+answer *why*. Leave what Kess would actually do to the reader.
 
 **Leave Fabian for last among the friends who go.** He has learned how many houses the Empress
 could have proceeded against when she banned the Hunt. He has no wish to discover whether she

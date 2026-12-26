@@ -148,7 +148,7 @@ day. Neither has ever said so to the other on the page.
 |---|---|
 | **Fabian Hadris** | Lucien's friend who offers him the chair, helps with the accounts and settles up before leaving |
 | **Bastian Morthen** | Host of the circle's suppers, early to withdraw |
-| **Quintus Malthorn** | Makes the first dangerous joke. Withdraws when he realizes even victory could cost him his life |
+| **Quintus Malthorn** | Makes the first dangerous joke. Loses his nerve, but his question about Kess goes unanswered |
 | **Orsino Tolvane** | Head of House Tolvane, committed to the coup and unwilling to take orders from Lucien |
 
 See [The Marriage of the Tiger Prince](Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md).

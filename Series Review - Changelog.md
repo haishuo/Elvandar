@@ -13118,3 +13118,9 @@ and Orsino Redbrook became Orsino Tolvane. Added next-generation notes to the fo
 Revised beats 6 and 11 of *A Man of His Word*, the register and the master list. On the author's
 clarification, Quintus objects to personal danger even if the coup succeeds. The proposed exchange
 turns on what Kess might do after Tiberian's death. Her response remains unknown.
+
+### 2026-12-26 - Quintus asks why
+
+Added the Ashwood exchange to beat 11 of *A Man of His Word*. Lucien genuinely cannot answer
+Quintus. The fear that makes Quintus withdraw leaves his objection sound. Updated the master
+list and register. Kess's hypothetical response stays open.
