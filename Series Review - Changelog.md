@@ -13105,3 +13105,10 @@ Named Fabian Seldrin, Bastian Westmere, Quintus Bellor and Orsino Redbrook in th
 outline and register. Gave Lucien the author's three-week wait and the outburst over the coup.
 The objections on rank come from a man who leaves and one who stays. Updated Lucien's sheet
 and the master list. The withdrawal scenes remain in Lucien's POV.
+
+### 2026-12-26 - House Vey, House Alric and Lucien's circle
+
+Added Vey and Alric entries to the Kaha'ani house register. Alric's Coterie allegiance remains open.
+Replaced the four new house names in the novella and Names.md with existing families. Fabian Seldrin
+became Fabian Hadris, Bastian Westmere became Bastian Morthen, Quintus Bellor became Quintus Malthorn
+and Orsino Redbrook became Orsino Tolvane. Added next-generation notes to the four house entries.

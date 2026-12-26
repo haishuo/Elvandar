@@ -3063,7 +3063,10 @@ lying bitch. His insistence on getting things done gives the circle direction an
 insufferable. Without him they would probably never have acted. Melina and Nessa exploit the damage.
 The early company includes men who enjoy the secret and expect little labour or danger. Lucien
 tries asking, gets left with the work and eventually orders his peers about. Their objection on rank
-is sound even where his complaint about the work is justified. The four named men are local to the novella.
+is sound even where his complaint about the work is justified. The four men appear in the novella. Their houses are established in the
+[Kaha'ani register](Places/Kaha'an/houses_of_kahaan.md). Fabian Hadris, Orsino Tolvane and Quintus
+Malthorn come from Grain families. Bastian Morthen belongs to the house that backed Kalden.
+Orsino heads Tolvane in the next generation. Celia holds it in the Coterie years.
 **Proposed** — the customs papers, how long he means his promise and the word *pardon* as a clue.
 No change to the unnamed lesser house or to Nessa's cover.
 

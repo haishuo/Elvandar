@@ -28,18 +28,22 @@ those balls. He knows perfectly well whom she means to marry.
 
 ## The men at supper
 
+The old Grain families supply three of them. Bastian comes from the house that backed
+Kalden's claim. These are the sons' commitments. Lucien is counting on their fathers to
+fall in line afterward, and Orsino already speaks for his own house.
+
 Four to follow among the larger circle. Bring them in over the first two evenings, as people
 Lucien has known long enough to do very good imitations of.
 
-- **Fabian Seldrin** has the run of his father's papers. The friend Lucien likes arguing with
+- **Fabian Hadris** has the run of his father's papers from the Grain import trade. The friend Lucien likes arguing with
   best. If he says Thursday, Lucien can have supper sent up on Thursday.
-- **Bastian Westmere** gives excellent suppers. Half these men first met at his table. He has
+- **Bastian Morthen** gives excellent suppers. Half these men first met at his table. He has
   a genuine gift for getting a man to promise something over a glass and a lifetime's experience
   of having somebody else see to it in the morning.
-- **Quintus Bellor** can remember a funny thing somebody said three winters ago down to the
+- **Quintus Malthorn** can remember a funny thing somebody said three winters ago down to the
   inflection. Lucien has his best evenings beside him. He wants to be there when history is
   made and has a fairly definite idea of where the two of them will be sitting to watch.
-- **Orsino Redbrook** already heads his house. He supplies money of his own, favours restoration
+- **Orsino Tolvane** already heads his house. He supplies money of his own, favours restoration
   and expects to have a considerable say in it. He will still be there at the end.
 
 ## The beats
@@ -209,7 +213,8 @@ He gives Bastian the names of the men whose money is overdue and tells him to co
 it tomorrow. Orsino will make good any shortfall. Lucien is well into telling Quintus where
 he is expected in the morning before he realizes Orsino is still speaking to him.
 
-Bastian objects first. House Westmere is as old as House Vey. Lucien can give orders to the
+Bastian objects first. House Morthen is as old as House Vey and can trace its descent to
+an imperial prince. Lucien can give orders to the
 men of his household. Bastian is getting rather tired of being addressed as one of them.
 Lucien asks whether he remembers the dinner. Bastian remembers the menu.
 Lucien gets halfway through the history of those three weeks before Orsino wants to know
@@ -268,7 +273,7 @@ for her again.**
 
 The men who remain are the men most willing to proceed. The room is easier to manage than it has
 been in weeks. At last Lucien gets through an entire meeting without anybody asking him to defend
-a decision twice. When they come to money Orsino states what Redbrook will supply before
+a decision twice. When they come to money Orsino states what Tolvane will supply before
 Lucien can open his mouth. They have learned how to work together just in time.
 
 They have no undertaking from Melina. They vote to use the arrangement they made against her

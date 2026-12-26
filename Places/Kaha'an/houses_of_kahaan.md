@@ -35,7 +35,7 @@ through different histories:
 | Foreign name recognized whole under Kaha'ani law | **Sa Ko Ren / House Ren** | Keep; do not segment as Balishan |
 | Title often mistaken for a House name | **Dermir** | “Slaver King”; an insult Ronas adopted as his byname. Not a *seldal* name |
 | Reader-translated transparent charter-name | **Greystone, Umberlow, Ashworth, Blackmoor, Silverbrook, Thornwood, Whitmore, Fairwind, Ironwood** | English semantic translations; native sound-forms remain uncoined |
-| Plausible but still unanalysed support-canon forms | **Sedranne, Altamiris, Thessalar, Valoreth, Tolvane, Malthorn, Corvallen, Nerrick, Belgrand, Vorthak, Morthen** | Retain provisionally; none establishes new morphology |
+| Plausible but still unanalysed support-canon forms | **Sedranne, Altamiris, Thessalar, Valoreth, Tolvane, Malthorn, Corvallen, Nerrick, Belgrand, Vorthak, Morthen, Vey, Alric** | Retain provisionally; none establishes new morphology |
 | Learned or cross-cultural form awaiting its regional language | **Meridian** | Preserve its Silaris dependency; derive or revise during the Silarian pass |
 
 Fossil patronymic ***-annas*** /an.nas/ is established only in ***Lar-annas***, approximately “descendants
@@ -299,6 +299,9 @@ House Hadris operated as grain merchants during the imperial period, working clo
 #### Current Status
 Fully integrated with Grain cartel operations, representing the successful adaptation of merchant houses to the new economic reality.
 
+**Between Books 7 and 8.** Fabian Hadris brings the old customs papers to Lucien’s table.
+See [A Man of His Word](../../Novella%20-%20A%20Man%20of%20His%20Word/novella_outline.md).
+
 ---
 
 ### House Tolvane - "The Field Managers"
@@ -319,6 +322,9 @@ House Tolvane specialized in agricultural management, working as estate supervis
 #### Current Status
 Serves as administrative backbone of Grain cartel operations, applying agricultural management principles to import and distribution logistics.
 
+**Between Books 7 and 8.** By the time of the conspiracy Orsino Tolvane heads the house and commits funds of his own.
+See [A Man of His Word](../../Novella%20-%20A%20Man%20of%20His%20Word/novella_outline.md).
+
 ---
 
 ### House Malthorn - "The Provision Masters"
@@ -338,6 +344,26 @@ House Malthorn operated mills, processing facilities, and food preparation opera
 
 #### Current Status
 Integral to Grain cartel operations, providing essential food processing services that transform imported raw materials into distributed products.
+
+**Between Books 7 and 8.** Quintus Malthorn joins Lucien’s circle and withdraws before the attempt.
+See [A Man of His Word](../../Novella%20-%20A%20Man%20of%20His%20Word/novella_outline.md).
+
+---
+
+### House Vey
+
+The Marquis of Vey was among the nobles who rode in the Great Hunt before Elara banned it.
+His house made much of its fortune on Vessel Street by handling Kemvimore paper. By the end
+of the Coterie years roughly thirty percent of the family's wealth was tied up in Grain.
+The cartel's fall cost the Veys much of their influence at court. They remained rich.
+
+#### The next generation
+
+[Celestine Vey](../../People/Celestine%20Vey.md), the elder child, sought to recover the family's
+standing by marrying Tiberian Valanar. Her younger brother [Lucien](../../People/Lucien%20Vey.md)
+financed an attempt to restore the Coterie. Celestine refused him both her help and her money.
+Lucien was executed for high treason. The account of their last agreement is in
+[The Marriage of the Tiger Prince](../../Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md#the-vey-siblings).
 
 ---
 
@@ -570,6 +596,24 @@ House Morthen represents a distant branch of House Valanar, tracing their lineag
 
 #### Current Status
 Primary noble house leadership within the Erulian Claimant, providing genealogical arguments for Erulian claims while organizing covert support activities.
+
+**Between Books 7 and 8.** Bastian Morthen hosts the early suppers and withdraws before the attempt. His family had backed Kalden’s claim. The conspirators want only the use of the name.
+See [A Man of His Word](../../Novella%20-%20A%20Man%20of%20His%20Word/novella_outline.md).
+
+---
+
+## Houses at the Restored Court
+
+### House Alric
+
+The wealthy Count Alric's only daughter, [Aurelia](../../People/Aurelia%20Alric.md), was introduced to
+Tiberian Valanar by Empress Elara. The count had prepared her for the acquaintance by
+coaching her in cavalry tactics. The two first got on well when Aurelia told the prince how
+thoroughly military affairs bored her.
+
+Aurelia married Tiberian between *Last Debts* and *Shattered Mirror* and became Crown Princess.
+Their courtship is in [A Suitable Match](../../Novella%20-%20A%20Suitable%20Match/novella_outline.md).
+The house's alignment under the Coterie is unknown.
 
 ---
 
