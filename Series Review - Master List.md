@@ -3053,6 +3053,15 @@ princess the city called a spider. The city does not.
 in canon had recorded the birth order. Recorded on both twins' sheets and in `Story Timeline.md`. Any plot that
 assumes she resents the succession is a misreading by the people in it, not by the book.
 
+### A Man of His Word — companion outline, 2026-12-26
+
+[First outline](Novella%20-%20A%20Man%20of%20His%20Word/novella_outline.md). Author's title and sole POV,
+Lucien Vey. The decision below to keep Melina's investigation off the page stands. The companion
+follows the man losing his coalition, outside the nine novels and outside *A Suitable Match*.
+The Offstage accounts remain authoritative. **Proposed, not settled** — Lucien as the prisoner,
+how long he means his promise, the friend who offers him the chair and the word *pardon* as a clue.
+No change to the unnamed lesser house or to Nessa's cover.
+
 ### The Children of the Great Hunt — author's design, 2026-11-02
 
 **New Offstage entry** (`Offstage/The Children of the Great Hunt.md`). Elara bans the Great Hunt among her first edicts and declines to arrest the

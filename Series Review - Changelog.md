@@ -13085,3 +13085,9 @@ On the author's ruling, the partnership stays at seven years, as in B1 ch3 and `
 ### 2026-12-26 - Who is bleeding in ch6
 
 **B1 ch6, raised by the author.** Xion's *"you've never done it while bleeding from a knife wound"* made Elara the wounded one. Now *"you've never done it next to a man with a hole in him."*
+
+### 2026-12-26 - A Man of His Word
+
+Added the first [companion outline](Novella%20-%20A%20Man%20of%20His%20Word/novella_outline.md) and indexed it
+in the series outline and master list. Seventeen beats, Lucien Vey throughout. The proposed cell scene
+identifies the unnamed prisoner as Lucien. No change to the Offstage accounts or existing novels.
