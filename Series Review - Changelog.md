@@ -13081,3 +13081,7 @@ On the author's ruling: Hadrik Kemvimore was Lady Kemvimore's father and Rosik's
 ### 2026-12-26 - Xion and Silvanno: seven years, confirmed
 
 On the author's ruling, the partnership stays at seven years, as in B1 ch3 and `Story Timeline.md`. The Kael, Silvanno and Xion sheets had Kael arriving two years after it began; corrected to one. No prose changed.
+
+### 2026-12-26 - Who is bleeding in ch6
+
+**B1 ch6, raised by the author.** Xion's *"you've never done it while bleeding from a knife wound"* made Elara the wounded one. Now *"you've never done it next to a man with a hole in him."*

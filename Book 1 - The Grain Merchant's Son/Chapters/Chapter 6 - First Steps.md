@@ -4,7 +4,7 @@ The morning sun cast long shadows through the narrow streets as Xion led Elara o
 
 Elara adjusted her own worn cloak—one she'd apparently been using for her secret excursions. "I'm not completely helpless at subterfuge."
 
-"No, but you've never done it while bleeding from a knife wound." The words came out sharper than he'd intended, stress making him snappish.
+"No, but you've never done it next to a man with a hole in him." The words came out sharper than he'd intended, stress making him snappish.
 
 She glanced at his bandaged shoulder with something that might have been guilt. "How does it feel?"
 
