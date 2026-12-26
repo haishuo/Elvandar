@@ -13080,4 +13080,4 @@ On the author's ruling: Hadrik Kemvimore was Lady Kemvimore's father and Rosik's
 
 ### 2026-12-26 - Xion and Silvanno: seven years, confirmed
 
-On the author's ruling, the partnership stays at seven years, as in B1 ch3 and `Story Timeline.md`. The Kael and Silvanno sheets had Kael arriving two years after it began; corrected to one. No prose changed.
+On the author's ruling, the partnership stays at seven years, as in B1 ch3 and `Story Timeline.md`. The Kael, Silvanno and Xion sheets had Kael arriving two years after it began; corrected to one. No prose changed.
