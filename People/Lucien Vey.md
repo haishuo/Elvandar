@@ -14,7 +14,10 @@ through it.
 Left to themselves, the young nobles would probably have spent their evenings complaining indefinitely.
 Lucien cannot let a matter drop until somebody has undertaken to see to it. He puts up his own money
 and takes on work himself. He holds the others to their undertakings, then begins making those
-undertakings for them. Once he has paid for something, he assumes everyone involved owes him
+undertakings for them. He has asked nicely and found himself doing the work three weeks later
+because the man who volunteered forgot. By the end even a peer who has never once kept him
+waiting gets orders. Lucien thinks their sensitivity about rank is wasting time he cannot spare.
+Once he has paid for something, he assumes everyone involved owes him
 obedience. The peers he needs hear themselves
 addressed as dependents. He admires Rosik's power and has little sense of the work that held Rosik's
 alliances together.

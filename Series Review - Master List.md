@@ -3061,8 +3061,10 @@ follows the man losing his coalition, outside the nine novels and outside *A Sui
 **Author's ruling.** Lucien is the prisoner who identifies Melina as the Orb Weaver and calls her a
 lying bitch. His insistence on getting things done gives the circle direction and eventually makes him
 insufferable. Without him they would probably never have acted. Melina and Nessa exploit the damage.
-**Proposed** — the customs papers, how long he means his promise, the friend who offers him the chair
-and the word *pardon* as a clue.
+The early company includes men who enjoy the secret and expect little labour or danger. Lucien
+tries asking, gets left with the work and eventually orders his peers about. Their objection on rank
+is sound even where his complaint about the work is justified. The four named men are local to the novella.
+**Proposed** — the customs papers, how long he means his promise and the word *pardon* as a clue.
 No change to the unnamed lesser house or to Nessa's cover.
 
 ### The Children of the Great Hunt — author's design, 2026-11-02

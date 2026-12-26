@@ -142,6 +142,15 @@ day. Neither has ever said so to the other on the page.
 | **[Lucien Vey](People/Lucien%20Vey.md)** | Principal financier of the Children of the Great Hunt; executed for high treason |
 | **[Aurelia Alric](People/Aurelia%20Alric.md)** | Only daughter of Count Alric; **marries Tiberian Valanar** and becomes Crown Princess |
 
+[A Man of His Word](Novella%20-%20A%20Man%20of%20His%20Word/novella_outline.md) only
+
+| Name | Who |
+|---|---|
+| **Fabian Seldrin** | Lucien's friend who offers him the chair, helps with the accounts and settles up before leaving |
+| **Bastian Westmere** | Host of the circle's suppers, early to withdraw |
+| **Quintus Bellor** | Makes the first dangerous joke and loses his nerve over Kess |
+| **Orsino Redbrook** | Head of House Redbrook, committed to the coup and unwilling to take orders from Lucien |
+
 See [The Marriage of the Tiger Prince](Offstage/The%20Marriage%20of%20the%20Tiger%20Prince.md).
 
 ## Book 8

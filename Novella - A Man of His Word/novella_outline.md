@@ -26,6 +26,22 @@ He takes it for granted that if either of them gets House Vey back where it belo
 will be delighted. He has given very little thought to what his sister has been doing at all
 those balls. He knows perfectly well whom she means to marry.
 
+## The men at supper
+
+Four to follow among the larger circle. Bring them in over the first two evenings, as people
+Lucien has known long enough to do very good imitations of.
+
+- **Fabian Seldrin** has the run of his father's papers. The friend Lucien likes arguing with
+  best. If he says Thursday, Lucien can have supper sent up on Thursday.
+- **Bastian Westmere** gives excellent suppers. Half these men first met at his table. He has
+  a genuine gift for getting a man to promise something over a glass and a lifetime's experience
+  of having somebody else see to it in the morning.
+- **Quintus Bellor** can remember a funny thing somebody said three winters ago down to the
+  inflection. Lucien has his best evenings beside him. He wants to be there when history is
+  made and has a fairly definite idea of where the two of them will be sitting to watch.
+- **Orsino Redbrook** already heads his house. He supplies money of his own, favours restoration
+  and expects to have a considerable say in it. He will still be there at the end.
+
 ## The beats
 
 ### 1. The walk home
@@ -35,10 +51,9 @@ was so funny that the whole room turned to look at Lucien's end of it. He gives 
 She improves the imitation. By the time they get home he has decided to steal hers.
 
 Only as he lies awake trying to remember the exact words does the reader get the rest of the
-evening. The laughter was earlier. Much later somebody made a joke about how few people actually
-stood between them and the government of Kaha'an. Nobody laughed. One of the others asked if he
-meant it. Lucien had time to answer for his friend and let the moment pass. He wanted to hear
-the answer too.
+evening. The laughter was earlier. Much later Quintus made a joke about how few people actually
+stood between them and the government of Kaha'an. Nobody laughed. Orsino asked if he meant it.
+Lucien had time to answer for Quintus and let the moment pass. He wanted to hear the answer too.
 
 ### 2. The next invitation
 
@@ -47,23 +62,22 @@ since. Lucien gets them talking again, on the safe ground of what their fathers 
 Marquis's Hunt is one of the good stories in his house. Lucien knows who rode beside his father,
 whose invitation was sought and how far men came for it. He never saw the prey.
 
-They have been having this conversation for so long that Lucien knows who will call for the
-Coterie back, who will say the customs houses would never take orders from it now and who will
-say somebody ought to look up the old warrants and see. Even the news from the Golden Path has
-only given them a new way to begin it.
+Lucien knows the order of this conversation by heart. Orsino calls for the Coterie back.
+Fabian says the customs houses would never take orders from it now. Bastian suggests somebody
+ought to look up the old warrants and see. Even the news from the Golden Path has only given
+them a new way to begin it.
 
-This time Lucien asks the last man how long it would take him to lay hands on one. The man
-looks at the friend beside him. His father kept every customs paper the house ever received.
-Between them they can have it by Thursday. Lucien offers his own family's papers for comparison,
-fixes the hour and undertakes to have supper sent up. They have been asking for somebody to
-do something for months. **On Thursday they all come.**
+This time Lucien asks Bastian how long it would take him to lay hands on one. Bastian turns
+to Fabian. His father kept every customs paper the house ever received. Fabian can have it by
+Thursday. Lucien offers his own family's papers for comparison, fixes the hour and undertakes
+to have supper sent up. **On Thursday they all come.**
 
 ### 3. The morning after
 
-Start with supper going cold. The friend who brought his father's papers has found a warrant
+Start with supper going cold. Fabian has found a warrant
 issued in the very week the Coterie took power. Lucien has the corresponding one from House
 Vey. Half the table is leaning across him to see the signatures. For once they can settle an
-argument. His friend wants to settle another. Suppose tomorrow morning the entire Imperial
+argument. Fabian wants to settle another. Suppose tomorrow morning the entire Imperial
 House is dead. Who gets the palace open?
 
 They spend a happy, absorbed evening on the problem. The customs houses ran for twenty years
@@ -72,7 +86,7 @@ his father's day and whose name was on the paper. By the time they part, they ha
 living Valanar and the beginnings of a council to govern in her name.
 
 As they break up Lucien does it again. At every *somebody ought to* he stops them long enough
-to get a man and a day. He takes the most time-consuming job himself. **His friend asks Lucien
+to get a man and a day. He takes the most time-consuming job himself. **Fabian asks Lucien
 to take the chair** at their next meeting. He wants another evening like this one.
 
 Lucien goes home and tells Celestine how late they sat up. For once he has nothing funny to tell her.
@@ -99,9 +113,13 @@ a small, ordinary difficulty which the broker resolves to Lucien's satisfaction.
 recommend the house when another member needs a quite different question answered.
 
 A few of the men already head their houses and bring resources of their own. Most are waiting on
-inheritances. Lucien advances a friend's share without making him ask in front of the others.
-The friend who first offered him the chair stays late to help him put the accounts in order. They have a better time over the
+inheritances. Lucien advances Fabian's share without making him ask in front of the others.
+Fabian stays late to help him put the accounts in order. They have a better time over the
 figures than they did at the party.
+
+Bastian volunteers to find out which of the promises made at his last supper were for ready
+money and which for money the men expect to have next quarter. Lucien asks if a week will do.
+Bastian laughs. He'll see every one of them at dinner tomorrow.
 
 ### 6. The bridegroom
 
@@ -110,13 +128,18 @@ bargaining. The fellow wants to be left alone. Give him time to explain what he 
 doing with the rest of his life. Lucien listens courteously and comes away particularly pleased
 that the man has so few ambitions.
 
-Back in company he reports that the marriage will present no difficulty. Somebody who was there
-with him points out that the fellow said no. They have to settle what they will do if the
+Back in company he reports that the marriage will present no difficulty. Quintus, who went
+with him, points out that the fellow said no. They have to settle what they will do if the
 princess says it too.
 
 **Settle it here.** They want her to poison her family and marry the man. Failing that, they
 will have the three killed and take her alive. Lucien has considered the possibility that both
 parties to the marriage will refuse. It changes what he will have to spend.
+
+**Three weeks after the offer**, Lucien needs the figure for ready money. Bastian has forgotten.
+He is perfectly candid about it. He had a splendid dinner, saw every one of the men and never
+thought of it once. He offers to do it tomorrow. Lucien spends the next day making the calls
+himself. Let one of the men he calls on tell him how much he enjoyed that dinner.
 
 ### 7. Terms
 
@@ -125,13 +148,12 @@ doubts among his friends. A lesser house will undertake the work. He takes consi
 over the terms and gets a commitment while the others are still arguing about whether to try the
 Long Knives again. Their relief is real.
 
-His friend sees a loose end in the agreement and says somebody ought to see to it. Lucien gives
-him the job and fixes the hour. He used to wait for the man to supply the day. His friend has
-business of his own in the morning and offers the afternoon. Lucien reminds him, in company,
+Fabian sees a loose end in the agreement. Lucien gives him the job and fixes the hour. Fabian
+has business of his own in the morning and offers the afternoon. Lucien reminds him, in company,
 whose money is standing in for his.
 
 **The errand gets done in the morning.** It saves them a second round of negotiations. Lucien
-has every reason to be pleased. At the next meeting his friend lets a loose end go by and Lucien
+has every reason to be pleased. At the next meeting Fabian lets a loose end go by and Lucien
 has to catch it himself.
 
 ### 8. His sister
@@ -169,39 +191,64 @@ already sitting in his place gets up for him without being asked.
 The approaches to Melina have been going on for weeks. Let Lucien make one himself. A conversation
 in company gets round to the difficulty of ever speaking to the whole family together. He comes
 away encouraged by how readily she listened and by a perfectly ordinary question she asked about
-who else misses the family gatherings of their fathers' day. He gives her a harmless example. His friend still calls Elara's
-decision to leave the hunting families alone a pardon. Lucien has been trying for years to
+who else misses the family gatherings of their fathers' day. He gives her a harmless example.
+Fabian still calls Elara's decision to leave the hunting families alone a pardon. Lucien has been trying for years to
 get him to admit that nobody had done anything to be pardoned for. He has told her something
 affectionate about a friend. He has nothing he could repeat to the circle as a commitment.
 
-His friend has bought some information of his own. The Long Knives turned down the work. Lucien
-knows that. What he wants to know is why his friend was sufficiently worried to spend good money
-checking something Lucien had already told him. The friend has a question too. What did the
-lesser house know that the Long Knives didn't?
+Fabian has bought confirmation that the Long Knives turned down the work. Lucien wants to know
+why he spent good money checking something Lucien had already told him. Fabian wants to know
+what the lesser house knows that the Long Knives don't.
 
 For the first time Lucien would like the evening to end before they have dealt with all the business.
 
 ### 11. Vacancies
 
-The first man out makes his excuses privately. Lucien can cover his share. The next takes a
-connection with him that none of them can replace with cash. The argument about Kess Ashwood
-ends with somebody asking when she last left the prince's side. Nobody can give a date.
+**Let the orders come easily.** Lucien comes in late from doing a day's work on their behalf.
+He gives Bastian the names of the men whose money is overdue and tells him to come back with
+it tomorrow. Orsino will make good any shortfall. Lucien is well into telling Quintus where
+he is expected in the morning before he realizes Orsino is still speaking to him.
 
-Spend the scene on the friend who used to stay late. He has learned just how many houses the
-Empress could have proceeded against when she banned the Hunt, and he has no wish to discover
-whether she will be that generous twice. He shows Lucien the broker's offer that persuaded him
-to buy the figures. The heading annoys Lucien before he gets to the price. *The extent of the pardon.* His friend was bound
-to buy a thing called that. Lucien offers to carry him for the whole remaining sum.
-It is a generous offer. The man would sooner settle what he owes Lucien now, before he goes.
+Bastian objects first. House Westmere is as old as House Vey. Lucien can give orders to the
+men of his household. Bastian is getting rather tired of being addressed as one of them.
+Lucien asks whether he remembers the dinner. Bastian remembers the menu.
+Lucien gets halfway through the history of those three weeks before Orsino wants to know
+when he ever kept Lucien waiting for anything, and by what authority Lucien has just disposed of his money.
+
+**Lucien has to ask Orsino for it.** Orsino agrees to the sum at once. To Lucien the whole
+interruption has been an exquisite waste of everybody's time. He resumes with Quintus exactly
+where he left off.
+
+Bastian makes his excuses privately afterward. He liked having a secret worth keeping and a
+full table on a dull night. Lucien can cover his share. It takes him longer to discover how
+many men would take an invitation from Bastian and leave one from him unanswered.
+
+**Quintus lasts until the news about Kess.** The broker's answer leaves no interval since the
+Green Cities in which she has been away from Tiberian. Quintus had counted on the princess
+agreeing. There was to be an announcement one morning, and by supper they would be the
+government. Now he wants to know what happens to the men who paid for the attempt if even
+one of the three survives. Lucien has already lost a day to Bastian and has no patience left.
+
+> “What do you think a coup involves?! Just walk up and ask the Valanars nicely if they wouldn’t mind dying for us?!!”
+
+Give Quintus the ordinary instant in which he expects the rest of the table to laugh. Lucien
+would have laughed with him a few months ago. Quintus asks him to take his name off the list.
+
+**Leave Fabian for last among the friends who go.** He has learned how many houses the Empress
+could have proceeded against when she banned the Hunt. He has no wish to discover whether she
+will be that generous twice. He shows Lucien the broker's offer that persuaded him to buy the
+figures. The heading annoys Lucien before he gets to the price. *The extent of the pardon.*
+Fabian was bound to buy a thing called that. Lucien offers to carry him for the whole remaining
+sum. Fabian would sooner settle what he owes Lucien now, before he goes.
 
 In the quarrel Lucien finally says what he has been thinking for weeks. Left to themselves
 they'd still be sitting round somebody's supper table arguing about the customs houses.
-His friend agrees at once. He's the man who asked Lucien to take the chair. He still wants
-to know how much he owes.
+Fabian agrees at once. He's the man who asked Lucien to take the chair. He still wants to
+know how much he owes.
 
-Lucien begins comparing what the departed men knew. Each seems to have had one particular piece
-of bad news, always true, always the very thing most likely to frighten him. He suspects somebody
-who knows them well. His short list consists of the men still coming to meetings.
+Lucien begins comparing what the departed men knew. Each piece of bad news was true and
+peculiarly well chosen for the man who bought it. He suspects somebody who knows them well.
+His short list consists of the men still coming to meetings.
 
 ### 12. The Alric girl
 
@@ -221,7 +268,8 @@ for her again.**
 
 The men who remain are the men most willing to proceed. The room is easier to manage than it has
 been in weeks. At last Lucien gets through an entire meeting without anybody asking him to defend
-a decision twice.
+a decision twice. When they come to money Orsino states what Redbrook will supply before
+Lucien can open his mouth. They have learned how to work together just in time.
 
 They have no undertaking from Melina. They vote to use the arrangement they made against her
 refusal. Let Lucien make the decision with a clear understanding of what becomes of her if they
@@ -266,7 +314,7 @@ Conviction for high treason. The ringleaders are to die in the morning. Give him
 which the only thing he can think about is the morning.
 
 What draws him back to the proceedings is a small surprise in the accounts. The investigators
-knew exactly what his friend had asked for and had to ask who paid. Lucien paid. He remembers
+knew exactly what Fabian had asked for and had to ask who paid. Lucien paid. He remembers
 the evening they spent together over the figures. For that purchase he can put the buyer, the
 inquiry and the answer together. He starts on the others.
 
@@ -277,7 +325,7 @@ with such precision was **what the circle had asked**, down to inquiries that ca
 He knows which house could have sold them that. He has recommended it often enough.
 
 That gets him to a broker who gave them up. What gets him back to the soirée is the word
-*pardon*. He has spent weeks wondering which of the men still at the table knew his friend
+*pardon*. He has spent weeks wondering which of the men still at the table knew Fabian
 well enough to put that particular offer in front of him. He remembers telling a woman
 exactly how to do it. He had liked her very much that evening.
 
@@ -302,10 +350,10 @@ Celestine, no return to the palace.
   others are grateful somebody will hold them to what they offer. Soon a man cannot raise a
   difficulty without having his next morning disposed of for him. Melina and Nessa still have
   to find those men and give them good reasons to leave.
-- **Track the friend.** Try the man who raises the palace objection, offers him the chair, helps
-  with the books and eventually settles up as one person. Give him a name and a house before
-  drafting. His withdrawal costs Lucien the one man he once liked arguing with. Leave his fate
-  after withdrawal open until the disposition of the other waverers is settled.
+- **Leave room between the withdrawals.** Beat 11 runs over several meetings. Bastian found
+  the work tedious, Quintus took fright and Fabian made a judgment. Orsino takes as much
+  exception to the orders as any of them and stays. Leave the fate of the waverers open.
+
 - **The promise.** This pass lets Lucien mean it long enough to price withdrawal. The first
   deliberate breach is his decision to borrow. Keep the months of lying that follow. Nothing
   he does in custody repairs them.

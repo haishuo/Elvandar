@@ -13098,3 +13098,10 @@ The author confirmed Lucien as the prisoner who identifies Melina and specified 
 both makes the conspiracy possible and drives his peers away. Updated the Offstage identification,
 Lucien's sheet, the master list and the companion outline. Beats 2–3, 7 and 11 propose the customs
 papers and the friend's withdrawal to show both consequences of the same habit.
+
+### 2026-12-26 - The men at Lucien's table
+
+Named Fabian Seldrin, Bastian Westmere, Quintus Bellor and Orsino Redbrook in the companion
+outline and register. Gave Lucien the author's three-week wait and the outburst over the coup.
+The objections on rank come from a man who leaves and one who stays. Updated Lucien's sheet
+and the master list. The withdrawal scenes remain in Lucien's POV.
