@@ -13130,3 +13130,12 @@ list and register. Kess's hypothetical response stays open.
 Expanded the public trial in *A Man of His Word* to beats 15–20 and moved the cell scene to
 beat 21. Preserved the author's chosen exchange verbatim. Beats 5 and 13 introduce the failed
 inquiry and the council clerk's post. Recorded the trial decisions in the master list.
+
+### 2026-12-26 — The King's Gambit and the time bought on the road
+
+Expanded the Offstage account on the author's ruling. Recorded the brief transfer of command,
+the time and condition of the returning cavalry, Kalden's case for going west and the cost of
+staying. Gunastran wins without the pursuit needed to force surrender before Terinok arrives.
+Preserved the council exchange. Retired the obsolete siege-placement question resolved on July 31.
+Corrected the direction of the missing Erulian arm and the scope of the open questions in
+The Compact War. Updated the master list's Kalden ruling and campaign reference.

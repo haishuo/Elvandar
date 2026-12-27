@@ -23,9 +23,19 @@ recognises.
 
 ## The Compact's plan, which was a good one
 
-Defeat in detail. **Gunastran marches south and Erulius marches north**, the two arms close on Uratha, and
-Uratha falls before Terinok's heavy infantry can come up to relieve it. Then the Compact turns west at
-leisure.
+Defeat in detail. **Gunastran marches south and Erulius marches north.** They concentrate on Uratha
+first. A simultaneous advance on Kaha'an would divide the very forces they need together. Once Uratha
+capitulates they can turn west at leisure.
+
+**The Erulians have a particular job to do in the hours after a Gunastran victory.** Gunastran has the
+infantry to break an Urathan line and very little tradition of cavalry. When the line gives, the
+Erulian horse are to get round the withdrawing troops, cut off their retreat and run down the men
+who break. The Compact wants to leave the Scholar-King without an army he can put in the field again.
+That gives him every reason to come to terms while there is still a country to save.
+
+The deadline is the arrival of the Terinok heavy infantry. A day's difference in the date of surrender
+could give the Terinok two entirely different wars. On one side of it they march into an allied country
+to join its army. On the other they have to fight their way into an occupied one.
 
 **Kaha'an would have fallen to the second phase, and the reason is Gunastran.** Their engineers are the
 best on the continent — sappers, siege engineers, a standing corps — and the culture runs all the way down:
@@ -52,14 +62,31 @@ arithmetic on a sequence of moves, and Book 3 put Xion in the room for every one
   the window it closed. A sound offer, abandoned for an alliance against Erulius's own interest the moment
   it was refused, is not policy. It is a wound.
 - **The instrument is his father's.** He cannot read Kalden's body, so he reads his ledger: a man who
-  measures everything as acquisition, and who experiences a refusal as theft. Book 2 taught him, at the
-  price of Melina, what a Merchant does when you take something off his table.
+  would give up an advantage to beat the man who took his prize. Book 2 taught Xion, at the price
+  of Melina, to reckon with what a man will spend when you take something off his table.
 
 **Nobody on the Compact's side could have taken that read, because the only evidence for it was
 secret.** Gunastran never learned Kalden had tried to defect. The concealment Kalden built to protect
 himself is precisely what exposed him, to the only people who had been in the room.
 
-So he offered a bait that only worked on one man in the world.
+## How little Xion needed
+
+Vesk knows what the cavalry can do, how far they can march in a day and when to expect the
+Terinok. Xion needs one further judgement from him. **If Kalden gets to Kaha'an, takes one look at
+the walls and turns straight round, can he still reach Uratha in time with an army fit to fight?**
+
+At ordinary marching speed it is about a fortnight west to Kaha'an and another fortnight from there
+to the fighting in Uratha. Give Kalden a single day outside the gates and the best part of four weeks
+is spent on the road alone. He can force the return in perhaps eight or nine days. At the extreme,
+grant him a week. He pays for the days in dead and blown horses and exhausted men. Even on that
+reckoning he has spent three weeks getting there and has very little cavalry left fit for a pursuit.
+
+**Xion can afford to give Kalden his good judgement back the instant he sees the city.** By then the
+Compact has lost its chance to force Uratha out before relief. Everything the Erulians took west can
+in principle be replaced except the time. The Terinok have been marching every one of those days.
+
+That is as far as Xion has to read him. He needs one decision to hold for the length of the westward
+march. The six weeks outside his gates are all Kalden's doing.
 
 ## The performance
 
@@ -67,8 +94,10 @@ So he offered a bait that only worked on one man in the world.
 aside the Empress and taking her army — done publicly enough to travel, and in the register of a man who
 had finally stopped pretending.
 
-**Elara was in on it. So were Vesk and the Arol Batae.** The whole thing was theatre, and the audience was
-one prince.
+**Elara was in on it. So were Vesk and the Arol Batae.** Xion held command for less than a day. No soldier
+moved on his orders. Once they had confirmation that the Erulian agents had seen what they were meant
+to see and sent word, the performance was over. Xion formally restored command to Elara the following
+morning. Kalden was still to act on the news of the coup.
 
 ## Why it is absurd, and why that is the point
 
@@ -82,20 +111,33 @@ of the only thing he has ever consistently been.
 **Which is exactly why it works on Kalden, and only on Kalden.** Kalden does not know him. **Kalden's Xion
 is a different person wearing the name** — and at this point, weeks into the war, he is barely a person at
 all: a *nobody healer* who took what should have been Kalden's, which is all Kalden has had time to decide
-and all his Merchant's account of the loss requires. **Xion does not play a fantasy that already exists. He
+and all he needs to explain the loss to himself. **Xion does not play a fantasy that already exists. He
 hands Kalden its first draft** — the nobody who stole the prize, now reaching for the army as well — and
 Kalden's response is not *I am persuaded*. It is **I knew it.**
 
-**Xion needed the performance to hold for one campaign, and no longer — author's ruling, 2026-09-26.** It
+**Xion only needed Kalden to believe him as far as the gates of Kaha'an.** The deception
 was built to be disposable. If Kalden had looked back after the war and called it nonsense, Xion would have
 been entirely content: the country, the city and his wife were saved, and that was all the performance was
 for. **He never intended to be anyone's villain for twenty years, and he is not the one who made him one.**
 
-**And the trap contains a true fact, which is what makes it hold.** Xion genuinely has no military
-experience whatsoever. Kalden is not wrong about that and never becomes wrong about it — he simply draws
-the conclusion from the wrong premise. He gets an accurate read on the wrong question.
+## Why the march west made sense to Kalden
 
-## Kalden's reasoning, which is airtight from inside
+**He is right about Xion.** Give the physician actual responsibility for the defence of Kaha'an in
+the middle of a disputed transfer of power and Kalden has an excellent chance of taking the capital.
+Xion has no military experience. He could mishandle the investment badly enough to lose the city,
+or lose his nerve and ask for terms. The one fact Kalden needs and hasn't got is who will be giving
+the orders when he arrives.
+
+He knows perfectly well that cavalry cannot climb walls. He means to get round the city, cut off
+traffic in and out and put the decision to Xion while the command is still in disarray. Give Elara,
+Vesk and the Arol Batae time to recover control and the opportunity is gone. **The very speed that
+leaves his siege train behind is what gives him a chance of never needing it.** If the city holds out,
+he expects the train to follow promptly. He can wait for it. That last allowance comes out of time
+he has already promised Gunastran.
+
+The prize is the heart of the Alliance in the opening weeks of the war, taken by Erulius alone.
+Kalden helped build the sounder plan. What settles the choice for him is the prospect of winning the
+war himself, at the expense of the man Elara chose over him.
 
 *Recorded verbatim because the reasoning is the point and paraphrase blunts it. This is not a staged
 scene and this entry is not a chapter.*
@@ -112,28 +154,41 @@ scene and this entry is not a chapter.*
 **Somebody in that room saw it and was not allowed to finish the sentence.** Keep that. It costs one line
 and it establishes that the failure was not for want of an adviser.
 
-**And the second speech is the whole book in four sentences.** He rejects the engineers in the same breath
-he commits to a siege. **The contempt and the decision are the same sentence**, and the reason he will
-spend six weeks sitting in front of unbreached walls is spoken aloud by him, proudly, before he sets out.
-Nobody needs to explain it afterward and nobody should.
+He dismisses the engineers in the same breath that he commits to an investment. The contempt costs
+him when the gates stay shut. The Erulians have siege equipment. The roads, pontoon bridges, hauling
+and digging that bring it up with the army are work their horse consider beneath them.
 
-## What it cost him
+## The six weeks
 
-Kalden abandoned the link-up and took his army west to invest Kaha'an, and he would have described it — did
-describe it — as **seizing the opportunity.**
+**At Kaha'an the defenders know their business.** The gates stay shut. The garrison holds. There is
+no serious attempt on the walls. The siege train is coming, slowly.
 
-**But Erulius is a nation of cavalry.** They are not without siege equipment; they are simply not
-engineers, and the work that gets an army in front of a wall with something to knock it down — roads,
-pontoon bridges, hauling, digging — is work Erulian horse considers beneath it. **He arrived with a host of
-horse and nothing to reduce a city with.** His siege train was somewhere behind him, coming slowly.
+The least costly course once Kalden sees that the command is sound is to turn round, warn Gunastran
+and take back an army still fit to fight. The opening is lost. There is a great deal of war left to
+save. To do it he has to go back to his allies with nothing to show for having broken his word to them.
 
-So he sat down in front of Kaha'an and waited. And waited.
+**And Gunastran is winning.** For the first couple of weeks Kalden has good reason to think he can
+afford the wait. Gunastran keeps beating the Urathans and taking ground. From outside Kaha'an it looks
+very much as though his allies can manage without him.
 
-**Meanwhile the Terinok heavy infantry was not waiting.** They came up steadily toward Uratha while
-Gunastran, its northern arm simply absent, fought a coordinated war alone.
+What the victories cost Uratha is ground it has decided it can afford to lose. Give up a village,
+give up a city if need be, get the men away while there is still a road out. Let the wounded mend,
+take on volunteers, form up and fight again. The losses are real, as anyone in Empirica could tell
+you. But at the next engagement Gunastran has to beat much of the same army it beat at the last one.
+**Gunastran misses the Erulian horse most in the first hours after a victory.**
 
-Eventually the letter came. *Line collapsing. Need immediate support.* Kalden swallowed his pride and
-ordered the army up and back east — and by then it was hours too late, and had been for a while.
+By the end of a fortnight at the walls, leaving means admitting he has wasted a fortnight. The train
+is that much nearer. If he goes now and it comes up tomorrow he will have thrown away the chance to
+justify every day he has spent here. By the fourth week he has twice as much to justify. By the sixth
+he can expect it any day. Taking Kaha'an would still make him the man who saw the opportunity and
+seized it. He goes on trying to win long after he ought to be deciding how little he can bear to lose.
+
+**The Terinok arrive in a sovereign Uratha with an army still in the field.** They join it. Only now
+does the extent of Gunastran's failure become unmistakable. The letter comes. *Line collapsing. Need
+immediate support.* Kalden finally breaks camp and turns back east.
+
+The old plan has failed. The fighting goes on for months. The relief of Uratha and the eventual
+liberation of Empirica are separate events (see [The Compact War](The%20Compact%20War.md)).
 
 ---
 
@@ -144,7 +199,7 @@ inherited the geometry along with the healer's eye, and by this point in his lif
 knows how to point it. Do not treat that as a slip or a fall — but do not treat it as nothing, either. It
 is worth remembering that the man he used it on is the same man **Rosik will use the identical lever on
 twenty years later**, for a different purpose. What differs is how much of Kalden each of them needed:
-Xion needed one campaign, and Rosik needs everything that is left.
+Xion needed one march, and Rosik needs everything that is left.
 
 **On the imaginary Xion, which is the thread that runs from here to Kalden's death.** Kalden spends nearly twenty
 years fighting a man who does not exist, **and he builds that man himself, after the war and out of the
@@ -180,9 +235,6 @@ their marriage in one decision.
 
 ## Open, and worth resolving before this is relied on
 
-- **The siege of Kaha'an appears nowhere else in the series.** The imperial capital invested by an enemy
-  army is a large event, and Books 5–8 do not mention it. Either it should surface as history in a later
-  book, or the investment was brief enough to be a footnote — but that is a decision, not an oversight.
 - **Who else had to be told.** Uratha and Terinok are fighting the same war under a formal alliance. If
   they believed the coup, the Alliance fractures mid-campaign; if they were told, the secret is held by
   three governments. **Neither is free.**

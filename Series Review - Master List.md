@@ -3713,7 +3713,8 @@ the mortgage and the stroke all stand.
 prosperity every time, and under duress he pushes harder instead of consolidating. His goal also has a terminal
 state, the throne, which a Merchant's does not. **Merchant stays third** as real appetite and as how he plays.
 Engineer stays second as a motivation, not just a skill: he enjoys building the mechanism. At the King's Gambit
-the Engineer's sound plan is overruled because the victory would have been shared.
+the prospect of taking Kaha'an himself draws him away from a sound plan for a shared victory.
+The opening he sees would be real if Xion still commanded. His pride keeps him there after it closes.
 
 **Before the Rending he was mildly competitive, not resentful.** The Rending gave the drive a race. He reads
 Erulius's second place as humiliation only after the fact. **The runner-up speech used in discussion is not
@@ -3815,6 +3816,16 @@ from the scale bar on `Places/Elvandar.png`: **600 miles** west to east; **340**
 **275** to the western; **260** north to the end of the Sentinels; **140** north to the Gray Wastes; about 180,000 square
 miles. The frontier with Erulius is **220 miles** east, inside the sand. **Do not write the desert as small, or the Gray
 Wastes as a short ride from the city.** The imperial party died on the road toward the site, not at it.
+
+---
+
+### The King's Gambit — author's ruling, 2026-12-26
+
+[The King's Gambit](Offstage/The%20King%27s%20Gambit.md) governs the opening of the Compact War.
+Xion needs the westward march alone. He holds command for less than a day and moves no troops.
+Keep Kalden's defensible gamble distinct from his refusal to leave. **Gunastran is winning battles**
+while Uratha preserves an army for the Terinok to join. Keep that relief separate from the later
+liberation of Empirica. The six weeks at Kaha'an belong to Kalden, beyond anything Xion counted on.
 
 ---
 

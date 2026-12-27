@@ -46,7 +46,10 @@ authorising integrated units, declaring that all Urathans serve equally in the d
 equipped for the war it was in, and its gaps were absorbed in the field by Terinok — the nation Urathan
 scholars condescend to most openly.
 
-**How it ended, and why the Compact lost.** The northern arm of the pincer never arrived — see **The King's Gambit** below, which is the causal core of the whole war. Then an Alliance counteroffensive, with **Terinok warriors leading the assault on Empirica**
+**How it ended, and why the Compact lost.** The Erulian horse never closed the pincer from the south.
+Gunastran kept winning battles, but Uratha still had an army when the Terinok arrived. See
+[The King's Gambit](The%20King%27s%20Gambit.md) for the diversion and the six weeks at Kaha'an.
+The later Alliance counteroffensive saw **Terinok warriors leading the assault on Empirica**
 while Hauren-derived defensive technology was deployed. Resistance activated inside the city, scholar and
 bakarn together. The liberation was messy and violent. The Alliance won.
 
@@ -71,9 +74,9 @@ separate note below.
 - **Balisha's war.** The King's Gambit is now the one substantial piece of it, and it covers the opening
   phase only. Elara deployed Hauren technology and Xion coordinated strategy; beyond that, **what Balisha
   did for the remaining months, where, and at what cost is unwritten.**
-- **Terinok's war**, beyond leading the assault that took Empirica back.
-- **The other fronts.** Empirica is the only theatre anyone has described. Whether there were others, and
-  what happened on them, is undecided.
+- **Terinok's war**, beyond the relief of Uratha and leading the assault that took Empirica back.
+- **The other fronts.** Beyond the fighting in Uratha and the investment of Kaha'an, the extent of
+  the war is undecided.
 - **What Gunastran and Vartonne wanted, and what they got.** Gunastran's motive is established as panic;
   its war aims and its settlement are not. Vartonne's contribution is settled (above); its motive,
   its aims and its settlement are absent.
