@@ -13146,3 +13146,10 @@ Corrected the two fortnight estimates in The King's Gambit. The cavalry covers n
 miles in about three weeks westbound, then spends six weeks at the walls. A return via Eruliath
 would still leave the northward march. Removed the unsupported forced-march times and updated
 the master list. The precise return route and rendezvous remain open.
+
+### 2026-12-26 — The cantons converge in Uratha
+
+Added the campaign chronology to The Compact War and aligned The King's Gambit and the master list.
+The cantons cross the Sentinels separately. The decisive concentration in weeks 10–11 precedes
+the arrival of Gunastran's dispatch at Kaha'an around week 12. The exact passes and rendezvous
+remain open. Week 15 is a conditional travel estimate, not a recorded arrival.

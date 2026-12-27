@@ -33,9 +33,11 @@ Erulian horse are to get round the withdrawing troops, cut off their retreat and
 who break. The Compact wants to leave the Scholar-King without an army he can put in the field again.
 That gives him every reason to come to terms while there is still a country to save.
 
-The deadline is the arrival of the Terinok heavy infantry. A day's difference in the date of surrender
-could give the Terinok two entirely different wars. On one side of it they march into an allied country
-to join its army. On the other they have to fight their way into an occupied one.
+The cantons march separately across the Sentinels. Gunastran can still force a decision after the
+first companies arrive if it can destroy the Urathan army before the Terinok gather in strength.
+**What matters is the country the main body of heavy infantry marches into.** If Uratha holds, they
+join an allied army on its own ground. If the Scholar-King has signed terms, they have to fight
+their way into an occupied country.
 
 **Kaha'an would have fallen to the second phase, and the reason is Gunastran.** Their engineers are the
 best on the continent — sappers, siege engineers, a standing corps — and the culture runs all the way down:
@@ -75,10 +77,11 @@ Vesk knows what the cavalry can do, how far they can march in a day and when to 
 Terinok. Xion needs one further judgement from him. **If Kalden gets to Kaha'an, takes one look at
 the walls and turns straight round, can he still reach Uratha in time with an army fit to fight?**
 
-**Kalden musters at Eruliath to march north.** Instead he takes the Golden Path west, nearly five
-hundred miles from the capital to Kaha'an. His cavalry makes it in about three weeks. That is the
-advantage of bringing the horse. Infantry would take longer, and his siege train is still on the road
-when he reaches the walls.
+**Kalden musters at Eruliath to march north.** By the time the report of the coup reaches him and
+he turns west, about three weeks after Empirica falls, the first Terinok columns have been on the
+move for roughly a fortnight. He takes the Golden Path nearly five hundred miles to Kaha'an.
+His cavalry makes it in about three weeks. Infantry would take longer, and his siege train is still
+on the road when he reaches the walls.
 
 The road out of Kaha'an runs east through the same desert. There is no cutting across the sand to
 Uratha. Even if Kalden turns straight round, he has to ride back out along the Path before he can
@@ -163,7 +166,7 @@ He dismisses the engineers in the same breath that he commits to an investment. 
 him when the gates stay shut. The Erulians have siege equipment. The roads, pontoon bridges, hauling
 and digging that bring it up with the army are work their horse consider beneath them.
 
-## The six weeks at the walls
+## The six weeks at the walls (weeks 6–12)
 
 **At Kaha'an the defenders know their business.** The gates stay shut. The garrison holds. There is
 no serious attempt on the walls. The siege train is coming, slowly.
@@ -188,13 +191,16 @@ justify every day he has spent here. By the fourth week he has twice as much to 
 he can expect it any day. Taking Kaha'an would still make him the man who saw the opportunity and
 seized it. He goes on trying to win long after he ought to be deciding how little he can bear to lose.
 
-**The Terinok arrive in a sovereign Uratha with an army still in the field.** They join it. Only now
-does the extent of Gunastran's failure become unmistakable. The letter comes. *Line collapsing. Need
-immediate support.* Kalden finally breaks camp and turns back east,
-about nine weeks after he left Eruliath.
+The first Terinok companies find a sovereign Uratha with an army still in the field. As each column
+comes in there are more men for Gunastran to beat the next time. **Around weeks ten and eleven
+the heavy infantry have gathered in strength.** Gunastran's line begins to collapse.
 
-The old plan has failed. The fighting goes on for months. The relief of Uratha and the eventual
-liberation of Empirica are separate events (see [The Compact War](The%20Compact%20War.md)).
+*Line collapsing. Need immediate support.* The appeal has to reach a man sitting outside Kaha'an.
+The fighting goes on while the dispatch is on the road. Kalden finally breaks camp when it reaches
+him around week twelve, nine weeks after he left Eruliath.
+
+For the staggered march and the months between relief and the liberation of Empirica, see
+[The Compact War](The%20Compact%20War.md#the-campaign-by-week).
 
 ---
 

@@ -3821,7 +3821,12 @@ Wastes as a short ride from the city.** The imperial party died on the road towa
 
 ### The King's Gambit — author's ruling, 2026-12-26
 
-[The King's Gambit](Offstage/The%20King%27s%20Gambit.md) governs the opening of the Compact War.
+[The Compact War](Offstage/The%20Compact%20War.md#the-campaign-by-week) holds the campaign clock
+from the fall of Empirica. The cantons march separately and converge in Uratha. Weeks 10–11 mark
+the weight of the heavy infantry coming together. Earlier arrivals stand. Allow time for Gunastran's
+dispatch to reach Kalden around week 12. Empirica stays occupied until month six.
+
+[The King's Gambit](Offstage/The%20King%27s%20Gambit.md) governs the diversion.
 Kalden musters at Eruliath. Allow about three weeks for his cavalry to reach Kaha'an by the Golden
 Path, then six weeks at the walls. Xion needs the westward march alone. He holds command for less
 than a day and moves no troops.
