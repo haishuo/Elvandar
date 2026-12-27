@@ -3822,7 +3822,9 @@ Wastes as a short ride from the city.** The imperial party died on the road towa
 ### The King's Gambit — author's ruling, 2026-12-26
 
 [The King's Gambit](Offstage/The%20King%27s%20Gambit.md) governs the opening of the Compact War.
-Xion needs the westward march alone. He holds command for less than a day and moves no troops.
+Kalden musters at Eruliath. Allow about three weeks for his cavalry to reach Kaha'an by the Golden
+Path, then six weeks at the walls. Xion needs the westward march alone. He holds command for less
+than a day and moves no troops.
 Keep Kalden's defensible gamble distinct from his refusal to leave. **Gunastran is winning battles**
 while Uratha preserves an army for the Terinok to join. Keep that relief separate from the later
 liberation of Empirica. The six weeks at Kaha'an belong to Kalden, beyond anything Xion counted on.

@@ -75,11 +75,16 @@ Vesk knows what the cavalry can do, how far they can march in a day and when to 
 Terinok. Xion needs one further judgement from him. **If Kalden gets to Kaha'an, takes one look at
 the walls and turns straight round, can he still reach Uratha in time with an army fit to fight?**
 
-At ordinary marching speed it is about a fortnight west to Kaha'an and another fortnight from there
-to the fighting in Uratha. Give Kalden a single day outside the gates and the best part of four weeks
-is spent on the road alone. He can force the return in perhaps eight or nine days. At the extreme,
-grant him a week. He pays for the days in dead and blown horses and exhausted men. Even on that
-reckoning he has spent three weeks getting there and has very little cavalry left fit for a pursuit.
+**Kalden musters at Eruliath to march north.** Instead he takes the Golden Path west, nearly five
+hundred miles from the capital to Kaha'an. His cavalry makes it in about three weeks. That is the
+advantage of bringing the horse. Infantry would take longer, and his siege train is still on the road
+when he reaches the walls.
+
+The road out of Kaha'an runs east through the same desert. There is no cutting across the sand to
+Uratha. Even if Kalden turns straight round, he has to ride back out along the Path before he can
+turn north. **By way of Eruliath, six weeks on the road would put him back where he mustered**, with
+the original march into Uratha still ahead of him. Force the pace and he buys back days at the
+expense of the horses he needs fresh enough to run down a retreating army.
 
 **Xion can afford to give Kalden his good judgement back the instant he sees the city.** By then the
 Compact has lost its chance to force Uratha out before relief. Everything the Erulians took west can
@@ -158,7 +163,7 @@ He dismisses the engineers in the same breath that he commits to an investment. 
 him when the gates stay shut. The Erulians have siege equipment. The roads, pontoon bridges, hauling
 and digging that bring it up with the army are work their horse consider beneath them.
 
-## The six weeks
+## The six weeks at the walls
 
 **At Kaha'an the defenders know their business.** The gates stay shut. The garrison holds. There is
 no serious attempt on the walls. The siege train is coming, slowly.
@@ -185,7 +190,8 @@ seized it. He goes on trying to win long after he ought to be deciding how littl
 
 **The Terinok arrive in a sovereign Uratha with an army still in the field.** They join it. Only now
 does the extent of Gunastran's failure become unmistakable. The letter comes. *Line collapsing. Need
-immediate support.* Kalden finally breaks camp and turns back east.
+immediate support.* Kalden finally breaks camp and turns back east,
+about nine weeks after he left Eruliath.
 
 The old plan has failed. The fighting goes on for months. The relief of Uratha and the eventual
 liberation of Empirica are separate events (see [The Compact War](The%20Compact%20War.md)).

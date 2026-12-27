@@ -13139,3 +13139,10 @@ staying. Gunastran wins without the pursuit needed to force surrender before Ter
 Preserved the council exchange. Retired the obsolete siege-placement question resolved on July 31.
 Corrected the direction of the missing Erulian arm and the scope of the open questions in
 The Compact War. Updated the master list's Kalden ruling and campaign reference.
+
+### 2026-12-26 — Kalden's muster at Eruliath
+
+Corrected the two fortnight estimates in The King's Gambit. The cavalry covers nearly five hundred
+miles in about three weeks westbound, then spends six weeks at the walls. A return via Eruliath
+would still leave the northward march. Removed the unsupported forced-march times and updated
+the master list. The precise return route and rendezvous remain open.
