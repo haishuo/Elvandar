@@ -3053,10 +3053,10 @@ princess the city called a spider. The city does not.
 in canon had recorded the birth order. Recorded on both twins' sheets and in `Story Timeline.md`. Any plot that
 assumes she resents the succession is a misreading by the people in it, not by the book.
 
-### A Man of His Word — companion outline, 2026-12-26
+### Honorable Men — companion outline, 2026-12-26
 
-[First outline](Novella%20-%20A%20Man%20of%20His%20Word/novella_outline.md). Author's title and sole POV,
-Lucien Vey. The decision below to keep Melina's investigation off the page stands. The companion
+[First outline](Novella%20-%20Honorable%20Men/novella_outline.md). Retitled on 2026-12-28. Lucien Vey remains
+the sole POV. The decision below to keep Melina's investigation off the page stands. The companion
 follows the man losing his coalition, outside the nine novels and outside *A Suitable Match*.
 **Author's ruling.** Lucien is the prisoner who identifies Melina as the Orb Weaver and calls her a
 lying bitch. His insistence on getting things done gives the circle direction and eventually makes him

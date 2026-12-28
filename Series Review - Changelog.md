@@ -13088,7 +13088,7 @@ On the author's ruling, the partnership stays at seven years, as in B1 ch3 and `
 
 ### 2026-12-26 - A Man of His Word
 
-Added the first [companion outline](Novella%20-%20A%20Man%20of%20His%20Word/novella_outline.md) and indexed it
+Added the first [companion outline](Novella%20-%20Honorable%20Men/novella_outline.md) and indexed it
 in the series outline and master list. Seventeen beats, Lucien Vey throughout. The proposed cell scene
 identifies the unnamed prisoner as Lucien. No change to the Offstage accounts or existing novels.
 
@@ -13153,3 +13153,7 @@ Added the campaign chronology to The Compact War and aligned The King's Gambit a
 The cantons cross the Sentinels separately. The decisive concentration in weeks 10–11 precedes
 the arrival of Gunastran's dispatch at Kaha'an around week 12. The exact passes and rendezvous
 remain open. Week 15 is a conditional travel estimate, not a recorded arrival.
+
+### 2026-12-28 — Honorable Men
+
+Renamed Lucien Vey’s companion novella from *A Man of His Word* to [*Honorable Men*](Novella%20-%20Honorable%20Men/novella_outline.md) at the author’s request. Updated the folder, outline heading, indexes and house references. The story is unchanged.

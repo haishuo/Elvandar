@@ -300,7 +300,7 @@ House Hadris operated as grain merchants during the imperial period, working clo
 Fully integrated with Grain cartel operations, representing the successful adaptation of merchant houses to the new economic reality.
 
 **Between Books 7 and 8.** Fabian Hadris brings the old customs papers to Lucien’s table.
-See [A Man of His Word](../../Novella%20-%20A%20Man%20of%20His%20Word/novella_outline.md).
+See [Honorable Men](../../Novella%20-%20Honorable%20Men/novella_outline.md).
 
 ---
 
@@ -323,7 +323,7 @@ House Tolvane specialized in agricultural management, working as estate supervis
 Serves as administrative backbone of Grain cartel operations, applying agricultural management principles to import and distribution logistics.
 
 **Between Books 7 and 8.** By the time of the conspiracy Orsino Tolvane heads the house and commits funds of his own.
-See [A Man of His Word](../../Novella%20-%20A%20Man%20of%20His%20Word/novella_outline.md).
+See [Honorable Men](../../Novella%20-%20Honorable%20Men/novella_outline.md).
 
 ---
 
@@ -346,7 +346,7 @@ House Malthorn operated mills, processing facilities, and food preparation opera
 Integral to Grain cartel operations, providing essential food processing services that transform imported raw materials into distributed products.
 
 **Between Books 7 and 8.** Quintus Malthorn joins Lucien’s circle and withdraws before the attempt.
-See [A Man of His Word](../../Novella%20-%20A%20Man%20of%20His%20Word/novella_outline.md).
+See [Honorable Men](../../Novella%20-%20Honorable%20Men/novella_outline.md).
 
 ---
 
@@ -598,7 +598,7 @@ House Morthen represents a distant branch of House Valanar, tracing their lineag
 Primary noble house leadership within the Erulian Claimant, providing genealogical arguments for Erulian claims while organizing covert support activities.
 
 **Between Books 7 and 8.** Bastian Morthen hosts the early suppers and withdraws before the attempt. His family had backed Kalden’s claim. The conspirators want only the use of the name.
-See [A Man of His Word](../../Novella%20-%20A%20Man%20of%20His%20Word/novella_outline.md).
+See [Honorable Men](../../Novella%20-%20Honorable%20Men/novella_outline.md).
 
 ---
 

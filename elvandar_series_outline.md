@@ -141,9 +141,9 @@ What follows is Uratha's civil war, seen from the side of the man who wanted to 
 Tiberian and become friends over it, and he marries Aurelia. Its events are canon whether or not it is ever written, and Books 8 and
 9 do not depend on a reader having opened it. [Outline](Novella%20-%20A%20Suitable%20Match/novella_outline.md).
 
-***A Man of His Word*** *(companion novella, proposed outline)* follows Lucien Vey through the same months,
+***Honorable Men*** *(companion novella, proposed outline)* follows Lucien Vey through the same months,
 entirely from his side of the Great Hunt conspiracy. Read after *A Suitable Match* to preserve the outcome
-of the courtship. [Outline](Novella%20-%20A%20Man%20of%20His%20Word/novella_outline.md).
+of the courtship. [Outline](Novella%20-%20Honorable%20Men/novella_outline.md).
 
 Three further optional companion books retell **Book 2, *The One You Feed*,** from other perspectives — written only if author and readers want them.
 

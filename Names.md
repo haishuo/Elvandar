@@ -142,7 +142,7 @@ day. Neither has ever said so to the other on the page.
 | **[Lucien Vey](People/Lucien%20Vey.md)** | Principal financier of the Children of the Great Hunt; executed for high treason |
 | **[Aurelia Alric](People/Aurelia%20Alric.md)** | Only daughter of Count Alric; **marries Tiberian Valanar** and becomes Crown Princess |
 
-[A Man of His Word](Novella%20-%20A%20Man%20of%20His%20Word/novella_outline.md) only
+[Honorable Men](Novella%20-%20Honorable%20Men/novella_outline.md) only
 
 | Name | Who |
 |---|---|

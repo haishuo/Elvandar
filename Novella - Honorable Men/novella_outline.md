@@ -1,4 +1,4 @@
-# A Man of His Word — Outline
+# Honorable Men — Outline
 
 **Status.** Companion novella between *Last Debts* and *Shattered Mirror*, in the same months as
 *A Suitable Match*. First outline. Lucien is the prisoner who recognizes Melina in the cells.
