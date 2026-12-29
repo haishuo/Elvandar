@@ -9,7 +9,7 @@ In the world of Elvandar, divine artifacts represent the highest virtues of the 
 ### The Divine Artifact
 A semi-intelligent divine artifact originally loaned to the Imperial Academy by an ancient Balishan emperor. This remarkable relic grants its bearer (if found worthy) the accumulated knowledge, skills, and abilities of all worthy individuals who have worn it before.
 
-**Worthiness tests the drive, not the work.** *(Settled 2026-08-05. This entry previously read "worthiness is determined by whether the wearer contributes novel knowledge," which is **Uratha's doctrine about the Crown rather than the Crown's criterion**. Authoritative treatment is *The Paradigm Drift* in `Places/Uratha/Uratha_ The Land of Scholars.md`; the governing line is in `Magic/elvandar_magic_system.md` — no amount of scholarly achievement substitutes for "the authentic desire to serve others through knowledge.")* The Crown reads the engine underneath the scholarship, which is why it cannot be gamed by producing more of anything, and why **it answers to a soldier who never wrote a paper and refuses a Scholar-King with a library named after him.**
+**The Crown rewards original thought.** *(Author's ruling, 2026-12-29.)* It finds a wearer worthy who has a thought that is genuinely their own. Old ideas in new language do not count, however many there are and however well they are written. **An original thought is not a publication**, and the Crown does not care who has credentials. That is why it answers a soldier who never wrote a paper and refuses a Scholar-King with a library named after him.
 
 **Worthiness gates transmission; it does not perform delivery.** *(Author's ruling, 2026-08-05, prompted by
 Elara wearing it from B3 ch13 — if the Crown simply handed over centuries of accumulated scholarship, she
@@ -24,15 +24,15 @@ Hauren sense, because it is the same woman and the same register. **The Crown ne
 neither can use it.** Uratha has every question and no worthiness. Elara has worthiness and no questions.
 Neither condition is an accident and neither is quickly fixable.
 
-Note that this is the same test as the other two artifacts, stated in the same shape. The Titan's Heart weighs *dedication to personal improvement*, not strength attained. The Spirit's Reflection asks whether you will face your own fear, not whether you are brave. **All three read the motive; none reads the result.** That is the pattern, and the novel-knowledge formulation was the one entry that broke it.
-
 ### Status
-The Scholar's Crown has been silent for **nearly a century** — no living Provost has seen it work. **Uratha's explanation is that recent Scholar-Kings failed to present it with truly novel knowledge, merely rehashing old ideas in new language**, and that explanation is both universally held among those who know the secret and wrong. It is the comfortable error: it says the failure is insufficient cleverness, which is dignified and in principle solvable. **The actual indictment is not intellectual stagnation but a change of engine** — scholarship pursued as accumulation rather than discovery — and the doctrine is precisely what makes the Globehall look like a solution to the people who built it.
+The Scholar's Crown has been silent for **nearly a century**; no living Provost has seen it work. Despite all their published papers and celebrated research, recent Scholar-Kings have failed to present it with an original thought, **merely rehashing old ideas in new language.** The Crown's silence is a damning indictment of Uratha's intellectual stagnation. **This is the literary purpose of the Crown: a sharp criticism of modern academia, old wine in new bottles. Do not soften it.**
 
 ### The Corrupted Version: The Globehall
 In place of the Scholar's Crown's wisdom, the Provosts have created an abomination beneath the Ivory Tower—the Globehall, sometimes referred to in hushed whispers as the "Ebony Tower." This hidden basement level contains thousands of crystal spheres, each containing an extracted human mind existing in a state of perpetual agony.
 
 The Provosts created this cosmic horror show as Uratha's new source of knowledge. Unable to meet the Crown's standard of worthiness through legitimate scholarship, they extract minds from those they deem expendable: exceptional *bakarn*, travelers who ask too many questions, even the occasional scholar who strays too far from orthodoxy.
+
+**It is old wine in new bottles, literally**: other people's minds in glass, and their ideas passed off as Uratha's own. It cannot satisfy the Crown, because the thought was never theirs.
 
 ## 💪 The Titan's Heart (Body) - Terinok
 

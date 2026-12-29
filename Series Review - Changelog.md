@@ -7663,6 +7663,9 @@ Files: `Book 3 - Crown Jewel/Chapters/Chapter 4 - Negotiations.md`,
 
 ### The Scholar's Crown: worthiness tests the engine, not the output — settled 2026-08-05
 
+> **SUPERSEDED 2026-12-29 by the author's ruling.** This change was never approved by the author. The Crown rewards original thought.
+> Do not obey anything below, including its standing instruction.
+
 **Raised as a two-file conflict from the Brass Door stress-test. It was four files, and the answer was
 already written inside one of them.**
 
@@ -13157,3 +13160,14 @@ remain open. Week 15 is a conditional travel estimate, not a recorded arrival.
 ### 2026-12-28 — Honorable Men
 
 Renamed Lucien Vey’s companion novella from *A Man of His Word* to [*Honorable Men*](Novella%20-%20Honorable%20Men/novella_outline.md) at the author’s request. Updated the folder, outline heading, indexes and house references. The story is unchanged.
+
+### 2026-12-29 - The Scholar's Crown rewards original thought again
+
+On the author's ruling, restored the Crown's original test, which had been changed on 2026-08-05 without his approval. The Crown is a criticism of modern academia, and the change had presented that criticism as Uratha's own mistaken belief.
+
+- **`Magic/The Divine Artifacts of Elvandar.md`, `Uratha_ The Land of Scholars.md`, `Magic/elvandar_magic_system.md`, `Places/Elvandar.md`, `People/Elara's Connection to Hauren.md`:** the test is original thought. *The Paradigm Drift* now explains why Uratha stopped having any. Removed the claim that all three artifacts test only motive.
+- **`Magic/elvandar_magic_system.md`** also said, from the first commit, that the Crown activates only for those who seek wisdom for unselfish purposes. That was the other half of the original disagreement and is conformed.
+- **Book 8 outline:** one clause, on what the Provosts would have had to do instead of building the Globehall.
+- **Master list:** the 2026-08-05 ruling replaced; the old changelog entry marked superseded where it stands.
+
+No chapter prose, beat draft or Royal Road output changed; none of them stated the test.

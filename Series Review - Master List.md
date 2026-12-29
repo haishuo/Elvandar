@@ -2397,32 +2397,25 @@ Crown as leverage, because leverage requires knowing its worth to the other side
 
 ---
 
-### The Scholar's Crown reads the engine, not the output — settled 2026-08-05
+### The Scholar's Crown rewards original thought — author's ruling, 2026-12-29
 
-**Authority is `Places/Uratha/Uratha_ The Land of Scholars.md`, *The Paradigm Drift*.** Governing one-line
-statement in `Magic/elvandar_magic_system.md`. Full reasoning in the changelog.
+**The Crown answers original thought, and refuses old ideas in new language.** Its purpose in the series is a sharp criticism of
+modern academia: old wine in new bottles. **Nothing may soften that criticism or present it as Uratha's mistake.**
 
-**Raised as a two-file conflict and it was four, and the answer was already inside the Uratha file.** Its
-opening line said worthiness turns on **contributing novel knowledge**; its own *Paradigm Drift* section says
-*"the Crown reads the **engine**, not the **output**"* and cannot be deceived by the appearance of scholarship
-when the drive underneath is accumulation. The second is right, it agrees with the magic-system file, and the
-first was an older stratum surviving in four places. **Conformed:** `Uratha_ The Land of Scholars.md`,
-`Magic/The Divine Artifacts of Elvandar.md`, `Magic/elvandar_magic_system.md`, `Places/Elvandar.md`.
+**This reverses the entry of 2026-08-05**, which said the Crown reads the drive behind the scholarship and demoted originality to a
+false Urathan doctrine. **The author never approved that change.** The files disagreed, and the choice between them was made without
+asking him. Its instruction never to state the originality test as fact is void.
 
-**The novel-knowledge test is Urathan doctrine, it is wrong, and it is kept because it is load-bearing.** It
-is why the Provosts respond to the silence by demanding more output — **you cannot pass a test of humility by
-trying harder at achievement** — and it is what makes the Globehall look like a solution to the men who built
-it, since manufacturing novel knowledge out of harvested minds is a rational answer to the wrong question.
-**Do not delete it and do not state it as fact.** It is always what Uratha believes.
+- **An original thought is not a publication.** The old entry argued that Elara could not pass because she had never contributed a
+  line of scholarship. That was the very confusion the Crown exists to mock.
+- **Uratha knows the test and cannot meet it.** It answers the silence with more papers, because it can no longer tell new from newly
+  worded.
+- **The drift from seeking knowledge to hoarding it stays**, as the reason nobody has new ideas. It does not replace the criticism.
+- **The Globehall is old wine in new bottles, literally.**
+- **Unchanged:** the silence is nearly a century; worthiness gates transmission and does not deliver; the Crown never solves a plot;
+  after ch13 Uratha decides it answers Valanar blood.
 
-**All three divine artifacts test motive, none tests result**, and the Crown was the one entry breaking the
-pattern: the Titan's Heart weighs dedication rather than strength attained, the Spirit's Reflection asks
-whether you will face your fear rather than whether you are brave.
-
-**Consequence for B3 ch13:** the Crown answers Elara despite her never having contributed a line of
-scholarship, because it was never reading that — and refuses a Scholar-King with a library named after him.
-**Also corrected in the same pass:** the silence is **nearly a century**, per `elvandar_series_outline.md` and
-Book 8, not the *"recent decades"* two files carried. No living Provost has seen it work.
+**Open:** which thought of Elara's it answers to. The author's to say, and never explained on the page.
 
 ---
 

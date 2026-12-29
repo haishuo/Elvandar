@@ -95,7 +95,7 @@ Elara's connection may evolve throughout the story:
 ## The Scholar's Crown runs on this same calibration — author's ruling, 2026-08-05
 
 **From Book 3 ch13 onward Elara wears a divine artifact that answered her, and everything below governs it
-too.** The Crown finds her worthy — it reads the engine rather than the output, see
+too.** The Crown finds her worthy — it rewards original thought, and she has had one, see
 `Magic/The Divine Artifacts of Elvandar.md` — and worthiness is a gate on **transmission**, not a delivery.
 **What comes through it behaves exactly like Hauren does in her:** occasional, involuntary, un-articulable,
 scaled to what she is standing in front of, and never available on demand.
@@ -106,6 +106,9 @@ precisely enough to be answered — and she was raised in an Arol Batae compound
 every question and no worthiness. Elara has worthiness and no questions. The artifact's two halves are split
 across two nations and neither can use it**, which is the state the Crown was built to expose and is a
 judgment on both.
+
+**Which thought it answers to is open, and is the author's to say.** The page never explains it, and Uratha never guesses: it studies
+her blood.
 
 **Practical rule for Books 4–8: it never solves a plot.** No look-it-up, no sudden expertise, no
 recall-on-command. What it can do is what her Hauren sense already does — hand her an impression she cannot
