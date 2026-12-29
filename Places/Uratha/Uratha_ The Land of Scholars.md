@@ -8,7 +8,7 @@ The foundation of Uratha's power and legitimacy lies in the Scholar's Crown, a s
 
 **The Crown rewards original thought.** *(Author's ruling, 2026-12-29.)* It answers a wearer who has a thought that is genuinely their own, and it is not impressed by old ideas in new language. An original thought is not the same thing as a publication.
 
-**The elites of Uratha fundamentally misunderstand the Crown. A *bakarn* should have been able to make it react.** *(Author's ruling, 2026-12-29.)* They believe it rewards scholars. **It rewards thinking, and it does not care whose.** They can recite the words *original thought*, but they take it for something only people like themselves can have. A *bakarn* with one new idea could have woken the Crown at any time in the past century, and no Provost has ever thought of letting one try.
+**The elites of Uratha fundamentally misunderstand the Crown. A *bakarn* should have been able to make it react.** *(Author's ruling, 2026-12-29.)* They believe it rewards scholars. **It rewards thinking, and it does not care whose.** They can recite the words *original thought*, but they take it for something only people like themselves can have. A *bakarn* with one new idea could have woken the Crown at any time in the past century, and *bakarn* are forbidden to go near it. See *The Silent Crown*, below.
 
 So they respond to the silence by demanding more output from the same people: more papers, more exams, more celebrated research. **They can no longer tell a new idea from a newly worded one.** The Globehall is the end of the same road, and the worst of it is whom it takes: exceptional *bakarn*, travelers who ask too many questions, scholars who stray from orthodoxy. **Those are the people likeliest to have made the Crown react.** The faction that built it could see that they were exceptional, and used them to replace the Crown they might have woken.
 
@@ -23,6 +23,8 @@ What only the highest echelons of Urathan society know — the Council of Provos
 Despite all their published papers and celebrated research, recent Scholar-Kings have failed to present the Crown with truly original thought, merely rehashing old ideas in new language. **The Crown's silence is a damning indictment of Uratha's intellectual stagnation.** *The Paradigm Drift*, below, is how it came to stagnate.
 
 Unwilling to admit this uncomfortable truth, the Provosts have locked the Crown away, ostensibly for "safety reasons." Privately, they've convinced themselves that the divine artifact must be malfunctioning, unable to accept the more devastating reality that they have become unworthy of its power.
+
+**No *bakarn* is allowed near the Crown, not even to sweep the room.** *(Author's ruling, 2026-12-29.)* The stated reason is security, and it is a plausible one, because the silence is a state secret and access is restricted anyway. Anyone who asked would hear about theft or damage, from someone who sincerely believed it. **The real reason is terror that a *bakarn* might awaken what a high scholar could not.** It sits somewhere deep inside them. No Provost says it, writes it down, or quite admits it to himself; at most he feels uneasy at the idea and calls it prudence. **But nobody makes a rule against something he believes is impossible.** The silence says that they have no new ideas. The rule says that some part of them already knows who might.
 
 ### The Paradigm Drift (Reading the Silence)
 

@@ -2410,7 +2410,9 @@ asking him. Its instruction never to state the originality test as fact is void.
   line of scholarship. That was the very confusion the Crown exists to mock.
 - **Uratha's elites fundamentally misunderstand the Crown, and a *bakarn* should have been able to make it react.** They believe it
   rewards scholars; it rewards thinking, whoever does it. They answer the silence with more papers, because they can no longer tell
-  new from newly worded, and never think of letting a *bakarn* try. **No scene proves this on the page.**
+  new from newly worded. **No scene proves this on the page.**
+- ***Bakarn* are forbidden to go near the Crown.** The stated reason is security. The real one is terror that a *bakarn* might awaken
+  what a high scholar could not, and **no Provost ever says so or quite admits it to himself.**
 - **The Globehall takes the people likeliest to have woken it:** exceptional *bakarn*, questioners, unorthodox scholars.
 - **The drift from seeking knowledge to hoarding it stays**, as the reason nobody has new ideas. It does not replace the criticism.
 - **The Globehall is old wine in new bottles, literally.**

@@ -13180,3 +13180,9 @@ On the author's ruling, recorded what Uratha's elites get wrong: they believe th
 - **`Magic/The Divine Artifacts of Elvandar.md`** and the master list conformed.
 
 No chapter prose, beat draft or Royal Road output changed.
+
+### 2026-12-29 - Why no bakarn is allowed near the Crown
+
+On the author's ruling, bakarn are forbidden to go near the Scholar's Crown. The stated reason is security; the real one, which no Provost admits even to himself, is terror that a bakarn might awaken what a high scholar could not. This replaces a line from earlier the same day saying that no Provost had ever thought of letting one try: they are afraid, not oblivious. It extends the original "safety reasons" passage.
+
+Files: `Uratha_ The Land of Scholars.md`, `Magic/The Divine Artifacts of Elvandar.md`, `Series Review - Master List.md`. No chapter prose, beat draft or Royal Road output changed.
