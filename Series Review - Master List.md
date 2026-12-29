@@ -2408,8 +2408,10 @@ asking him. Its instruction never to state the originality test as fact is void.
 
 - **An original thought is not a publication.** The old entry argued that Elara could not pass because she had never contributed a
   line of scholarship. That was the very confusion the Crown exists to mock.
-- **Uratha knows the test and cannot meet it.** It answers the silence with more papers, because it can no longer tell new from newly
-  worded.
+- **Uratha's elites fundamentally misunderstand the Crown, and a *bakarn* should have been able to make it react.** They believe it
+  rewards scholars; it rewards thinking, whoever does it. They answer the silence with more papers, because they can no longer tell
+  new from newly worded, and never think of letting a *bakarn* try. **No scene proves this on the page.**
+- **The Globehall takes the people likeliest to have woken it:** exceptional *bakarn*, questioners, unorthodox scholars.
 - **The drift from seeking knowledge to hoarding it stays**, as the reason nobody has new ideas. It does not replace the criticism.
 - **The Globehall is old wine in new bottles, literally.**
 - **Unchanged:** the silence is nearly a century; worthiness gates transmission and does not deliver; the Crown never solves a plot;

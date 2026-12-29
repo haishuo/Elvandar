@@ -8,7 +8,11 @@ The foundation of Uratha's power and legitimacy lies in the Scholar's Crown, a s
 
 **The Crown rewards original thought.** *(Author's ruling, 2026-12-29.)* It answers a wearer who has a thought that is genuinely their own, and it is not impressed by old ideas in new language. An original thought is not the same thing as a publication.
 
-**Uratha knows what the Crown wants and cannot supply it.** The Provosts respond to the silence by demanding more output: more papers, more exams, more celebrated research. **They can no longer tell a new idea from a newly worded one.** The Globehall is the end of the same road. Having no original thoughts to offer, a few of them began taking other people's.
+**The elites of Uratha fundamentally misunderstand the Crown. A *bakarn* should have been able to make it react.** *(Author's ruling, 2026-12-29.)* They believe it rewards scholars. **It rewards thinking, and it does not care whose.** They can recite the words *original thought*, but they take it for something only people like themselves can have. A *bakarn* with one new idea could have woken the Crown at any time in the past century, and no Provost has ever thought of letting one try.
+
+So they respond to the silence by demanding more output from the same people: more papers, more exams, more celebrated research. **They can no longer tell a new idea from a newly worded one.** The Globehall is the end of the same road, and the worst of it is whom it takes: exceptional *bakarn*, travelers who ask too many questions, scholars who stray from orthodoxy. **Those are the people likeliest to have made the Crown react.** The faction that built it could see that they were exceptional, and used them to replace the Crown they might have woken.
+
+**Leave this for the reader to work out.** No scene puts the Crown on a *bakarn* to prove it.
 
 For centuries, the Crown marked the Imperial Academy Chancellor (and later, the Scholar-Kings of Uratha) as legitimate heirs to an academic legacy. When the empire collapsed, Uratha refused to return the Scholar's Crown to Balisha, creating a bitter feud that continues to this day. Uratha's continued possession of the Crown is justified, in their eyes, by their superior stewardship of knowledge. They dismiss Balisha's claims with intellectual hauteur, seeing themselves as the true custodians of Elvandar's intellectual heritage.
 
@@ -50,7 +54,8 @@ forever and leaves exactly one conclusion standing: the silence was never about 
 **And they do with it precisely what this section says they always do — they reinterpret rather than heed.**
 The new doctrine is that **the Crown answers Valanar blood.** It is flattering, it is unfalsifiable on the
 evidence available, and it has a genuine surface plausibility: Urath IV Valanar founded the academy and lent
-the Crown, and it woke for a Valanar. **What it actually does is convert a verdict into a mechanism** — and a
+the Crown, and it woke for a Valanar. It also spares them the
+plainer conclusion, which is that if it can answer a soldier it could answer **anyone**, a *bakarn* included. **What it actually does is convert a verdict into a mechanism** — and a
 mechanism is a research problem rather than an indictment. **That is the drift performing itself in a single
 move.** A Truth Seeker asks *what is wrong with us.* A Merchant asks *what is the mechanism, and can we
 acquire it.* It is the same step that built the Globehall.

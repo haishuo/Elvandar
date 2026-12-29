@@ -13171,3 +13171,12 @@ On the author's ruling, restored the Crown's original test, which had been chang
 - **Master list:** the 2026-08-05 ruling replaced; the old changelog entry marked superseded where it stands.
 
 No chapter prose, beat draft or Royal Road output changed; none of them stated the test.
+
+### 2026-12-29 - A bakarn should have been able to make the Crown react
+
+On the author's ruling, recorded what Uratha's elites get wrong: they believe the Scholar's Crown rewards scholars, and it rewards thinking, whoever does it. This corrects a line written earlier the same day, "Uratha knows what the Crown wants and cannot supply it", which gave the Provosts too much credit.
+
+- **`Uratha_ The Land of Scholars.md`:** the misunderstanding; the Globehall takes the people likeliest to have woken the Crown; the Valanar-blood doctrine spares the Provosts the thought that it could answer anyone.
+- **`Magic/The Divine Artifacts of Elvandar.md`** and the master list conformed.
+
+No chapter prose, beat draft or Royal Road output changed.
