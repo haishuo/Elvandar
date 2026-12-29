@@ -26,6 +26,31 @@ Unwilling to admit this uncomfortable truth, the Provosts have locked the Crown 
 
 **No *bakarn* is allowed near the Crown, not even to sweep the room.** *(Author's ruling, 2026-12-29.)* The stated reason is security, and it is a plausible one, because the silence is a state secret and access is restricted anyway. Anyone who asked would hear about theft or damage, from someone who sincerely believed it. **The real reason is terror that a *bakarn* might awaken what a high scholar could not.** It sits somewhere deep inside them. No Provost says it, writes it down, or quite admits it to himself; at most he feels uneasy at the idea and calls it prudence. **But nobody makes a rule against something he believes is impossible.** The silence says that they have no new ideas. The rule says that some part of them already knows who might.
 
+### What the Council Stands to Lose
+
+**The Council has a vested political interest in not knowing.** *(Author's ruling, 2026-12-29.)* Its legitimacy rests, at least in part, on the proposition that Uratha's most distinguished scholars are its most intellectually qualified citizens. That proposition justifies their access to knowledge, their social standing, and their authority to govern. A *bakarn* awakening the Crown would be more than an embarrassing discovery. **It would be a constitutional crisis:**
+
+- Why is this *bakarn* subordinate to a High Scholar who cannot awaken the Crown?
+- Why does the Council possess exclusive authority over the distribution of knowledge?
+- On what grounds does Uratha maintain its existing social hierarchy?
+- If the founders of the academy would have recognized this person's contributions, how can the contemporary academy justify excluding them?
+
+The *bakarn* need not want any of this. An entirely peaceful one, with no political ambitions whatsoever, could undermine centuries of institutional legitimacy simply by putting on a hat.
+
+**Nobody needs to say, "We must protect our positions of power."** They say that they must maintain the integrity of the institution, uphold rigorous standards, safeguard their intellectual heritage, and avoid a dangerous precedent. **Those phrases aren't inherently dishonest, which is what makes them so effective.** They are legitimate reasons that also happen to preserve the interests of the people giving them.
+
+This is how the Council would talk if the question ever came up. It is an example of the register, not a recorded event; the first voice would suit Harth of Emerald.
+
+> "Surely, if there is even a possibility that a bakarn might awaken the Crown, it would be in the interests of scholarship to investigate it?"
+>
+> "And if such an individual were granted unrestricted access to the intellectual inheritance of the academy, what assurances could we offer regarding the responsible use of that knowledge?"
+>
+> "The same assurances we offer regarding any High Scholar, presumably."
+>
+> "That is hardly an equivalent situation."
+
+Nobody says why it isn't equivalent. **The Crown considers the situations equivalent. The Council cannot afford to.** It may be bad at producing original scholarship. It is exceptionally good at politics.
+
 ### The Paradigm Drift (Reading the Silence)
 
 The Crown went silent because the Scholar-Kings stopped having original thoughts. The Seven Paradigms explain **why they stopped**. Uratha still produces the outputs of scholarship — the towers, the High Exam, the libraries, the technical leadership, the celebrated papers. What has changed is the underlying *why*. The civilization that originally earned the Crown's blessing was Truth Seeker primary at the institutional level: a culture organized around following evidence wherever it led, contributing genuine new understanding, treating knowledge as a discovery rather than a possession. People who work that way have new ideas.
@@ -59,7 +84,9 @@ evidence available, and it has a genuine surface plausibility: Urath IV Valanar 
 the Crown, and it woke for a Valanar. It also spares them the
 plainer conclusion, which is that if it can answer a soldier it could answer **anyone**, a *bakarn* included. **What it actually does is convert a verdict into a mechanism** — and a
 mechanism is a research problem rather than an indictment. **That is the drift performing itself in a single
-move.** A Truth Seeker asks *what is wrong with us.* A Merchant asks *what is the mechanism, and can we
+move.** **It is also political damage control.** A hereditary enchantment presents no challenge to Uratha's
+internal hierarchy. A Crown that recognizes original thought regardless of social standing presents an
+existential one. A Truth Seeker asks *what is wrong with us.* A Merchant asks *what is the mechanism, and can we
 acquire it.* It is the same step that built the Globehall.
 
 **So the Books 4–7 thread is not the Crown. It is Elara.** They do not want the object; they want the

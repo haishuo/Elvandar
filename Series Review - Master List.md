@@ -2413,6 +2413,10 @@ asking him. Its instruction never to state the originality test as fact is void.
   new from newly worded. **No scene proves this on the page.**
 - ***Bakarn* are forbidden to go near the Crown.** The stated reason is security. The real one is terror that a *bakarn* might awaken
   what a high scholar could not, and **no Provost ever says so or quite admits it to himself.**
+- **The Council has a vested political interest in not knowing.** Its authority rests on its scholars being the most qualified
+  minds in Uratha, so a *bakarn* waking the Crown would be a constitutional crisis. It defends itself in respectable language, and the
+  Valanar-blood doctrine is political damage control. The Book 3 vote and its recorded reasons stand; the relief at being rid of the
+  Crown went unsaid.
 - **The Globehall takes the people likeliest to have woken it:** exceptional *bakarn*, questioners, unorthodox scholars.
 - **The drift from seeking knowledge to hoarding it stays**, as the reason nobody has new ideas. It does not replace the criticism.
 - **The Globehall is old wine in new bottles, literally.**

@@ -13186,3 +13186,13 @@ No chapter prose, beat draft or Royal Road output changed.
 On the author's ruling, bakarn are forbidden to go near the Scholar's Crown. The stated reason is security; the real one, which no Provost admits even to himself, is terror that a bakarn might awaken what a high scholar could not. This replaces a line from earlier the same day saying that no Provost had ever thought of letting one try: they are afraid, not oblivious. It extends the original "safety reasons" passage.
 
 Files: `Uratha_ The Land of Scholars.md`, `Magic/The Divine Artifacts of Elvandar.md`, `Series Review - Master List.md`. No chapter prose, beat draft or Royal Road output changed.
+
+### 2026-12-29 - The Council's interest in not knowing what the Crown rewards
+
+On the author's ruling, recorded that Uratha's Council has a political stake in misunderstanding the Scholar's Crown: a bakarn who woke it would be a constitutional crisis.
+
+- **`Uratha_ The Land of Scholars.md`:** new section, *What the Council Stands to Lose*, with the author's four questions, the respectable language, and his Council exchange as an example of register rather than an event. The Valanar-blood doctrine is also political damage control.
+- **`Offstage/The Vote on the Scholar's Crown.md`:** one paragraph on relief that nobody voiced. The four-to-four division and every recorded reason are unchanged.
+- **Master list:** the Crown ruling extended.
+
+No chapter prose, beat draft or Royal Road output changed.
