@@ -13256,3 +13256,11 @@ The author's scene for Ronas's death, revised with him and added on his approval
 - **Sheets:** Ronas and Tiberian point to the scene. **Master list:** the ruling on his death now records it.
 
 No chapter prose, beat draft or Royal Road output changed.
+
+### 2026-12-30 - Ronas's sheet: the ch17 conversation matches the chapter
+
+On the author's instruction. *Standing Down* quoted an older version of the scene, including Xion calling Ronas a trained dog and telling him to *survive*, none of which is in B2 ch17. It is rewritten from the page: the arithmetic, the refused bait, the survivor, the laugh, Ronas's account of the warning, and no terms. The stand-down itself is marked as happening after the chapter.
+
+- **Also on the sheet:** the two other uses of the trained-dog line (the Competitor section and *Rosik Kemvimore*), and three paraphrases of the warning that had been given as quotations or in words the page doesn't use.
+
+No chapter prose, beat draft or Royal Road output changed.
