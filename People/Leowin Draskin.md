@@ -172,6 +172,10 @@ told anybody what he expected. He reads a foreign money house by Urathan rules, 
 assumption that everyone plays fair. **His last mispricing is which house to trust with his money**, and he makes
 it with a better trader, whose primary is also Merchant. **What kills him is procedure honestly followed.**
 
+**The last the reader sees of him is Belus's visit.** *(Author's scene, 2026-12-29; Book 9's outline, *The Visit*.)* He sees that
+Belus is free and asks what he gave them. *"There's no justice in this world."* **He cannot believe in a mercy nobody bought**,
+and takes the truth for a lie. It is the one time he says what he thinks without choosing the words. The execution is off the page.
+
 ---
 
 ## A Politician, Not a General
@@ -224,6 +228,9 @@ story told at dinner**, and the scene is Aurelia's, not his.
 ## Relationships
 
 ### Kandor Belus
+
+**They were friends once** *(author's ruling, 2026-12-29)*, and by the end he says *old friend* as an accusation: he assumes
+Belus has come to laugh at him.
 
 His opponent. Belus wants him gone and tried; Draskin wants to live. **Neither is wrong about the other.** Draskin
 reads Belus's refusal to reaffirm exactly right. He misreads what Belus's Tower can do. See `People/Kandor

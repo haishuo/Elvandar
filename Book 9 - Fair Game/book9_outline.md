@@ -80,6 +80,12 @@ by supplying that quorum is not established, and the page does not settle it. Fo
 against. **The motion fails**, because removal needs five affirmative votes of the full seven seats. **No one has voted
 to keep Draskin**, and the valid failed vote still starts the two-year bar on another motion against him.
 
+**He and Draskin are old friends, and it must be planted here.** *(Author's ruling, 2026-12-29.)* He is moving to throw a
+friend out of office. The same friendship is under the letter that asks him to *reaffirm his loyalty* to a man he calls
+Leowin, with the full title written out; under *in irons if necessary*; and under the testimony. **Plant it lightly and
+early**, because the last scene of the book depends on it, and nobody remarks on what it adds to any of them. How they became
+friends is open.
+
 **On the page this is Belus's.** He proposed the motion, he is in the chamber, and the lawful route and its failure are
 both his. He can name no rule Draskin broke and can see that the contest was never fair: lawful notice, timed to miss
 Sapphire's Provost while Onyx kept him busy, with no proxy permitted. The narration does not explain the arithmetic to him or to the reader; the
@@ -219,11 +225,9 @@ his fate is sealed.** In trying to escape execution, he guarantees it. He mispri
 office's certainty and letting the plea deal lose its value until his own war outweighed everyone he could
 hand over (`People/Leowin Draskin.md`, *In Escaping Execution, He Guarantees It*).
 
-*Proposed, not ruled:* in a Belus-POV book, Draskin's end most likely happens off the page or reaches Belus as
-report. That suits him: the man who never told anyone what he expected goes out without the reader seeing it.
+**His execution is off the page.** The reader's last sight of him is *The Visit*, below.
 
-**Both men answer to Sapphire, and Belus is tried too**: placed as the book's last scene, *The Judgment of Kandor
-Belus*, below. One man accepted his price in advance and one refused his and watched it grow. Nobody says it.
+**Both men answer to Sapphire, and Belus is tried too**: *The Judgment of Kandor Belus*, below. One man accepted his price in advance and one refused his and watched it grow. Nobody says it.
 
 ---
 
@@ -415,9 +419,40 @@ who has no interior in this book (his guardrail 6).
 **It must not take the war's ending from Belus.** The war ends on his side of the book. The tea is what
 follows it, and it is short. Played straight, for inevitability, never with a wink, because thousands are dead.
 
-**Then the book returns to Belus, and the last scene is his own judgment.** *(Author's ruling, 2026-12-04.)*
-Draskin's trial and sentence reach him as news, off the page, so the book does not hold two courtrooms in a row
-and land twice. The last beat is not Belus watching Draskin pay; it is Belus paying.
+**Then the book returns to Belus, and stays with him to the end.** *(Author's ruling, 2026-12-29; it revises the ruling of
+2026-12-04, under which the whole trial was off the page and the judgment was the last scene.)* The order:
+
+1. **The war ends and Belus surrenders himself.** He is in custody from here to his judgment.
+2. **Tea in Kaha'an**, and the extradition.
+3. **The testimony.** Belus is a witness at Draskin's trial.
+4. **The news.** Draskin's death sentence reaches Belus in his cell.
+5. **The judgment of Kandor Belus.**
+6. **The visit.** The last scene of the book.
+
+### The Testimony
+
+*(Author's ruling, 2026-12-29.)* **Belus is called as a witness, because it would be strange if he were not.** The gravest
+thing against Draskin is the war, and Belus was on the other side of all of it: the vote, the letter, the strike, the
+declaration. **He is brought up from a cell, gives his evidence and is taken back down.** It is his only part in the trial.
+
+**He is also the best witness the defence has.** Its obvious argument is that a War Provost attacked the seat of government and
+the Scholar-King answered. So Draskin's counsel asks him, and he is under oath, with his own trial still to come:
+
+> "Did you have the authority to order that assault?"
+>
+> "No."
+
+*(Dialogue illustrative.)* The truth helps the man he fought a war to bring here, and hurts himself. **He is giving evidence
+against a friend**, and Draskin is seen only from outside, listening, with nothing in his face.
+
+- **No hint of mercy.** Nobody in the room is seen to be impressed by his honesty. The judgment depends on it.
+- **Xion and Elara do not appear.** They are obvious witnesses, so the book must account for them: they send sworn statements,
+  which are read into the record. A reigning Empress has good reason not to stand before a foreign court, and it keeps the
+  Valanars out of Uratha's ending.
+- **The verdict is not shown.** *Would the accused please rise*, the findings and the sentence can be fresh only once, and
+  they are Belus's.
+
+**The news is brief.** He hears in his cell that Draskin is to die, and he is next. Nobody remarks on it.
 
 ### The Judgment of Kandor Belus
 
@@ -489,14 +524,60 @@ Draskin.
 - **The verdict is not a speech.** The court gives its findings, its reasons and both halves of its judgment, as
   a court does, and does not explain the book.
 - **Nobody compares him with Draskin**, not the court, not Belus, not the narration. The reader holds both
-  sentences; the death sentence has already arrived as news.
+  sentences; the death sentence has already arrived as news. **The one exception is Draskin himself**, in the next scene,
+  and he gets it backwards.
 - **It is one emotion**: the reversal, and the satisfaction of it. Rule 3. Nothing about the dead, the war or
   what comes next is let in.
 - **It lands once.** *Belus stared at the magistrate* is the weight; *This court is adjourned* is the flat line.
-  Do not write past it.
+  Do not write past it in this scene. *The Visit* is a separate scene with a feeling of its own, and it must not explain
+  or soften this one.
 
 **Belus is 52 at the end of the book** *(author's ruling, 2026-12-04)*, so forty years runs to 92: the rest of his
 life, and the nod means it.
+
+### The Visit
+
+*(Author's design and scene, 2026-12-29.)* **The book ends with Belus going to see Draskin before it becomes impossible.** They
+were friends once. It is not a victory lap. The author's scene, verbatim but for the age (see below):
+
+> "What did you give them?"
+>
+> "Nothing."
+>
+> "They let you go?" Draskin stared at him. "There's no justice in this world."
+>
+> "Leowin, they gave me forty years," Belus sighed. He looked a decade older than his fifty-two years at those words.
+>
+> "Then why are you out there, and not in here?" Draskin retorted.
+>
+> "They commuted the sentence."
+>
+> "Hah! A likely story," Draskin laughed bitterly. Belus shook his head.
+>
+> "So why'd you **really** come here, 'old friend'?" Draskin asked, after an uncomfortable silence. "Come for one last laugh
+> at a dying man?"
+>
+> Belus looked into his old friend's eyes. He wasn't even sure what he'd hoped to see there, but whatever it was, he didn't
+> find it.
+>
+> "No," Belus said finally. "Goodbye, Leowin. And for what it's worth, I never wanted this."
+
+**End there.**
+
+**What it is for: the reader finally sees how Draskin thinks.** He notices that Belus is on the free side of the door and
+assumes a deal, because he would have made one. Told that nothing was given, he sees an injustice; told the truth, he takes it
+for a lie. **He cannot believe in a mercy nobody bought**, and he is entirely blind to the hypocrisy. He has never in his life
+told anybody what he expected, and here, with nothing left to protect, it comes out of him.
+
+- **Nobody points out the hypocrisy**, not Belus and not the narration.
+- **What Belus hoped to see is never named.** He didn't find it, and that is all the page says.
+- **The visit is not forgiveness, and it is not free.** Belus was horrified by the Globehall, and his friend ran it. He comes
+  anyway. No speech about it.
+- **He does not volunteer that he is free.** Draskin works it out.
+- **It is small, sad and slightly absurd.** Never play the line for a laugh from Belus's side.
+
+**The age.** The author's draft of the scene says fifty-seven; his ruling of 2026-12-04 says 52. The scene follows the ruling
+until he says otherwise.
 
 ---
 
@@ -534,8 +615,9 @@ life, and the nod means it.
 - **Strict single POV or a secondary thread.** Book 4's strictness is the leaning; a Melina thread would bring
   back the Orb Weaver from inside, at the cost of what makes the book distinctive.
 - **Belus's stack** is proposed on his sheet, not ruled; his physical presence and voice are unset.
-- **How the war itself is won.** What happens to Belus, and the last beat, are settled: *The Judgment of Kandor
-  Belus*.
+- **How the war itself is won.** What happens to Belus, and the last scene, are settled: *The Judgment of Kandor
+  Belus* and *The Visit*.
+- **How Belus and Draskin became friends**, and how far back it goes.
 
 ---
 

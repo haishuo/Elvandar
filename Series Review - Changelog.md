@@ -13226,3 +13226,13 @@ On the author's ruling, Part 2 is mainly Melina's rather than only hers. The cou
 - **Sheets:** Aurelia and Tiberian. **Series outline:** the Book 8 POV line. **Master list:** the open question about Aurelia in Book 8 is closed.
 
 No chapter prose, beat draft or Royal Road output changed.
+
+### 2026-12-29 - Book 9: Belus testifies, and the book ends on his visit to Draskin
+
+On the author's ruling, revising the ending of 2026-12-04. Belus and Draskin were friends once. Belus is a witness at Draskin's trial; the verdict still reaches him as news; his own judgment is unchanged; and the last scene is now his visit to Draskin before the execution, in the author's words.
+
+- **`book9_outline.md`:** new sections, *The Testimony* and *The Visit*; the friendship planted at *The Opening: The Vote*; the order of the ending; the judgment's constraints adjusted for a scene that follows it. Xion and Elara send sworn statements.
+- **Sheets:** Belus and Draskin. **Also:** one link label in `The Government of Uratha.md`, the series outline, and the master list.
+- **One departure from the author's text:** his draft says Belus is fifty-seven, and the scene is recorded with fifty-two, his ruling of 2026-12-04, until he decides. *Really* is bold rather than italic, per house style.
+
+No chapter prose, beat draft or Royal Road output changed.

@@ -25,7 +25,7 @@ them before it is proposed against the prose.
 | **Craft — Book 2** | 0 | — |
 | **Book 3 — in draft** | 1 | Places-vs-map audit unfinished |
 | **Book 6 — in draft** | 0 | — |
-| **Open questions** | 3 | Uratha after Book 8; Urath IV's academy; Book 9's contents (the war, Belus's fate) |
+| **Open questions** | 3 | Uratha after Book 8; Urath IV's academy; Book 9's contents (the war itself) |
 
 **Nothing outstanding in either finished book.** Every item ever filed against Books 1 and 2 is closed,
 withdrawn, or applied. Book 3 is live work rather than review findings — see [§3](#3-outstanding-work).
@@ -3641,7 +3641,22 @@ annoyed and sees the logic, Melina explains it, and **Balisha does not invade**.
 **Elara's side is in `Offstage/The Letter from the War Provost.md`** (author's ruling, same day): she wants the war more than Tiberian, decides against it at a double cost, and does not answer, so Belus's not knowing is her choice. **What Balisha does instead** (author's ruling, same day; `Offstage/The Western Border.md`): a hard border both ways with an open hand, commanded by Tiberian under a new commission; it is Elara's only answer to Belus. **Offstage's form rule amended the same day:** an entry may be an account, a scene, or both (`Offstage/README.md`, CLAUDE.md §5). Placed in
 `book9_outline.md`, *The Letter*; carried into the Belus, Tiberian and Melina sheets.
 
-### Book 9 ends with the judgment of Kandor Belus — author's design, 2026-12-04
+### Book 9 ends with Belus's visit to Draskin — author's ruling, 2026-12-29
+
+**Belus and Draskin were friends once**, and the book's last scene is Belus going to see him before the execution. The scene is
+the author's, in `book9_outline.md`, *The Visit*. Draskin assumes Belus bought his freedom, and says there's no justice in this
+world. Nobody points out the hypocrisy. **The friendship must be planted at the vote.**
+
+**Belus also testifies at Draskin's trial**, on the page, as a prisoner; Xion and Elara send sworn statements. **The verdict stays
+off the page**, so that the sentencing ritual is spent only once, on Belus. Order: surrender, tea in Kaha'an, testimony, the news,
+the judgment, the visit.
+
+**For the author:** the scene as he wrote it gives Belus's age as fifty-seven; the ruling below says 52, and the files follow it.
+
+### The judgment of Kandor Belus — author's design, 2026-12-04
+
+> **Partly revised 2026-12-29** (above): it is no longer the last scene, and Belus's testimony is on the page. The judgment itself
+> stands unchanged.
 
 **After the war Belus submits himself to a Sapphire court** when he has the means to refuse it, and is convicted of
 **exceeding his authority**, not treason, which was never confirmed. Sentenced to removal and forty years, **he nods**,
@@ -3864,7 +3879,7 @@ Full text: `Places/Kaha'an/Kaha'an_ The Desert Crossroads.md`, *The Decree Nobod
 
 **Uratha after Book 8.** The crisis is settled through the failed removal vote, the Ilhamori approach to Belus, Draskin's proposed unanimity amendment, Belus's failed strike on the Ivory Tower and Draskin's declaration that he is in rebellion ([Book 9](Book%209%20-%20Fair%20Game/book9_outline.md)). What follows remains open: whether Belus escapes, how the four other Towers answer, what Balisha does, and how it ends.
 
-**Book 9's contents.** Book 9 (*Fair Game*) is adopted, and the series outline and Book 8 outline now describe nine books (2026-11-21). Still open: strict single POV or a secondary thread; how it ends. The rest is in `Book 9 - Fair Game/book9_outline.md`, *Open*.
+**Book 9's contents.** Book 9 (*Fair Game*) is adopted, and the series outline and Book 8 outline now describe nine books (2026-11-21). Still open: strict single POV or a secondary thread; how the war is won; how Belus and Draskin became friends. The rest is in `Book 9 - Fair Game/book9_outline.md`, *Open*.
 
 **One language-history foundation is open:** the founding date and local population of Urath IV's academy.
 Urathan's genealogy, Balishan's deeper Halauric ancestry, Vartonne's settlement history, Valan I Valanar's

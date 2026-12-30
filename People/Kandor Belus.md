@@ -110,11 +110,17 @@ He did exceed his authority, and he knows it.
 book opens with the strike. Its plan, the title's meanings and what is still open are in
 `Book 9 - Fair Game/book9_outline.md`; this sheet does not restate them.
 
-**It ends with his own judgment.** *(Author's design, 2026-12-04; the scene is in the outline, *The Judgment of
+**He testifies at Draskin's trial, as a prisoner.** *(Author's ruling, 2026-12-29.)* Asked under oath whether he had the
+authority for the strike, he says no, though it helps Draskin and his own trial is still to come.
+
+**Then comes his own judgment.** *(Author's design, 2026-12-04; the scene is in the outline, *The Judgment of
 Kandor Belus*.)* After the war he submits himself to a Sapphire court when he has the means to refuse it, and he
 accepts a sentence of forty years before he knows it will be remitted. **That is guardrail 3 carried to its end**:
 he priced the strike himself, and he pays more than he priced without bargaining. The charge is exceeding his
 authority; the treason was never confirmed.
+
+**The last scene of the book is his visit to Draskin** *(author's scene, 2026-12-29; the outline, *The Visit*)*: *"Goodbye,
+Leowin. And for what it's worth, I never wanted this."*
 
 ---
 
@@ -153,6 +159,10 @@ not write it as a lie he refuses to see.
 ## Relationships
 
 ### Leowin Draskin
+
+**They were friends once.** *(Author's ruling, 2026-12-29.)* He calls him Leowin. He moves to remove a friend, sends soldiers
+to put him in irons, testifies against him, and goes to say goodbye. **He has not forgiven him**: the Globehall was Draskin's,
+and Belus had not known. How the friendship began is open.
 
 His opponent, and the man he holds responsible. Draskin *enjoys politics*; for him it has always been a game.
 Belus's grievance is not that it is a game but that it is not fair. **What drives Draskin is the fear of
