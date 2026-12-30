@@ -13238,3 +13238,11 @@ On the author's ruling, revising the ending of 2026-12-04. Belus and Draskin wer
 No chapter prose, beat draft or Royal Road output changed.
 
 **Belus's age confirmed, same day.** He is 52 at the end of Book 9; the fifty-seven in the author's draft was a slip of memory. The notes flagging it are removed from the outline and the master list.
+
+### 2026-12-30 - B2 ch17: Ronas brought into his locked register
+
+On the author's note that his Book 2 speech did not sound like him. All of Ronas's dialogue in Book 2 is in ch17, and all but a few phrases of it was clean Standard English, the drift his sheet warns about in his longest and most serious speeches. The sheet had recorded this chapter as one unmarked line, checked and left alone, which was wrong.
+
+- **Prose:** five passages of dialogue, wording and register only: dropped *-ing*, *ain't*, *wanna*, *gotta*, *what* as a relative, *your pops*. *Ya* becomes *You*, which is how he says it in Books 1 and 3. What he says is unchanged, including the warning Book 6 depends on.
+- **Conformed:** the ch17 beat draft, the Book 2 skeleton, two quoted lines on Xion's sheet, and the Book 2 status note on Ronas's sheet.
+- **Royal Road:** regenerated; ch17 is the only chapter that changed.

@@ -30,7 +30,7 @@ Something shifted behind Ronas's eyes. Xion went on before it could set into any
 
 "Don't look so surprised. I know what he pays you and which accounts it comes out of. I also know how the Warrens eat, which is the part that matters — bulk grain down the shafts at a price nobody else in this city could get, and the rest of the Coterie has never once been told what he charges you for it. So. The game's up. He can't buy what he can't pay for, and he can't send down what he hasn't bought, and I'd wager you worked out how long that leaves you before I did."
 
-"...You telling me to take your side, boy?"
+"...You tellin' me to take your side, boy?"
 
 "No." Easy, immediate, not a step back. "I'm saying that as long as I've known you, you've only ever taken your own. That's not an insult." He let a beat pass. "Why did you answer to my father in the first place? You're the Slaver King. You don't answer to anyone."
 
@@ -38,7 +38,7 @@ Then the register changed, and Ronas felt it change; his head canted a fraction.
 
 "Before the Coterie," Xion said. "Before any of this. You were a survivor. I saw that with my own eyes when I went down into the Warrens."
 
-Ronas's mouth twitched — not quite a smile. "What you saw. That was a long way from the worst of this place."
+Ronas's mouth twitched — not quite a smile. "What you saw down here, that was a long way off the worst of it."
 
 "I know it was." He didn't argue it upward; conceding it was truer, and the truth was the whole of the tool. "But even the little I saw told me you didn't get where you are by being soft. Or stupid." He stopped. "And right now Rosik's sitting in a clean room with a cup of wine, laughing, while you and yours bleed for him out here. You see him bleeding? No. So why do a single thing he says? You've never been the kind that fetches." A short pause. "You're the toughest sonofabitch I've ever met, and we both know it."
 
@@ -46,11 +46,11 @@ Ronas laughed.
 
 It came up out of him before he could dress it — not the gracious laugh of a man being a good loser, but the real thing, startled loose from someone touched somewhere honest, the response clearing his teeth before the filter could catch it. Crude, and warm in its crude way.
 
-"Alright." He shook his head, still grinning. "Ya got me there, kid."
+"Alright." He shook his head, still grinning. "You got me there, kid."
 
 Then the grin went off him, and what was left under it was older, and tired. He looked at the ledgers instead of at Xion.
 
-"You want the joke of it." Not a question. "I told him. Sat across a table from your father, close as you're to me now, and told him plain — you let a thing like this off its chain, you don't get to whistle it back after. It's not a blade you set down when the work's done. It's a fire. Goes where it wants." He turned a page he wasn't reading. "He looked at me like I was a dog that'd started talking. Your father's gone his whole life certain he knows a thing better than the poor bastards who've got to live inside it." A grunt, no humor in it. "Turns out he knew it worse than me. And I'm the one standing out here in the smoke."
+"You wanna hear the joke of it." Not a question. "I told him. Sat across a table from your pops, close as you are to me now, and told him plain — you let a thing like this off its chain, you don't get to whistle it back after. It ain't a blade you set down when the work's done. It's a fire. Goes where it wants." He turned a page he wasn't reading. "Looked at me like I was a dog what started talkin'. Whole life, your pops been certain he knows a thing better than the poor bastards what gotta live inside it." A grunt, no humor in it. "Turns out he knew it worse than me. And I'm the one standin' out here in the smoke."
 
 Xion said nothing. He set it beside the rest — one more thing laid flat with the others — that the man running the whole of this understood it least of anyone caught in it.
 

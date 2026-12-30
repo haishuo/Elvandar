@@ -318,7 +318,7 @@ tense-consistent within the utterance, it is a real and recognisable speech patt
 
 **The one intentional exception:** the Great Hunt speech, where he indicts the nobility for hunting people and calling it tradition. He rises in register there because he is making a *moral* argument and knows he is being judged for how he makes it. That is a man reaching for the enemy's language on purpose, once. It is not licence for general cleanliness elsewhere.
 
-**Book 2 status:** he speaks one line in the whole book (ch17) — short, unmarked, no contrastive formality. Checked and deliberately left alone; Book 2 has had no editorial changes applied.
+**Book 2 status:** he speaks in one chapter, ch17, and it includes a full speech (the warning he gave Rosik). It was almost entirely in clean Standard English and was brought into register on 2026-12-30, on the author's note. *(This entry used to say he had one unmarked line in the book, which was wrong.)*
 
 **Book 6:** he reappears, and he dies there. Read this section before writing a word of him — **including his last line**, which is the single most likely place in eight books for the register to slip, because it is long, serious and dignified, and those are exactly the conditions the drift happens under.
 
