@@ -150,7 +150,8 @@ Ronas refuses, because he would rather die as the Slaver King than live as king 
 not vindicated by the refusal and should not be written as relieved by it.** He extended a real way out to
 the most dangerous man in the Warrens and it was declined, and the vacuum that follows is the one he was
 warned about and planned against and could not hold. **The kill is not the catharsis of the book**; it is
-the act that starts Act IV's bill running. Full account in `book6_outline.md`; the constraint on Ronas's
+the act that starts Act IV's bill running. Kai and the Arol Batae fight beside him, and he strikes the last blow
+himself. The scene is in `book6_outline.md`, *Ronas's Last Stand*; the constraint on Ronas's
 last line is on his own sheet, and the register is locked.
 
 **Kess:** During this period, Tiberian frees Kess from the fighting pits, gaining his most loyal companion. She guards him with her life; they coordinate attacks seamlessly. The rescue reflects his Caretaker core — he cannot walk past suffering — and the partnership reflects his Spirited Competitor secondary: Kess matches his aggressive energy on the battlefield.

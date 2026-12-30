@@ -339,6 +339,9 @@ deliver a stand-down, which is why extending it is sound practice rather than se
 refused later is being refused a *negotiation* — because they can deliver nothing — and not being refused
 the mercy Ronas got. Keep that asymmetry legible or the later refusal reads as inconsistency in Tiberian.
 
+**The scene is written, 2026-12-30:** `book6_outline.md` → *Ronas's Last Stand*. His last words are *"Less'n you
+plannin' to talk me to death."* He is genuinely brave, and it excuses nothing.
+
 ### Behavioral Patterns
 
 * **Pragmatic Decisiveness**: He assesses situations rapidly and acts without deliberation. The decision to release Xion, Elara, and Tam is made before they finish explaining themselves — he has already calculated the cost-benefit and found the answer obvious.

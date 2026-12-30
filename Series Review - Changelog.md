@@ -13246,3 +13246,13 @@ On the author's note that his Book 2 speech did not sound like him. All of Ronas
 - **Prose:** five passages of dialogue, wording and register only: dropped *-ing*, *ain't*, *wanna*, *gotta*, *what* as a relative, *your pops*. *Ya* becomes *You*, which is how he says it in Books 1 and 3. What he says is unchanged, including the warning Book 6 depends on.
 - **Conformed:** the ch17 beat draft, the Book 2 skeleton, two quoted lines on Xion's sheet, and the Book 2 status note on Ronas's sheet.
 - **Royal Road:** regenerated; ch17 is the only chapter that changed.
+
+### 2026-12-30 - Book 6: Ronas's Last Stand
+
+The author's scene for Ronas's death, revised with him and added on his approval.
+
+- **`book6_outline.md`:** the full scene, with short notes on his last words, his courage and his voice. It replaces the paragraph of advice on how to write his last line. Three lines that gave Ronas twenty years in the Warrens now say forty, as the scene does; he already had twenty by Book 3.
+- **Changed from the author's first draft, all agreed:** the roar during the fight is cut; Tiberian strikes the last blow, which keeps the ruling of 2026-08-14; the voice conforms to the lock; the sword is notched rather than rusty; the room is Ronas's private room off the Iron Hall; more men arrive through the doorway.
+- **Sheets:** Ronas and Tiberian point to the scene. **Master list:** the ruling on his death now records it.
+
+No chapter prose, beat draft or Royal Road output changed.

@@ -2739,6 +2739,10 @@ epigram is the wrong instrument**, however well it states the sentiment — the 
 auxiliaries, *ain't*, *got*, and the historical present. The Great Hunt speech is the one licensed rise and
 is explicitly not licence for this one.
 
+**The scene is written, 2026-12-30** (`book6_outline.md`, *Ronas's Last Stand*). The author's text, revised with him.
+Almost twenty men fight Ronas in his private room off the Iron Hall, and Tiberian strikes the last blow, so the ruling
+stands. The last-line risk above is settled: *"Less'n you plannin' to talk me to death."*
+
 ---
 
 ### B3-1 — CLOSED. The Hauren arc is written, and its three constraints held — 2026-08-14

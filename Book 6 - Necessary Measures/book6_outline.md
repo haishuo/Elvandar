@@ -268,7 +268,39 @@ What she gets is not a contest.
 
 **And he is offered a way out first.** Tiberian gives him one last chance to stand down, which costs a Caretaker primary nothing to offer and which Ronas refuses on the only ground he has ever stood on: he would rather die as the Slaver King than live as king of nothing. **The offer is load-bearing and not a courtesy** — Ronas is the one man down there who could actually *deliver* a stand-down, so extending it is sound practice as well as character. Anyone later who gets no such offer is being refused a negotiation rather than refused mercy, and the difference must stay visible.
 
-**The refusal is Ronas's last line and it has to be in Ronas's mouth.** His voice is locked (`People/Ronas Dermir.md`, "The voice — LOCKED") and the sheet's stated failure mode is drift toward clean Standard English in exactly this kind of speech — the long, serious, dignified one. **A balanced epigram is the wrong instrument here**, however well it states the sentiment; the register wants dropped auxiliaries, *ain't*, *got*, and the historical present. The Great Hunt speech is the one licensed rise in register and it is not licence for this.
+#### Ronas's Last Stand
+
+*(The author's scene, revised with him and approved 2026-12-30.)*
+
+> "You don't have to do this," Tiberian insisted, his grip tightening on the hilt of his sword. "You can just... back down. It's over, Dermir. The Warrens is being emptied out. You could help us."
+>
+> "Help you?" Ronas snorted. "Forty years, boy. Forty **years** I kept this place from tearin' itself apart and, what? I'm now supposed to do—what? Start a knittin' class?"
+>
+> "Ronas—"
+>
+> "Nah, kid. You ain't your old man. He knew how to talk to folks like me. I ain't bein' king o' nothin'. You want the Slaver King gone, I ain't layin' down for you."
+>
+> Ronas looked grimly at Tiberian. He looked at Kai Issamil, a few paces behind him, and at the dozen or so Arol Batae rapidly filling up his small private room off the Iron Hall, with more behind them in the doorway. He drew his blade, an old, notched thing that looked like it had seen as many fights as the man wielding it.
+>
+> "Well, come on then. Less'n you plannin' to talk me to death."
+>
+> Ronas charged then, a straight line. It was savage, but experienced: a man who knew how to fight and knew how to find a through-line. It just wasn't enough. Not enough space, not enough manpower, not enough reach. Ronas was too experienced a fighter not to know that, and Tiberian knew that he knew. He charged anyway.
+>
+> A blade from Tiberian's side caught Ronas first. He couldn't see if it was Kai's or one of the Arol Batae's. Crimson sprayed across the chipped wooden table.
+>
+> Ronas kept coming.
+>
+> It took almost twenty men, and nearly two and a half minutes. Ronas never came close to killing a single one of them, but he made them work for it.
+>
+> By the end he was on one knee, with a hand on the table to hold himself up. He saw Tiberian coming and got the sword up anyway.
+>
+> Tiberian knocked it aside and finished it himself.
+
+**His last words are *"Less'n you plannin' to talk me to death."*** He says nothing once the fight starts. The line follows from *"He knew how to talk to folks like me"*: Xion talked him down in Book 2, and Tiberian cannot.
+
+**His courage is real and it excuses nothing.** He knows he will lose and charges anyway, in defense of something monstrous. Nobody in the scene remarks on either half. The knitting class is as near as he comes to saying that he protected anyone, and he turns it into a joke.
+
+**His voice is locked** (`People/Ronas Dermir.md`, "The voice — LOCKED"), and that governs any revision of these lines.
 
 And the psychos are loose.
 
@@ -291,7 +323,7 @@ silence; do not have anyone explain it.
 
 **State the principle once, in the narration, and never as a proverb in anyone's mouth.** The more carefully a thing is built proof against failure, the more particular the failure that finds it — and a plan's blind spot always sits exactly where its author was most confident. **No modern saying, no fool-and-foolproof line**; it is out of register and it would flatten the thing into a joke.
 
-**And Ronas understood these men perfectly well.** *(Author's ruling, 2026-12-23; this replaces the claim that he was wrong too.)* He knew exactly what a Haskel was. He had been finding them and making examples of them for twenty years, and *what I've been holding back* was an accurate description. **But he had only ever faced them with himself there to answer**, and nearly always one at a time. The one time they ran loose together, in Book 2, he was still alive to end it, and he ended it with an execution. Nobody had ever seen what they would do with him gone. His only remedy was himself, which is why his advice always came down to leaving him in charge. So his warning was true, and it gave Melina and Tiberian nothing they could use after he was dead.
+**And Ronas understood these men perfectly well.** *(Author's ruling, 2026-12-23; this replaces the claim that he was wrong too.)* He knew exactly what a Haskel was. He had been finding them and making examples of them for forty years, and *what I've been holding back* was an accurate description. **But he had only ever faced them with himself there to answer**, and nearly always one at a time. The one time they ran loose together, in Book 2, he was still alive to end it, and he ended it with an execution. Nobody had ever seen what they would do with him gone. His only remedy was himself, which is why his advice always came down to leaving him in charge. So his warning was true, and it gave Melina and Tiberian nothing they could use after he was dead.
 
 **What the reader should feel:** not *they didn't listen* — they did, and it is worse. Horror at the discovery that **listening was not the variable.** They took the enemy's warning seriously, planned against what they took him to be describing, staged it, resourced it, and were beaten by something that had no plan of its own to beat. The failure is not moral and not a lapse of attention. It is the discovery that preparation has a boundary, and that everybody in the room found it at the same moment.
 
@@ -567,11 +599,11 @@ survived.
 *Rykan* beside him, all go by one. And Bittek's Book 2 position is settled on his sheet: **present, and not
 among those who ran wild.**
 
-**Ronas as tragic figure:** Ronas is not the villain here. He's the man who held the worst place in the city together through force and discipline for twenty years, who warned everyone what would happen when he was removed, and who was substantially right. His removal is still necessary — his system was monstrous.
+**Ronas as tragic figure:** Ronas is not the villain here. He's the man who held the worst place in the city together through force and discipline for forty years, who warned everyone what would happen when he was removed, and who was substantially right. His removal is still necessary — his system was monstrous.
 
 **But the tragedy is no longer "nobody listened to him."** They did. His warnings got the respect they deserved and were planned against in detail, and it made no difference — which is worse for everyone including him. **And he was right about what was coming.** *(Author's ruling, 2026-12-23.)* Melina misjudged what the lieutenants wanted, and Ronas never did: he knew these men, and he had always dealt with them with himself there to answer, nearly always one at a time. He could say what they were. He could not say what to do about all of them at once without him, because he had never had to. **The person who understood the place best had no answer for its end except himself.**
 
-**Ronas's fate — he dies at Tiberian's hand, after being offered a stand-down and refusing it.** *(Author's ruling, 2026-08-14.)* Ronas Dermir cannot imagine not being the Slaver King. It's not a title he holds — it's his identity, the thing that makes him *him*. When that identity is threatened, his reaction is not retreat, not negotiation, not the pragmatic surrender his engineering brain might otherwise calculate. It's a final blaze of glory. He goes down the way he lived: swinging. There's a brutal kind of honor in that — the man who held the worst place in the city together for twenty years choosing to die on his feet rather than live as something less than what he was. He goes down, and the vacuum he predicted opens exactly the way he said it would.
+**Ronas's fate — he dies at Tiberian's hand, after being offered a stand-down and refusing it.** *(Author's ruling, 2026-08-14.)* Ronas Dermir cannot imagine not being the Slaver King. It's not a title he holds — it's his identity, the thing that makes him *him*. When that identity is threatened, his reaction is not retreat, not negotiation, not the pragmatic surrender his engineering brain might otherwise calculate. It's a final blaze of glory. He goes down the way he lived: swinging. There's a brutal kind of honor in that — the man who held the worst place in the city together for forty years choosing to die on his feet rather than live as something less than what he was. He goes down, and the vacuum he predicted opens exactly the way he said it would.
 
 **Kai Issamil:** Kael's son should be established earlier in the series — at minimum seeded in Book 5 so the reader knows who he is before he becomes Tiberian's companion in the Warrens. The friendship between the fathers (Xion and Kael) makes the sons' bond organic. Kai likely has his father's practical temperament, his Iron connections, his understated competence. He is Tiberian's Kael — the steady presence who makes the machinery work.
 
