@@ -29,7 +29,7 @@ and selected Halauri consonants because Urathan institutions equate antiquity wi
 the distinction is real. Sometimes the older word is merely more prestigious. A trained speaker can make
 either motive sound identical.
 
-The target contrast is:
+The first step from ordinary speech into a formal finding is small enough to isolate:
 
 > **E do ket lo navat zi.**<br>
 > *e do ket lo navat zi*<br>
@@ -41,7 +41,8 @@ The target contrast is:
 > they that commission CPL recognize REC<br>
 > “That commission they recognized, as entered in the record.”
 
-The second sentence is not ancient Halauri. It is modern Urathan cultivating an old verb-final cadence.
+The second sentence isolates word order. It is the beginning of the comparison. The highest register
+must meet the stronger listening test in §7 and the ruling in `../Urathan.md` dated 2026-12-30.
 
 ## 2. How to read the examples
 
@@ -241,6 +242,18 @@ guarantee rather than a description of method.
 Collegiate is not a second language. It is a cultivated vertical register built by changing several
 channels at once.
 
+### Listening test — author's ruling, 2026-12-30
+
+Have one scholar explain a result to a colleague over lunch, defend it before examiners, then quote
+the old passage on which the method rests. Hear the defense first, without the quotation or the names
+of any Towers. A listener familiar with Late Open Halauri should recognize the sound of Hauren before
+identifying a single technical term. If the resemblance disappears when the quotation is removed, or
+depends entirely on moving *ket* to the end, the high register falls short.
+
+Try the cadence of the defense on a request to pass the salt. An educated colleague should understand
+the request and hear the incongruity immediately. A student can get a laugh by preserving an examiner's
+elaborate delivery down to the last ending. Keep the lunch conversation available to both of them.
+
 ### Learned sound
 
 - Penultimate stress is restored in Halauri-derived words.
@@ -263,6 +276,11 @@ when they enter a lecture hall.
 To a vernacular listener, the sentence is understandable and conspicuously performed. In a finding, the
 performance can signal precision. At dinner, it can signal that the speaker wants everyone to know where
 they studied.
+
+For the highest register, test restored case endings, finite verb endings and source clitics in
+connected speech. In particular, compare a modern finding closed by *zi* with a learned construction
+using the old record clitic *=ri*. Decide which grammar carries the claim before choosing its ending.
+The degree of restoration and the exact forms remain open. No rule requires doubling the source marker.
 
 ### Learned derivation
 
@@ -457,8 +475,10 @@ the existing cast.
 
 - **Vernacular sound:** retain or reject **ai > ae** and **au > o** smoothing; increase or reduce cluster
   formation; decide how audible unstressed reduction should be.
-- **Collegiate distance:** make it closer to ordinary Urathan or even more conspicuously re-Halaurized.
-- **Institutional grammar:** keep cultivated verb-final findings or restrict them to quotations and titles.
+- **Collegiate distance:** establish where speakers shift into the full Late Open cadence and how much
+  of it carries into less formal teaching.
+- **Institutional grammar:** test which endings accompany verb-final findings in original scholarship
+  and which survive only in recitation.
 - **Service name:** preserve protected **Ilhamori** and its completed title and shortening in
   `../Urathan.md`. Do not replace the name or restore the unsupported “eternal flame” gloss.
 - **Register politics:** decide whether ordinary speakers admire Collegiate pronunciation, mock it, fear

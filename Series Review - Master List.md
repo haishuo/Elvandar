@@ -789,6 +789,14 @@ begins with `Ethnolinguistic History.md`. The inherited naming guide remains aut
 authorial rulings but its proposed family tree, phonological signatures and etymologies are working
 hypotheses until culture and chronology support them.
 
+**L-1 listening standard — author's ruling, 2026-12-30.** Modern Balishan has its own rhythm with
+audible Halauri ancestry, including occasional intact loans. Vernacular Urathan remains an Imperial
+daughter. At its highest, Collegiate Urathan must sound recognizably Late Open even in original
+scholarship. What sounds routine in a defense can sound absurdly archaic at dinner. The academy learns
+through Hieratic transmission and has no privileged access to Terminal speech. See `Languages/Balishan.md`,
+`Languages/Urathan.md` and the two Modern Plate 1 listening tests. Exact restorations remain open.
+The four dialogue situations are comparative tests. Their wording, new vocabulary and audio are unapproved.
+
 **Urathan genealogy is settled:** it descends from Imperial Balishan, with at least 349 years of independent
 development between secession in 695 BR and Book 1 in 1044 BR, plus an older period of differentiation as an
 academy, city and province inside the empire. **Its scholarly register is deliberately re-Halaurized**, not

@@ -46,6 +46,20 @@ Three voices can therefore coexist:
 The first is ordinary; the second is characteristically commercial; the third places an inherited
 Balishan clause around a learned institutional name.
 
+### Listening test — author's ruling, 2026-12-30
+
+Read the market line aloud. A listener who knows Halauri *kela* and *gona* can pick out *kel* and
+*gon*. What makes the exchange Kaha'ani is how little the buyer needs to say and where the question
+lands. Now read the court line. *Arol Batae* can come through whole and the clause around it still
+sounds Balishan. Both kinds of recognition belong in the same language.
+
+For the next comparison, give speakers the same four situations used to hear Late Open Halauri.
+Call a child in to dinner, argue over faulty work, bargain over a purchase, and let one scholar insult
+another. Give each speaker work, goods and institutions they would know. Listen once without the gloss,
+then trace the familiar sounds. If stripping the last vowel off every Halauri root would produce much
+the same conversation, the plate fails. Listen for worn compounds, shifts of meaning, older human
+vocabulary and fresh loans alongside regular descent. See `../Balishan.md` for the historical routes.
+
 ## 2. How to read the examples
 
 1. The **bold line** is ordinary author-facing romanization of a spoken sentence.

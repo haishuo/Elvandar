@@ -52,8 +52,24 @@ Halauri-derived alternatives where vernacular Urathan already has a serviceable 
 a role like ecclesial Latin, learned Latin and Greek in European institutions, or any prestige language
 whose antiquity is used to authorize a modern elite.
 
-Collegiate Urathan may eventually develop recognizable habits in syntax and rhythm as well as vocabulary,
-but those must be derived from the actual languages rather than represented by ornamental word order.
+### What a listener hears — author's ruling, 2026-12-30
+
+At its most formal, Collegiate Urathan must sound unmistakably like **Late Open Halauri** even when
+the lecturer is making an original argument. The comparison is ecclesiastical Latin put to academic
+use. Generations of human teachers have taught students how an authoritative sentence ought to sound.
+The model available to them is Hieratic Old Halauri. The living speech of Hauren continued to change
+behind the seal, beyond their hearing. Fluency in the academy gives no guarantee of understanding
+Terminal Halauri.
+
+A trained listener can follow a perfectly grammatical request and still wonder why a colleague has
+chosen to address the dinner table as an examining body. The same cadence can pass unnoticed in a
+defense, sound pompous over supper, or let a student imitate a particular professor without naming him.
+A scholar who has used it all day may carry it home in complete sincerity. Let the occasion and the
+speaker decide whether anyone laughs. Ordinary courtesy alone does not require an antique construction.
+
+Keep three things audible in the comparison. The scholar ordering lunch speaks a living daughter of
+Imperial Balishan. Defending a finding, the same scholar can sustain the old cadence across a complete
+argument. Quoting a source, he owes the text its actual words. Only the last act is citation.
 
 The first controlled habits are now established:
 

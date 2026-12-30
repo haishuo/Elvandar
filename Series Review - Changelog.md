@@ -13278,3 +13278,12 @@ On the author's instruction. Both still carried an earlier wording of the Iron H
 - **Skeleton, beyond the wording:** the leash is food with a retainer as well (it still said *not coin*); the warning comes after the laugh and includes Xion's refusal to excuse Ronas; the Slavers' withdrawal is marked as off the page; and the closing beat, Xion's steady hands, is added, having been missing.
 
 No chapter prose or Royal Road output changed.
+
+### 2026-12-30 - How Balishan and scholarly Urathan sound beside Late Open Halauri
+
+Recorded the author's ruling in `Languages/Balishan.md`, `Languages/Urathan.md` and L-1. Modern
+Balishan Plate 1 now tests the independent sound of everyday speech against four familiar situations.
+Modern Urathan Plate 1 now treats verb placement as a first comparison and tests the full academic
+cadence in original argument, quotation and ordinary conversation. Removed the option to confine
+archaic syntax to quotations and titles. The ruling leaves exact grammatical restorations, the sample
+dialogues and both wider plates open. No chapter prose, beat drafts or Royal Road output changed.

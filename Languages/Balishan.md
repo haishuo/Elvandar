@@ -6,6 +6,21 @@ first daughter-language trajectories are settled. Phonology and grammar live in 
 documents; `Imperial Balishan.md` governs the imperial hinge and `Halauric Core Lexicon.md` the controlled
 roots.
 
+## What survives by ear — author's ruling, 2026-12-30
+
+Ordinary Modern Balishan has a sound of its own. Someone who knows Late Open Halauri should catch
+familiar words in a conversation and occasionally hear a whole expression come through intact. Someone
+hearing the two conversations through a wall should be able to tell which language is being spoken.
+
+English is the comparison for the layers a listener can hear. Balishan's actual descent runs through
+Surface Halauric and Imperial Balishan. Alongside that inheritance sit older human words, loans from
+neighbors and repeated access to the learned language. A word can travel the whole distance in ordinary
+mouths, change its sense, then come in again from a book to do a different job. Account for both routes
+where this happens. An intact loan needs no extra sound change to disguise it.
+
+The comparative listening test lives in `Design Plates/Modern Balishan - Plate 1.md` §1. The ruling
+settles the intended resemblance. Individual sound laws and etymologies retain their own approval status.
+
 ## Scope
 
 *Balishan* belongs to the Halauric family but currently covers several things that must eventually be
