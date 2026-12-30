@@ -13270,3 +13270,11 @@ No chapter prose, beat draft or Royal Road output changed.
 On the author's instruction, following Ronas's sheet. The account of the scene quoted the beat draft's wording; it now quotes the chapter, and adds two things it had left out: Ronas's unprompted account of the warning, and Xion's refusal to let it excuse him. The mention of the warning under Rosik's decision follows the same wording.
 
 No chapter prose, beat draft or Royal Road output changed.
+
+### 2026-12-30 - B2 ch17: the beat draft and skeleton match the chapter
+
+On the author's instruction. Both still carried an earlier wording of the Iron Hall conversation; both now quote the chapter.
+
+- **Skeleton, beyond the wording:** the leash is food with a retainer as well (it still said *not coin*); the warning comes after the laugh and includes Xion's refusal to excuse Ronas; the Slavers' withdrawal is marked as off the page; and the closing beat, Xion's steady hands, is added, having been missing.
+
+No chapter prose or Royal Road output changed.
