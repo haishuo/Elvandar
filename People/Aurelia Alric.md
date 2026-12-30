@@ -63,8 +63,8 @@ herself and hides it so as not to add to his fear.
 **The night it comes out.** He comes back late with no news and tells her he is not good company. *"You really aren't."*
 He says she needn't sit with him, and **the woman who cannot insist, insists**: *"Please, darling. At least give me this."*
 It is their old friction turned round, since this time he is the one deciding what she would rather be doing.
-*(Dialogue illustrative.)* Part 2 of the book is Melina's, so whether any of it reaches the page is open; see the
-outline.
+*(Dialogue illustrative.)* **It is on the page, from Tiberian's point of view** *(author's ruling, 2026-12-29)*, so the reader
+learns what she has been hiding when he does. Placement: the Book 8 outline, *Aurelia*.
 
 ## Book 9: Fair Game
 

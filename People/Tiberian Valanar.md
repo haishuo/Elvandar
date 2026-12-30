@@ -204,6 +204,10 @@ return* — **he answers out loud: *My mother.*** It is proportionate to who he 
 parents never come home, and he says so in the room. He presides, so his refusal ends it, and Melina does not have
 to rescue or translate him. *The march was about getting them back; this is about refusing to give them up.*
 
+**Two scenes in Melina's half of the book are his.** *(Author's ruling, 2026-12-29.)* This one, and the night he comes
+back with no news and Aurelia insists on sitting up with him (the Book 8 outline, *Aurelia*). He has taken her
+cheerfulness at face value until then, and thinks he is being kind when he tells her she needn't stay.
+
 **For the rescue he takes about twenty of his own household guard**, picked from the several hundred sworn to him, and
 Kess comes because she always does, and Kai because he always does. Not the army: war is reserved, and the target is an ally. At Silaris he charged
 against his parents' wishes and learned that the charge makes its own casualties; **here his force is the opening for

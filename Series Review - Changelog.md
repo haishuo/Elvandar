@@ -13217,3 +13217,12 @@ On the author's ruling, the chair Elara sits in Book 1 is an ordinary one. The o
 - **Canon:** `Vartonne_ Glory Faded.md`, `Kaha'an_ The Desert Crossroads.md`, and one line on the Tor'anar. The summer palace always had wards, reinforced once the court was living there.
 
 Every other use of "the Ruby Throne" in Books 1-3 is the name or the idiom, never a description, and stands.
+
+### 2026-12-29 - Book 8: two scenes in Part 2 are Tiberian's
+
+On the author's ruling, Part 2 is mainly Melina's rather than only hers. The courtier raising the old law (*"My mother"*) and the night Aurelia's fear comes out are both told from Tiberian's point of view. The second was previously on Aurelia's sheet with its place in the book left open.
+
+- **`book8_outline.md`:** the two POV lines, *Balisha Without Its Empress*, and *Aurelia*, which now carries the scene. One line that explained second-hand news by Melina's POV now explains it by Part 2 staying in Kaha'an.
+- **Sheets:** Aurelia and Tiberian. **Series outline:** the Book 8 POV line. **Master list:** the open question about Aurelia in Book 8 is closed.
+
+No chapter prose, beat draft or Royal Road output changed.

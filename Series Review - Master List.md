@@ -1284,7 +1284,11 @@ line is **live chess imagery applied to a person**, not chess etymology.
 Umberlow, a prologue and the one scene outside the two women's points of view, so that the reader does not see Aurelia coming
 (author's decision, same day). The dinner therefore precedes the garden.
 
-**Open:** how much of Aurelia the reader sees in Melina's half of Book 8.
+**Two scenes in Book 8 Part 2 are Tiberian's POV — author's ruling, 2026-12-29.** The courtier and *"My mother"*, and the night
+Aurelia's fear comes out. Part 2 is otherwise Melina's. **Single-POV strictness is Book 1's rule, not the series'**; a part's POV
+line in an outline is a plan and not a prohibition. The night is his and not hers because she is hiding something from him, and
+the reader should find out when he does. It ends on her plea, unanswered. This closes the question of how much of Aurelia
+the reader sees in Book 8.
 
 **After the last book, and cut content — author's rulings, 2026-12-24.**
 

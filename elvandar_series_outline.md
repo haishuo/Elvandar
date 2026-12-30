@@ -110,7 +110,7 @@ He does not find Xion. **He does not even reach Kaha'an** — the two forces mee
 ### Book 8: Shattered Mirror
 **Status:** Planned
 
-**POV:** Dual — Elara and Melina, converging.
+**POV:** Dual — Elara and Melina, converging, with two scenes from Tiberian in Melina's half.
 
 Xion and Elara make their first state visit to Uratha in person — and something pulls at Elara the way the Brass Door once did, except this time it is not wonder but horror: nightmares of screaming, waking headaches, the psychic pressure of minds in agony. The Hauren-essence she carries is resonating with something beneath the Ivory Tower. She follows it to a basement the official records insist does not exist: the **Globehall**, an enormous chamber of crystalline spheres, each holding a human mind extracted alive from its body, its knowledge harvested through a scarring, invasive process. This is the real source of Uratha's century-long technological lead. The Scholar's Crown fell silent almost a hundred years ago; rather than admit they were no longer worthy guardians of knowledge, the Council of Provosts built this — and staffed it with *bakarn*, the exam's failures, whose suffering they tell themselves gives their lives meaning.
 
