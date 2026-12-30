@@ -13236,3 +13236,5 @@ On the author's ruling, revising the ending of 2026-12-04. Belus and Draskin wer
 - **One departure from the author's text:** his draft says Belus is fifty-seven, and the scene is recorded with fifty-two, his ruling of 2026-12-04, until he decides. *Really* is bold rather than italic, per house style.
 
 No chapter prose, beat draft or Royal Road output changed.
+
+**Belus's age confirmed, same day.** He is 52 at the end of Book 9; the fifty-seven in the author's draft was a slip of memory. The notes flagging it are removed from the outline and the master list.

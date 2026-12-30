@@ -538,7 +538,7 @@ life, and the nod means it.
 ### The Visit
 
 *(Author's design and scene, 2026-12-29.)* **The book ends with Belus going to see Draskin before it becomes impossible.** They
-were friends once. It is not a victory lap. The author's scene, verbatim but for the age (see below):
+were friends once. It is not a victory lap. The author's scene:
 
 > "What did you give them?"
 >
@@ -575,9 +575,6 @@ told anybody what he expected, and here, with nothing left to protect, it comes 
   anyway. No speech about it.
 - **He does not volunteer that he is free.** Draskin works it out.
 - **It is small, sad and slightly absurd.** Never play the line for a laugh from Belus's side.
-
-**The age.** The author's draft of the scene says fifty-seven; his ruling of 2026-12-04 says 52. The scene follows the ruling
-until he says otherwise.
 
 ---
 

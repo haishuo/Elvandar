@@ -3651,8 +3651,6 @@ world. Nobody points out the hypocrisy. **The friendship must be planted at the 
 off the page**, so that the sentencing ritual is spent only once, on Belus. Order: surrender, tea in Kaha'an, testimony, the news,
 the judgment, the visit.
 
-**For the author:** the scene as he wrote it gives Belus's age as fifty-seven; the ruling below says 52, and the files follow it.
-
 ### The judgment of Kandor Belus — author's design, 2026-12-04
 
 > **Partly revised 2026-12-29** (above): it is no longer the last scene, and Belus's testimony is on the page. The judgment itself
