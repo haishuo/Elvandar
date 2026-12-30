@@ -41,6 +41,8 @@ It is a technicality. **It does not touch Elara's legitimacy**, which rests on h
 
 **It raises a question nobody can settle: who seceded from whom?** Kaha'an argues that the empire is wherever the emperor is. Vartonne argues that *kaha* is sovereignty as an office, not the body of the ruler, so the emperor may go where he likes and the seat stays put. By that reading Vartonne never left the empire. The court did. **Both sides have a real case, and the books never rule on it.** Vartonne's side is in `Places/Vartonne/Vartonne_ Glory Faded.md`.
 
+**The Ruby Throne is the same story.** *(Author's ruling, 2026-12-29.)* The chair covered in rubies is in Vartonne. "The Ruby Throne" had come to mean the imperial seat, so the name moved east and the chair did not. The one Elara sits is an ordinary wooden chair, and Xion notices that it has no rubies. **What answers her is the wards, in the walls and the doors, not the chair.** The summer palace always had wards, and they were reinforced once the court was really living there.
+
 ### How the Court Moved
 
 The transfer took generations to finish even though the name moved with the throne at once. The imperial

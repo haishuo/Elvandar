@@ -56,7 +56,9 @@ Vartonne's governance system is a peculiar relic—formally maintaining imperial
 
 ### The Absent Throne
 
-At the heart of Vartonne's political fiction stands the Emperor's Throne in the Grand Palace—meticulously maintained and treated with all traditional reverence, despite having been vacant for centuries. Court ceremonies continue to be performed before the empty seat, with officials bowing to absent authority and reading proclamations that will never receive imperial approval.
+**This is the original Ruby Throne, and it is the one with the rubies.** *(Author's ruling, 2026-12-29.)* It is an enormous, extravagant chair. Its name came to mean the imperial seat itself, the way people say that the White House announced something, and the name went east with the court. The chair stayed here.
+
+At the heart of Vartonne's political fiction stands the Emperor's Throne, the Ruby Throne, in the Grand Palace—meticulously maintained and treated with all traditional reverence, despite having been vacant for centuries. Court ceremonies continue to be performed before the empty seat, with officials bowing to absent authority and reading proclamations that will never receive imperial approval.
 
 The throne room itself is kept in immaculate condition, even as other parts of the palace deteriorate. Daily cleaning rituals, changing of the imperial guard, and seasonal ceremonies continue without interruption—all serving a monarch who will never return.
 

@@ -13207,3 +13207,13 @@ On the author's ruling: no emperor ever revoked Vartonne's title of *Kaha'an* or
 - **Conformed:** `Places/Elvandar.md`, `The Government of Balisha.md`, and in `Languages/`: `Balishan.md`, `Halauric Core Lexicon.md`, `Imperial Balishan.md`, `Ethnolinguistic History.md`, *Late Open Halauri - Plate 1* and *Balishan Realm and Province Names - Plate 1*.
 
 No chapter prose, beat draft, outline or Royal Road output changed. Vartonne is not named in any chapter written so far.
+
+### 2026-12-29 - B1 ch25: the Ruby Throne has no rubies
+
+On the author's ruling, the chair Elara sits in Book 1 is an ordinary one. The original Ruby Throne, with rubies, is in Vartonne; the words came to mean the imperial seat and went east with the court.
+
+- **B1 ch25 prose, two passages.** The deep red gemlike stone is gone, and so is "smaller than Xion had imagined"; he now notices that a ruby throne seems to lack any actual rubies. The chair no longer glows with the walls: "Nobody in that room was looking for rubies now." *Proportioned for a person rather than a monument* is kept.
+- **B1 ch25 beat draft and the Book 1 skeleton** conformed. Royal Road regenerated.
+- **Canon:** `Vartonne_ Glory Faded.md`, `Kaha'an_ The Desert Crossroads.md`, and one line on the Tor'anar. The summer palace always had wards, reinforced once the court was living there.
+
+Every other use of "the Ruby Throne" in Books 1-3 is the name or the idiom, never a description, and stands.

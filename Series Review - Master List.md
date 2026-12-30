@@ -3847,6 +3847,10 @@ rule on it. Vartonne still considers Elara its Empress, and tells itself that th
 - **Keep it out of B3 ch17.** The envoy's insult is about the children and nothing else.
 - **In Book 5**, Kalden promises to recognize Vartonne as the "true" imperial seat, which on paper it already is.
 
+**The Ruby Throne is the same story.** The chair with the rubies is in Vartonne. "The Ruby Throne" came to mean the imperial seat, so the
+name moved and the chair did not. **The one in Kaha'an is an ordinary wooden chair with no rubies**, and B1 ch25 has Xion notice. What
+lights for Elara is the wards in the walls, never the chair. **No character in Kaha'an explains it, and Xion doesn't know.**
+
 Full text: `Places/Kaha'an/Kaha'an_ The Desert Crossroads.md`, *The Decree Nobody Issued*, and
 `Places/Vartonne/Vartonne_ Glory Faded.md`, *The Secession That Vartonne Denies*.
 

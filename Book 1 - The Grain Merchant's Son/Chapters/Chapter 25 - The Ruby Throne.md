@@ -164,9 +164,11 @@ They entered, and Xion's breath caught.
 
 The throne room was enormous. The ceiling soared overhead—maybe fifteen meters up—held by more of those carved columns. The walls were covered in history: murals, mosaics, carved reliefs depicting every major moment in Kaha'an's past. Windows near the ceiling let in floods of sunlight that made everything glow.
 
-And at the far end, raised on a dais of three steps, carved from stone that somehow caught light like a gemstone: the Ruby Throne.
+And at the far end, raised on a dais of three steps: the Ruby Throne.
 
-It was smaller than Xion had imagined. Not massive or overwhelming. Just... perfect. Proportioned for a person rather than a monument. The stone it was carved from was a deep red, but it seemed to shift in the light—now crimson, now burgundy, now something that actually looked like polished ruby.
+It was a chair.
+
+A good chair. Dark wood, high-backed, the arms worn smooth. Proportioned for a person rather than a monument. But for a ruby throne, it seemed to lack any actual rubies. Xion looked twice, to be sure.
 
 It had been empty for twenty years. Waiting.
 
@@ -196,7 +198,7 @@ Not from the throne itself—from the walls. Symbols carved into every surface s
 
 The throne accepting its empress.
 
-The light built, spreading, filling the room with radiance that made the Ruby Throne live up to its name. The carved stone seemed to glow from within, pulsing in rhythm with the racing patterns on the walls.
+The light built, spreading, filling the room with radiance, the racing patterns on the walls pulsing together like a single heartbeat. Nobody in that room was looking for rubies now.
 
 Outside, bells began to ring.
 

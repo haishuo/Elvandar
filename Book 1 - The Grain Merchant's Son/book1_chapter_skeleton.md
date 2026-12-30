@@ -629,8 +629,8 @@ The sealed doors, twenty years shut, and only Valanar blood breaks them. Her han
 heartbeat of nothing. Then light racing through the carvings, and the doors opening with nobody
 touching them.
 
-The Ruby Throne is smaller than Xion imagined — proportioned for a person rather than a monument. She
-sits. The walls blaze. Bells take it up tower by tower across the city. And the light goes up through
+The Ruby Throne is an ordinary wooden chair, proportioned for a person rather than a monument, and Xion
+notices that it has no rubies. She sits. The walls blaze. Bells take it up tower by tower across the city. And the light goes up through
 twenty years of dust and makes every mote of it visible at once: *no one had breathed in here since
 the night it was sealed. It was breathing now.*
 
