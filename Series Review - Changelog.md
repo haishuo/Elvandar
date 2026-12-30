@@ -13264,3 +13264,9 @@ On the author's instruction. *Standing Down* quoted an older version of the scen
 - **Also on the sheet:** the two other uses of the trained-dog line (the Competitor section and *Rosik Kemvimore*), and three paraphrases of the warning that had been given as quotations or in words the page doesn't use.
 
 No chapter prose, beat draft or Royal Road output changed.
+
+### 2026-12-30 - Xion's sheet: the ch17 conversation matches the chapter
+
+On the author's instruction, following Ronas's sheet. The account of the scene quoted the beat draft's wording; it now quotes the chapter, and adds two things it had left out: Ronas's unprompted account of the warning, and Xion's refusal to let it excuse him. The mention of the warning under Rosik's decision follows the same wording.
+
+No chapter prose, beat draft or Royal Road output changed.
