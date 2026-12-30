@@ -3835,6 +3835,21 @@ Keep Kalden's defensible gamble distinct from his refusal to leave. **Gunastran 
 while Uratha preserves an army for the Terinok to join. Keep that relief separate from the later
 liberation of Empirica. The six weeks at Kaha'an belong to Kalden, beyond anything Xion counted on.
 
+### Technically, Kaha'an is Vartonne, and who seceded from whom — author's ruling, 2026-12-29
+
+**No emperor ever revoked Vartonne's title of *Kaha'an* or conferred it on Marresonne.** The name followed the court east in common use,
+and everyone assumed there had been a decree. On paper the coastal city is still "the Emperor's seasonal residence."
+
+**Vartonne does not believe that it seceded in 715 BR. It believes that Kaha'an did.** Both sides have a real case and the books never
+rule on it. Vartonne still considers Elara its Empress, and tells itself that the Compact War defends the throne from the people around her.
+
+- **It is a technicality.** Elara's legitimacy rests on her blood and her throne, not on the city.
+- **Keep it out of B3 ch17.** The envoy's insult is about the children and nothing else.
+- **In Book 5**, Kalden promises to recognize Vartonne as the "true" imperial seat, which on paper it already is.
+
+Full text: `Places/Kaha'an/Kaha'an_ The Desert Crossroads.md`, *The Decree Nobody Issued*, and
+`Places/Vartonne/Vartonne_ Glory Faded.md`, *The Secession That Vartonne Denies*.
+
 ---
 
 ## 7. Open questions

@@ -377,7 +377,7 @@ Seat**.
 
 The semantics make the title transferable without a special exception. A city does not etymologically
 become royal forever; it bears *Kaha'an* while the sovereign office is seated there. When the court moves,
-the title can move.
+the title can move, if the sovereign authorizes it. In 500 BR nobody did, so the title is still legally Vartonne's.
 
 This is the sovereign member of a productive family rather than a one-word rescue. Working Plate 2 also
 derives **veda'an** “governing seat,” **esha'an** “tribunal,” **netha'an** “certifying chair,”

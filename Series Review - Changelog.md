@@ -13196,3 +13196,14 @@ On the author's ruling, recorded that Uratha's Council has a political stake in 
 - **Master list:** the Crown ruling extended.
 
 No chapter prose, beat draft or Royal Road output changed.
+
+### 2026-12-29 - Technically, Kaha'an is Vartonne
+
+On the author's ruling: no emperor ever revoked Vartonne's title of *Kaha'an* or conferred it on the coastal city, and Vartonne believes that Kaha'an seceded from it rather than the reverse. The canon files previously said that the title moved automatically with the throne. They also disagreed on whether the move was permanent or officially seasonal; it was officially seasonal, and the court never went back.
+
+- **`Kaha'an_ The Desert Crossroads.md`:** new passage, *The Decree Nobody Issued*.
+- **`Vartonne_ Glory Faded.md`:** new section, *The Secession That Vartonne Denies*, including how Vartonne can join a war against an Empress it still recognizes. The suppressed records now show only that the court never meant to come back.
+- **`Global Historical Timeline.md`:** the 500 BR and 715 BR entries. The dates are unchanged.
+- **Conformed:** `Places/Elvandar.md`, `The Government of Balisha.md`, and in `Languages/`: `Balishan.md`, `Halauric Core Lexicon.md`, `Imperial Balishan.md`, `Ethnolinguistic History.md`, *Late Open Halauri - Plate 1* and *Balishan Realm and Province Names - Plate 1*.
+
+No chapter prose, beat draft, outline or Royal Road output changed. Vartonne is not named in any chapter written so far.

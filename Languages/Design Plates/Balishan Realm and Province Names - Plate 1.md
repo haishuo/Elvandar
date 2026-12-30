@@ -109,7 +109,7 @@ The transfer proceeds by widening referent:
 | Year 0 compact | The new central polity built from that material base and Valan's coalition |
 | Expansion period | The supra-provincial imperial state, regardless of a subject's household language |
 | After the 500 BR transfer | The same portable Crown and state, now governed from Kaha'an |
-| After Vartonne's 715 BR secession | The imperial government Vartonne has left, not a name Vartonne can take with it |
+| After Vartonne's 715 BR secession, as everyone but Vartonne calls it | The imperial government Vartonne no longer answers to, not a name Vartonne can take with it |
 | After the other secessions | The residual state consisting of Kaha'an and its remaining eastern province |
 | After the Rending | The legal and diplomatic state surviving inside Kaha'an and over the surrounding desert claim |
 

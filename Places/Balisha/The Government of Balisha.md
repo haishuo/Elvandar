@@ -253,7 +253,7 @@ When the silence from Uratha lengthens, a courtier raises the law of incapacity.
 
 ## Vartonne's version
 
-Vartonne has an Imperial Council Hall and does not use it. Its Regency Council meets in a smaller room, to show that its authority is temporary, and has done so for centuries. Several of its titles match offices on the old Council. They are evidence of what the imperial government looked like, and they should not be read as a surviving copy of it: Vartonne seceded in 715 BR, three centuries before Tiberan IV. [Vartonne's Regency Council](../Vartonne/Vartonne_%20Glory%20Faded.md#the-regency-council)
+Vartonne has an Imperial Council Hall and does not use it. Its Regency Council meets in a smaller room, to show that its authority is temporary, and has done so for centuries. Several of its titles match offices on the old Council. They are evidence of what the imperial government looked like, and they should not be read as a surviving copy of it: Vartonne stopped answering to the court in 715 BR, three centuries before Tiberan IV. Everyone but Vartonne calls that secession. [Vartonne's Regency Council](../Vartonne/Vartonne_%20Glory%20Faded.md#the-regency-council)
 
 ---
 

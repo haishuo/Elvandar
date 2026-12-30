@@ -189,7 +189,7 @@ of the sealing but must not accidentally answer why it happened.
 
 The Balishan Empire unified disparate regions through trade, bureaucracy, infrastructure, military power,
 and a shared system of administration. Its first capital was Vartonne; after five centuries the court
-moved to the coastal city that took the transferable title *Kaha'an*. The move was followed within two
+moved to the coastal city that took the transferable title *Kaha'an* in common use, though never by decree. The move was followed within two
 centuries by secession, and the old standard survived in successor states that defined themselves partly
 through their relationship to imperial legitimacy.
 
@@ -212,7 +212,7 @@ through a shared borrowed head and scribal convention, not proof of one uniform 
 permanent camp at that settlement in 0 BR; the camp absorbed the town and became the planned concentric
 capital. He founded imperial Vartonne, not human habitation on the site. The older name, riverside
 communities and surrounding rites survived beneath the monumental city and re-emerged politically when the
-title *Kaha'an* moved away in 500 BR. Full foundation: `Balishan.md`.
+name *Kaha'an* followed the court east in 500 BR. Full foundation: `Balishan.md`.
 
 The pre-imperial period is also where living contact with Open Hauren and the ancestry of Balishan belong.
 Human Surface-Halauric varieties descend from contact speech nativized before the sealing. Direct

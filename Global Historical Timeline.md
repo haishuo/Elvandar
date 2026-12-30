@@ -26,7 +26,9 @@ This timeline outlines major historical events on the continent of **Elvandar**,
 
 **Year 500 BR** — **Relocation of the Imperial Capital to Kaha’an**
 > Originally based in landlocked Vartonne, the imperial court moves to coastal Marresonne under the
-> pretense of a temporary or seasonal eastern shift; the throne's arrival transfers the title *Kaha'an*.
+> pretense of a temporary or seasonal eastern shift; the name *Kaha'an* follows the
+> throne in common use, but no emperor ever revokes Vartonne's title or issues a decree conferring it on the
+> harbor city.
 > The household, Kaha Batae, resident envoys, portable government, maritime offices, ambitious noble
 > branches, financiers and their service economy move in successive waves. Vartonne retains the Hall of
 > Records, land machinery, cathedral establishments, inherited offices and most of its population. The
@@ -43,7 +45,9 @@ This timeline outlines major historical events on the continent of **Elvandar**,
 > With plentiful resources and food supply, Gunastran secedes to prioritize domestic abundance and indulgence.
 
 **Year 715 BR** — **Vartonne Breaks Away**
-> The former seat of the empire, now marginalized, chooses autonomy after years of slow decay and resentment.
+> The former seat of the empire, now marginalized after years of slow decay and resentment, stops taking
+> instructions from the coast pending the court's return. The rest of the continent calls this secession.
+> Vartonne does not: it still holds the title *Kaha'an*, and in its view the court is the one that left.
 
 **Year 725 BR** — **The Erulian Principality Declares Autonomy**
 > House Erulius descends from a frontier lord who was distant collateral kin to a Valanar emperor through a shared ancestor on the emperor's mother's side. The Erulians claim to preserve imperial legitimacy, though they are seen as usurpers by others.

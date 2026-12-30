@@ -257,7 +257,7 @@ present and able to act. The proposed family includes ***veda'an*** “governing
 
 The sovereign member is the LOL title ***Kaha'an***, /ka.ˈha.ʔan/, literally **“Seat of Sovereignty”**
 and conventionally **“Royal Seat.”** The Valanar court borrows the whole title through the Hieratic
-tradition and makes it transferable: whichever city holds the throne is *Kaha'an*. The glottal boundary,
+tradition and makes it transferable by imperial decree. Common use gives it to whichever city holds the throne, and no decree ever moved it from Vartonne. The glottal boundary,
 penultimate stress, and full vowels belong to careful title pronunciation.
 
 Ordinary daughter-language speech need not reproduce that citation form. Regular loss of /ʔ/ exposes the

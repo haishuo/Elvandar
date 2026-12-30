@@ -297,8 +297,8 @@ bilingual communities without sharing its genealogy. Each requires its own cultu
 | Form | What this stage history explains |
 |---|---|
 | **Vartonne** | western final-vowel loss and conservative documentary **-onne** can coexist |
-| **Marresonne** | the coastal inherited name predates the court and disappears socially after the title transfer, not through a sound change |
-| **Kaha'an** | a whole learned title moves with the throne and retains /ʔ/ despite ordinary loss of the contrast |
+| **Marresonne** | the coastal inherited name predates the court and disappears socially after the court's arrival, not through a sound change |
+| **Kaha'an** | a whole learned title moves with the throne in common use, though never by decree, and retains /ʔ/ despite ordinary loss of the contrast |
 | **Balisha / Balishan** | the realm stem takes productive polity-relational *-an*; final *a + a* coalesces regularly |
 | **Uratha / Urathan** | the imperial foundation-name takes the same inherited daughter-language suffix without pretending the whole name is ancient Halauri |
 | **Kaha'ani** | whole-title *Kaha'an* takes the eastern city-local suffix *-i*, preserving the older internal glottal boundary |

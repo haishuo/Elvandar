@@ -21,7 +21,8 @@ imperial center. The rivers made it a heart before Valan made it a capital.
 Imperial histories consequently call Valan I the founder of Vartonne, because the Vartonne they mean is
 the capital they built. The older layer survives in the name, the riverside communities, rural rites and
 sacred groves, and in records the city's official histories prefer to treat as prehistory. When the court
-moved away and the title *Kaha'an* went with it, the old settlement-name was still there to return.
+moved away and people took the name *Kaha'an* east with it, the old settlement-name was still there to return.
+The title itself was never revoked. See *The Secession That Vartonne Denies*, below.
 
 For centuries, Vartonne functioned as both the administrative and cultural center of the empire. The Imperial Academy (before Uratha's ascendance), the Grand Cathedral, the Hall of Records, and countless other institutions of governance and culture operated from magnificent buildings that defined Elvandar's architectural standards.
 
@@ -38,6 +39,16 @@ strongly in writing and ceremony, while ordinary spoken Vartonnian continues its
 Its claim to linguistic purity is institutionally real without making the living language unchanged.
 
 By the time the empire began its final collapse, Vartonne had already been hollowed out, maintaining the appearance of imperial grandeur while its foundations crumbled. When the final dissolution came, Vartonne's remaining nobles and officials simply continued as before, acting as if nothing had changed—a delusion that has persisted for decades.
+
+### The Secession That Vartonne Denies
+
+**Vartonne does not believe that it seceded. It believes that Kaha'an did.** *(Author's ruling, 2026-12-29.)* In 715 BR it stopped taking instructions from the summer palace, pending the court's return. The rest of the continent called that secession, and Vartonne has been correcting them ever since. States that secede do not usually keep the emperor's throne dusted, govern through a Regency Council "until the emperor's return," or hold a Return Day every year.
+
+**It has a case.** No emperor ever revoked its title of *Kaha'an* or conferred it on the coastal city, which is still officially "the Emperor's seasonal residence." The title means the seat of sovereignty as an office, not the body of the ruler, so in Vartonne's view the emperor wandered off and the seat stayed where it was. Vartonne is deluded about nearly everything else. **The most ridiculous claim it makes is the one that is technically correct**, and nobody can prove it wrong. The other half of the argument is in `Places/Kaha'an/Kaha'an_ The Desert Crossroads.md`, *The Decree Nobody Issued*.
+
+**So Vartonne still considers Elara its Empress**, one who has been away from home for a very long time. It does not regard its envoys to her as foreign. They are the senior household, giving family advice.
+
+**That is also how it can join a war against her.** It is not fighting the Empress. It is defending the throne from the people around her, beginning with the consort it has already explained is unsuitable. Kalden never says *war*, only *defense*, which is exactly the cover Vartonne needs.
 
 ## Governance and Political Structure
 
@@ -351,12 +362,12 @@ Vartonne's entire identity is built around its relationship with the Balishan Em
 
 ### The Myth of Temporary Relocation
 
-Central to Vartonne's collective psychology is the belief that the imperial court's move to Kaha'an was merely temporary:
+Central to Vartonne's collective psychology is the belief that the imperial court's move to Kaha'an was merely temporary. **The law agrees with it. The myth is that the court is coming back:**
 
 - Official histories describe the relocation as a strategic response to specific threats  
 - The expectation of the emperor's return is built into governmental structures and social practices  
 - Annual ceremonies mark the anticipated "Return Day" when the imperial court will reestablish itself in Vartonne  
-- Actual historical records documenting the permanent nature of the move are carefully suppressed  
+- Records showing that the court never meant to come back are carefully suppressed. There is no decree among them, because none was ever issued  
 - Generations have been raised with this expectation, creating a society perpetually waiting for restoration
 
 This myth allows Vartonne to avoid confronting the reality of the empire's collapse and its implications for the city's identity.
@@ -446,7 +457,7 @@ Vartonne maintains complex relationships with the other successor states, genera
 
 ### With Kaha'an (Greed)
 
-**Diplomatic Status**: Subservient deference **Historical Context**: Bitter over the historical transfer of imperial power to Kaha'an **Economic Reality**: Heavily dependent on Kaha'an for trade and resources **Political Position**: Officially maintains that Kaha'an is a temporary capital, while practically accepting its dominance **Current Strategy**: Attempts to leverage historical legitimacy for better treatment
+**Diplomatic Status**: Subservient deference **Historical Context**: Bitter over the historical transfer of imperial power to Kaha'an **Economic Reality**: Heavily dependent on Kaha'an for trade and resources **Political Position**: Officially maintains that Kaha'an is a temporary capital, which on paper it is, while practically accepting its dominance **Current Strategy**: Attempts to leverage historical legitimacy for better treatment
 
 ### With Terinok (Wrath)
 

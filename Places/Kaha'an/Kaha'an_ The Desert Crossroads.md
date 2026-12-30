@@ -8,7 +8,7 @@ Kaha'an stands as the last major city in what was once a thriving region, now tr
 
 ## **The Name: A Title, Not a Place**
 
-*Kaha'an* is not, strictly speaking, the name of a city. It is a title — *Royal Seat* in the old imperial tongue — conferred by the Balishan Empire upon whichever city holds the imperial throne. Like the standard that travels with a monarch, the name travels with the court. The place beneath it changes; the title does not.
+*Kaha'an* is not, strictly speaking, the name of a city. It is a title — *Royal Seat* in the old imperial tongue — conferred by the Balishan Empire upon the city that holds the imperial throne. In practice the name traveled east with the court, like the standard that travels with a monarch. **On paper it never left Vartonne.** See *The Decree Nobody Issued*, below.
 
 The title is literal. *Kaha* carries crown or sovereign authority, while *-'an* is the governing seat or
 official locus. The same modifier once named the **Kaha Batae**, the *Imperial Guard*. After the Rending,
@@ -21,7 +21,7 @@ The title was older than the empire. Late Open Halauri *kaha* meant sovereignty 
 office, while bound *-'an* named the seat in which an authority was made present. The Valanar court took
 the whole Hieratic title *Kaha'an*—literally “Seat of Sovereignty,” conventionally **“Royal Seat”**—and
 made it transferable. Careful court pronunciation is **kah-HAH-an**, /ka.ˈha.ʔan/. It names neither a
-people nor a permanent patch of ground: the throne makes a city Kaha'an, and its departure unmakes it.
+people nor a permanent patch of ground. An emperor may confer it on another city, but it takes a decree.
 
 That is the historical pronunciation, not the native modern one. Kaha'ani residents call their city
 **kah-HAN**, /kaˈhan/: loss of the glottal stop and contraction of adjacent vowels, regularized by people
@@ -31,9 +31,19 @@ foreign classroom. The full form survives in fixed coronation language, Hieratic
 Urathan recitation, where a resident may reproduce it as a historical reading. The canonical spelling
 remains ***Kaha'an***; ***Ka'han*** is only an author-facing pronunciation aid.
 
-The move came generations later, under one of the middle Valanars. The empire's center of gravity had shifted seaward — trade had grown faster than tribute, and Vartonne's small inland lake could not host a fleet. The Valanars looked east, to their summer palace on the coast: a vibrant trade city built around the only true deep-water harbor in the region, where the imperial family had long retreated from the summer heat. The court was moved there, permanently. The harbor city became Kaha'an. Vartonne reverted to Vartonne — its older name, its proper name, the name it had carried before the empire chose it and would carry long after the empire abandoned it.
+The move came generations later, under one of the middle Valanars. The empire's center of gravity had shifted seaward — trade had grown faster than tribute, and Vartonne's small inland lake could not host a fleet. The Valanars looked east, to their summer palace on the coast: a vibrant trade city built around the only true deep-water harbor in the region, where the imperial family had long retreated from the summer heat. The court was moved there, officially for a season, and never went back. People began calling the harbor city Kaha'an, because that was where the emperor was. Vartonne became Vartonne again in common speech — its older name, its proper name, the name it had carried before the empire chose it and would carry long after the empire abandoned it.
 
-The transfer took generations to finish even though the title moved with the throne. The imperial
+### The Decree Nobody Issued
+
+**No emperor ever revoked Vartonne's title or conferred it on the coastal city.** *(Author's ruling, 2026-12-29.)* The palace there was, and officially still is, "the Emperor's seasonal residence." Everyone simply assumed there had been a decree. Emperor Varellian IV could not issue one without admitting that the move was not temporary, and each emperor after him would have had to admit that the last few had been ruling from the wrong city. By the time it was embarrassing enough to fix, Vartonne had stopped answering to the court. **Technically, Kaha'an is Vartonne**, and the sovereign has been governing from the summer house.
+
+It is a technicality. **It does not touch Elara's legitimacy**, which rests on her blood and her throne and not on the city. She is also the one person alive who could settle it with a signature.
+
+**It raises a question nobody can settle: who seceded from whom?** Kaha'an argues that the empire is wherever the emperor is. Vartonne argues that *kaha* is sovereignty as an office, not the body of the ruler, so the emperor may go where he likes and the seat stays put. By that reading Vartonne never left the empire. The court did. **Both sides have a real case, and the books never rule on it.** Vartonne's side is in `Places/Vartonne/Vartonne_ Glory Faded.md`.
+
+### How the Court Moved
+
+The transfer took generations to finish even though the name moved with the throne at once. The imperial
 household, Kaha Batae, resident envoys, foreign and maritime offices, ambitious noble branches, financiers,
 clerks, artisans, servants, and suppliers followed access and money east. They did not replace the port's
 population. Their common imperial speech entered marriages, offices, workshops, and schools already using
@@ -60,7 +70,7 @@ The final **-onne** is the same old settlement head preserved in *Vartonne*, tho
 stem is human: *vart* means a confluence or meeting-center, making that name “Settlement at the
 Confluence” and giving rise to its poetic “Heart-place” interpretation. The shared head marks the two as
 ancient sister-settlements in one naming corridor, not as products of one uniform people or language.
-Common usage forgot *Marresonne* within two generations of the title's transfer; the imperial bureaucracy
+Common usage forgot *Marresonne* within two generations of the court's arrival; the imperial bureaucracy
 had no reason to preserve it, and the inhabitants themselves found it convenient to be addressed by the
 title their city now wore. The name survives now only in Vartonne's archives — pointedly catalogued there,
 as a reminder of what was taken — in pre-imperial Urathan scholarly indices, and in the deepest
@@ -68,7 +78,7 @@ pre-imperial Vault inventories. The title has fused to the place so completely t
 gone soft, and most Kaha'ani would be surprised to learn there was a distinction at all, let alone that
 their city was once named in the same plain register as the Vartonne they affect to look down upon.
 
-There is an irony in this that the cartels do not advertise. The empire that conferred the title is gone. The throne in the Ruby Palace sits empty. The Coterie rules from a city whose very name is an imperial honorific they have no standing to confer or revoke — and which, in strict imperial usage, would follow the throne wherever a legitimate Valanar restoration chose to place it. The name *Kaha'an* is, like the name *Balisha*, a piece of borrowed grandeur the cartels have grown too comfortable in to give up.
+There is an irony in this that the cartels do not advertise. The empire that conferred the title is gone. The throne in the Ruby Palace sits empty. The Coterie rules from a city whose very name is an imperial honorific they have no standing to confer or revoke — and which, in strict imperial usage, still belongs to Vartonne. The name *Kaha'an* is, like the name *Balisha*, a piece of borrowed grandeur the cartels have grown too comfortable in to give up.
 
 ---
 

@@ -73,8 +73,8 @@ Both inherited accounts are therefore true at different scales:
 
 Imperial histories call Valan I the city's founder because the city they value is the planned capital.
 The absorbed riverside quarters, farming communities, sacred groves, and the name itself preserve the
-older layer that official history minimizes. When the throne moved in 500 BR, the title *Kaha'an* moved
-with it and the old name surfaced again.
+older layer that official history minimizes. When the throne moved in 500 BR, people took the name
+*Kaha'an* east with it and the old name surfaced again. The title itself was never formally transferred.
 
 This also calibrates House Kemvimore's history. The family can be a founding house whose lineage "predates
 the city" because *city* there means Valan I's imperial capital. Its recorded six centuries of agricultural
@@ -122,7 +122,7 @@ and Balisha is not required to call itself Vartonne because its first emperors r
 The title's route now supports that distinction. LOL *Kaha'an* combines *kaha*, sovereignty understood as
 an office, with bound *-'an*, the seat in which that authority is instantiated. The Valanar court borrowed
 the whole word through Hieratic instruction and applied it to Vartonne; moving the throne in 500 BR moved
-the title. This is learned vocabulary doing constitutional work, not an inherited city-name accidentally
+the name in common use, although no emperor ever decreed the transfer. This is learned vocabulary doing constitutional work, not an inherited city-name accidentally
 shared by two places.
 
 `Design Plates/Balishan Realm and Province Names - Plate 1.md` gives the approved answer without making
