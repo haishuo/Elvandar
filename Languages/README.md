@@ -11,10 +11,10 @@ Start with either language. The lessons assume no knowledge of the books. Each d
 with its lessons and includes an English index. Both courses are working proposals. Each dictionary
 identifies what it draws from the plates and what the lesson is trying out.
 
-| Language | Greetings and introductions | Look up a word |
-|---|---|---|
-| Modern Balishan | [What should I call you?](Primers/Modern%20Balishan%20-%20Lesson%201.md) | [Dictionary](Primers/Modern%20Balishan%20-%20Dictionary.md) |
-| Late Open Halauri | [At the door](Primers/Late%20Open%20Halauri%20-%20Lesson%201.md) | [Dictionary](Primers/Late%20Open%20Halauri%20-%20Dictionary.md) |
+| Language | 1 · Greetings and introductions | 2 · People and family | Look up a word |
+|---|---|---|---|
+| Modern Balishan | [What should I call you?](Primers/Modern%20Balishan%20-%20Lesson%201.md) | [Which sister?](Primers/Modern%20Balishan%20-%20Lesson%202.md) | [Dictionary](Primers/Modern%20Balishan%20-%20Dictionary.md) |
+| Late Open Halauri | [At the door](Primers/Late%20Open%20Halauri%20-%20Lesson%201.md) | [Am I coming too?](Primers/Late%20Open%20Halauri%20-%20Lesson%202.md) | [Dictionary](Primers/Late%20Open%20Halauri%20-%20Dictionary.md) |
 
 ## Creative authority
 

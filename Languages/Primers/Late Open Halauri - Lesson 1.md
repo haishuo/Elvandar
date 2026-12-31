@@ -69,3 +69,5 @@ a commitment. Use **Vara ari** alone if all you mean to do is say goodbye.
 
 Try again with your own names. This time, have one person miss the whole name and the other
 mishear a single syllable. Can you sort out both misunderstandings without switching languages?
+
+[Next · Am I coming too?](Late%20Open%20Halauri%20-%20Lesson%202.md)

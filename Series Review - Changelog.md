@@ -13295,3 +13295,11 @@ Added two working lessons on greetings, introductions and recovering a missed na
 has a dictionary with an English index, pronunciation and notes on the proposed usages. Linked all
 four files from the language index and recorded the decisions still open in L-1. The titles and
 example names assign no new characters. No plate approvals, chapter changes or exports.
+
+### 2026-12-31 - People and family in both primers
+
+Added Lesson 2 to Modern Balishan and Late Open Halauri with dialogues, pronunciation, partner
+exercises and answers. Expanded both dictionaries and their English indexes, linked the lessons
+from the first pair and the language index, and updated L-1. The Balishan lesson tests inherited
+kin terms at the quay. The Halauri lesson proposes *lavi* and puts inclusive and exclusive “we”
+to work at the door. Both remain working material. No prose or canon approvals changed.

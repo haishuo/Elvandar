@@ -72,3 +72,5 @@ Read the full words first. Then have a partner try the quick version without war
 
 For a final round, cover the page and have your partner deliberately get your name wrong once.
 Switch roles when both of you can introduce the other person correctly.
+
+[Next · Which sister?](Modern%20Balishan%20-%20Lesson%202.md)
