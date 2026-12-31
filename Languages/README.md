@@ -5,6 +5,17 @@ translation notes for Elvandar. Language follows people here: a phonology or ety
 because it sounds plausible. It must fit the culture that speaks it, the history that transmitted it, and
 the prose in which the reader encounters it.
 
+## Learn to speak
+
+Start with either language. The lessons assume no knowledge of the books. Each dictionary grows
+with its lessons and includes an English index. Both courses are working proposals. Each dictionary
+identifies what it draws from the plates and what the lesson is trying out.
+
+| Language | Greetings and introductions | Look up a word |
+|---|---|---|
+| Modern Balishan | [What should I call you?](Primers/Modern%20Balishan%20-%20Lesson%201.md) | [Dictionary](Primers/Modern%20Balishan%20-%20Dictionary.md) |
+| Late Open Halauri | [At the door](Primers/Late%20Open%20Halauri%20-%20Lesson%201.md) | [Dictionary](Primers/Late%20Open%20Halauri%20-%20Dictionary.md) |
+
 ## Creative authority
 
 Language development is **generative, not reconstructive**. History and culture determine who speaks,

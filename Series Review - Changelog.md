@@ -13287,3 +13287,11 @@ Modern Urathan Plate 1 now treats verb placement as a first comparison and tests
 cadence in original argument, quotation and ordinary conversation. Removed the option to confine
 archaic syntax to quotations and titles. The ruling leaves exact grammatical restorations, the sample
 dialogues and both wider plates open. No chapter prose, beat drafts or Royal Road output changed.
+
+### 2026-12-30 - First lessons and learner dictionaries for Modern Balishan and Late Open Halauri
+
+Added two working lessons on greetings, introductions and recovering a missed name under
+`Languages/Primers/`. Each has a dialogue, pronunciation, partner practice and answers. Each language
+has a dictionary with an English index, pronunciation and notes on the proposed usages. Linked all
+four files from the language index and recorded the decisions still open in L-1. The titles and
+example names assign no new characters. No plate approvals, chapter changes or exports.

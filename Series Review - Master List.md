@@ -789,6 +789,14 @@ begins with `Ethnolinguistic History.md`. The inherited naming guide remains aut
 authorial rulings but its proposed family tree, phonological signatures and etymologies are working
 hypotheses until culture and chronology support them.
 
+**L-1 primers — working, 2026-12-30.** [Language index](Languages/README.md#learn-to-speak)
+links Lesson 1 and the growing two-way dictionaries for Modern Balishan and Late Open Halauri.
+Test greetings and introductions between peers. Still open for the author's ear are the Halauri
+call and answer *Ena*, the parting wish *Vara ari*, Balishan *Ari var* on arrival and departure,
+the reply *Var* and the short conversational exchanges. The shared wish establishes no transmission
+history. Leave *sar* out of learner address until the competing senses above are resolved. Keep
+future lessons self-contained and add their words and heard forms to the same dictionaries.
+
 **L-1 listening standard — author's ruling, 2026-12-30.** Modern Balishan has its own rhythm with
 audible Halauri ancestry, including occasional intact loans. Vernacular Urathan remains an Imperial
 daughter. At its highest, Collegiate Urathan must sound recognizably Late Open even in original
