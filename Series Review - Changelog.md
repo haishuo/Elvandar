@@ -13330,3 +13330,16 @@ particularly with people she likes: a tendency, not a rule. Added why she doesn'
 staying beside him as what the marriage means; reasoning, not dialogue), and that her armor comes down with Tiberian
 afterward. The same absolute phrase in the novella outline's beat 5 was softened to match. The alternate-universe files keep their
 old wording as archives. No scene or plot changed.
+
+### 2027-01-01 - Character sheets: traits are tendencies, not laws
+
+Searched every file in `People/` for strict wording, after the Aurelia correction. Softened seven personality lines on the author's approval:
+
+- **Xion:** *every person he doesn't help is Mira again* contradicted the 2026-12-26 ruling, and had been cited as evidence in
+  the 2026-08-03 ch1 entry. *Constitutionally incapable* of pausing contradicted the 2026-08-04 ruling that he read Rosik
+  correctly. Two related passages in the sheet were matched.
+- **Elara:** fighting is her first instinct under physical threat, not her only one; building institutions is hard for her, not impossible.
+- **Tiberian:** the urge to lunge stays, and he learns to choose. **Melina Valanar:** acting is very hard for her, and she does it.
+- **Tania:** she nearly always withdraws.
+
+Plot facts and deliberate guardrails were left alone. No scene, chapter or plot changed.

@@ -38,7 +38,7 @@ In Last Debts, facing the combined assault of Kalden and Rosik, his Caretaker dr
 
 His relationship with the magic system reinforces this: Tiberian "acts from pure passion and moral conviction, unconsciously aligning with True Magic through authentic expression." In Elvandar's framework, True Magic responds to genuine emotional authenticity — and Tiberian's compassion-fury is nothing if not authentic.
 
-**Shadow:** His moral urgency can override tactical wisdom. He intervenes in Silaris against his parents' wishes because he can't tolerate inaction — and learns that "moral passion without strategic thinking causes more harm than good." The lesson sticks, but the impulse never fully quiets. Under sufficient pressure, he will always lunge.
+**Shadow:** His moral urgency can override tactical wisdom. He intervenes in Silaris against his parents' wishes because he can't tolerate inaction — and learns that "moral passion without strategic thinking causes more harm than good." The lesson sticks, but the impulse never fully quiets. The urge to lunge never leaves him. What he learns is to choose when to act on it.
 
 ### Spirited Competitor (Secondary)
 

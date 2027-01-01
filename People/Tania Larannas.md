@@ -68,7 +68,7 @@ This is visible in her treatment of the unknown "Lady Sarif" at the masquerade. 
 
 When Elara fires back with her own coded response about "abundance," Tania's smile "sharpened" — she recognizes a worthy opponent. But even this recognition is filtered through her Founder lens: a sharp newcomer in Xion's orbit is a variable that could affect House Larannas's position.
 
-**Shadow:** Her instrumental approach to competition means she never commits fully to any contest. She will always withdraw rather than fight to the finish, which makes her predictable. Xion exploits exactly this: "pure transactional fear" works on Tania because she will always choose survival over pride.
+**Shadow:** Her instrumental approach to competition means she rarely commits fully to a contest. She nearly always withdraws rather than fight to the finish, which makes her predictable. Xion exploits exactly this: "pure transactional fear" works on Tania because she can be relied on to choose survival over pride.
 
 ### Truth Seeker (Fifth)
 
