@@ -35,10 +35,15 @@ nobody looks behind it. Behind it she is observant and dry.
 
 ## Her flaw
 
-**She cannot say no.** At the blue dress she laughed along with Celestine, knowing it was wrong, because contradicting a
+**She dislikes conflict, particularly with people she likes.** She tends to give way, and most days the cost of giving way
+looks small to her. At the blue dress she laughed along with Celestine, knowing it was wrong, because contradicting a
 friend would have been uncomfortable. It is the opposite of Irene's flaw, which is too much backbone. **It is permanent.**
 She can grow, and there is a day when she does not laugh, but she will always be somewhat deferential, and the page
 should charge her for it.
+
+**It is a tendency, not a rule.** *(Author's ruling, 2027-01-01.)* She has principles, she does not say yes to everything, and
+she can refuse when something matters more to her than the discomfort. **Never write her as a doormat**, and do not treat
+a *no* from her as out of character.
 
 **It follows her into the marriage.** Asked whether she wants to go riding, she says yes on an afternoon when the light was
 exactly what her painting needed. *"You could have let me decide that."* Tiberian says what he means and assumes others do,
@@ -61,10 +66,18 @@ and is there. **She has no plot job**: she finds nothing, funds nothing and solv
 herself and hides it so as not to add to his fear.
 
 **The night it comes out.** He comes back late with no news and tells her he is not good company. *"You really aren't."*
-He says she needn't sit with him, and **the woman who cannot insist, insists**: *"Please, darling. At least give me this."*
+He says she needn't sit with him, and **the woman who hates to insist, insists**: *"Please, darling. At least give me this."*
 It is their old friction turned round, since this time he is the one deciding what she would rather be doing.
 *(Dialogue illustrative.)* **It is on the page, from Tiberian's point of view** *(author's ruling, 2026-12-29)*, so the reader
 learns what she has been hiding when he does. Placement: the Book 8 outline, *Aurelia*.
+
+**Why she doesn't give way this time.** *(Author's ruling, 2027-01-01.)* She married him because she loved him, and to her
+that means staying beside him when he is sad, angry or scared. If she ran whenever things got hard, it would hardly be a
+marriage. She made no explicit vow about it, but she sees it much as one. **This is her reasoning, not her dialogue**; the
+line above already carries it.
+
+**After that night her armor comes down with him too.** He could always be unguarded with her, because he never had
+anything to prove to her. Now it runs both ways. She never fully gets over her dislike of conflict.
 
 ## Book 9: Fair Game
 

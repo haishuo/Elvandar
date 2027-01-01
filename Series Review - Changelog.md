@@ -13322,3 +13322,11 @@ a patient, and they ask after Tam as a long shot.
 - **ch22:** she opens the door on her own feet, four days later, before she sees her son.
 - Both beat drafts and the skeleton match. The skeleton's book and act word counts were recounted.
 - B1 ch1 is unchanged. Royal Road regenerated for ch12 and ch22.
+
+### 2027-01-01 - Aurelia dislikes conflict; she is not unable to refuse
+
+On the author's ruling, `People/Aurelia Alric.md` no longer says *She cannot say no*. Her flaw is a dislike of conflict,
+particularly with people she likes: a tendency, not a rule. Added why she doesn't give way on the Book 8 night (she sees
+staying beside him as what the marriage means; reasoning, not dialogue), and that her armor comes down with Tiberian
+afterward. The same absolute phrase in the novella outline's beat 5 was softened to match. The alternate-universe files keep their
+old wording as archives. No scene or plot changed.

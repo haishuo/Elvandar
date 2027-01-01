@@ -114,7 +114,7 @@ much to hate her.** It would all be so much easier if the girl who laughed were 
 - **Irene is furious.** A gift is exactly what the Umberlow pride refuses. If Aurelia withdraws, Irene wins by default,
   and it is the tallow man's price over again. If Aurelia loves him, she is to try her best, and so will Irene.
 
-**She came to be rid of a rival and leaves having insisted on one.** And Aurelia, who cannot say no to anybody, says yes.
+**She came to be rid of a rival and leaves having insisted on one.** And Aurelia, who hates an argument, says yes.
 
 ### 6. The arrangement
 
