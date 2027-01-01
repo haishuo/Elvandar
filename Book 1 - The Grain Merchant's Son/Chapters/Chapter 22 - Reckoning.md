@@ -12,7 +12,9 @@ Xion helped Tam up the final slope, emerging into the temple district near sunse
 
 ---
 
-Tam's family lived in one of the poorest sections of the temple district—not quite the slums, but close enough. The building leaned slightly, its walls patched with mismatched wood and fabric. But when Tam's mother opened the door and saw her son, the poverty didn't matter.
+Tam's family lived in one of the poorest sections of the temple district—not quite the slums, but close enough. The building leaned slightly, its walls patched with mismatched wood and fabric. It was Tam's mother who opened the door. Four days ago she'd been carried out of the clinic. Now she was on her own feet, without so much as a hand on the frame, and Xion had just time enough to see that her lips had healed.
+
+Then she saw her son, and nothing else about the place mattered.
 
 She made a sound halfway between a sob and a prayer. Then she was on her knees, pulling Tam into her arms, holding him like she'd never let go.
 

@@ -1318,7 +1318,7 @@ the reader sees in Book 8.
 - **Two new Offstage entries:** *The Mira Fen Memorial Hospital* and *The Restoration of House Kemvimore*. Offstage's third test
   now also admits an event that **finishes something the books left standing**.
 - **`Cut Content/` is new and non-canon.** Rejected ideas with the reason for each. Entries: Bittek's Magnificent
-  Flourish, Bittek Begs, Venn's Hunger, Hedrin Vall.
+  Flourish, Bittek Begs, Venn's Hunger, Hedrin Vall, The Original Sin (the 2023 RP starter).
 - **The locked room is opened when the estate is converted.** The Book 7 outline and Rosik's sheet now say that *Rosik* will
   never look at the portrait again, not that nobody will. **Xion keeps the portrait**, and it hangs in the end at Oakholm, seat of the restored house.
 - **Rosik is mostly forgotten.** Xion is the name people know; Rosik is a name for historians. He is neither a legend nor a

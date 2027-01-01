@@ -78,49 +78,109 @@ Elara watched it all with quiet intensity. She saw how Xion's demeanor changed w
 
 The question stopped him. "I don't know anymore. Maybe both. Maybe neither."
 
-Before Elara could respond, the door opened again. Xion looked up with his professional smile ready, then froze.
+Before Elara could respond, the door banged open, and a man came through it sideways with a woman in his arms.
 
-A middle-aged woman stood in the doorway, her face worn with worry and sleepless nights. Behind her, a man who looked like he'd aged a decade in a matter of days.
+"Please," he said. "She fell. In the street. She just fell."
 
-"Master Fen," the woman said, her voice trembling. "We need your help. It's about our son."
+"There." Xion was already clearing the cot. "Put her down there."
 
-"Of course. Come in, please." Xion gestured to the chairs, his mind racing. Something about them felt familiar. "Tell me what's wrong."
+The man set her down as if she might break. She was awake. Her eyes found Xion and took a moment to settle on him.
 
-The woman sat heavily, and when she spoke, her words hit Xion like a physical blow.
+"Can I have a look?"
 
-"His name is Tam. He came to you maybe two weeks ago with a bad cut on his hand. You treated him, didn't charge us nothing, told him to rest."
+She nodded. He took her wrist.
 
-Xion's throat went dry. Behind him, he heard Elara's sharp intake of breath.
+The pulse was quick and thin. He pinched up the skin on the back of her hand and let go, and it stayed where he'd left it, a small ridge that was slow to lie flat. Cracked lips. Dry tongue. Eyes sunk back in her face. It had been going on for weeks.
 
-"I remember Tam," he said carefully. "Good boy. Very brave."
+"Your stomach?"
 
-"The Slavers took him." The woman's voice cracked. "Right after he left here. Said we owed debts—medical fees, they claimed, even though you never charged us. They took our boy and we haven't seen him since."
+"A month," she whispered. "Comes and goes."
 
-The father spoke for the first time, his voice rough. "We've been asking around. Someone said the Slavers sent him to the Warrens. To work in the scavenging operations there."
+"It doesn't go," the man said.
 
-"The Warrens," Xion repeated, his mind reeling. He'd watched Tam get taken. He'd seen those color-changing eyes in the crowd—Elara's eyes—both of them bearing witness to an injustice neither could stop.
+"What are you drinking?"
 
-"Please," Tam's mother begged. "We know it's dangerous. We know the Warrens are... we know what they are. But he's our son. He's twelve years old. If there's anything you know, anyone you can ask, any way to—"
+Neither of them answered, which was an answer. The nearest good well would have turned them away, and the next one after it. Xion reached behind him for the boiled water, and the jug was put into his hand before he found it. He stirred in salt, then honey, and held the cup for her.
 
-She broke down, and her husband put his arm around her shoulders.
+"Small sips. Slowly."
 
-Xion looked at Elara and saw his own guilt reflected in her face. They'd both tried to help Tam. They'd both failed. And now the boy was in the Warrens—the one place in Kaha'an more dangerous than anywhere else.
+She took one. Then she closed her fingers around the cup and held it out to her husband.
 
-"I'll ask around," Xion said quietly. "See what I can learn. No promises, but I'll try."
+Xion looked at the man's lips. They weren't cracked.
 
-"Thank you." Tam's father helped his wife stand. "We can't pay much, but—"
+"No," he said gently, and turned the cup back toward her. "This one's yours. All of it."
 
-"No charge. Not for this." Xion met the man's eyes. "Tam deserves better than what happened to him. I'll do what I can."
+"You said you'd been drinking yours," the man said. "You **told** me."
 
-After they left, silence filled the clinic. Elara moved to stand beside him, both of them staring at the closed door.
+She drank, and didn't look at him.
 
-"We have to find him." Her voice carried that imperial certainty again. "When we go to the Warrens, we find Tam."
+"She needed to be in bed two weeks ago," Xion said. He had her wrist again, counting. "Why has she been on her feet?"
+
+"We've been looking for our boy." The man said it the way people say a thing they've said at every door in the district. "I know it's a long shot. We're asking everybody. Have you seen him? He's twelve, small for it. Tam, his name is."
+
+Xion lost the count.
+
+Behind him, something glass was set down very carefully on the workbench.
+
+"Slavers took him," the man went on. "They had a paper that said he owed a healer. It had your name on it, Master Fen, begging your pardon. We've told everyone it was lies. He's never been to a healer in his life. He'd have said."
+
+Xion started the count again. It gave him somewhere to look.
+
+"He was here," he said.
+
+Nobody spoke.
+
+"That morning. He'd cut his hand on some glass. I put seven stitches in it. There was no debt. I never charged him anything."
+
+"Which hand?" the woman asked.
+
+"The left."
+
+She looked down at her own left hand, lying open on the blanket.
+
+"Did he cry?"
+
+"No."
+
+"No," she said. "He wouldn't."
+
+"He was worried about you. He told me you were sick. I wanted him to rest the hand, and all he could think about was getting back to you."
+
+He stopped there. There was a silver coin after that, and a market square, and a name he'd had ready in his mouth. He held the cup for her again, and she drank, and he said none of it.
+
+"Someone told us they sent him to the Warrens," the man said. "The scavenging crews."
+
+"We know what the Warrens are." Her fingers had closed on Xion's sleeve. There was hardly any strength in them. "We know. But he's twelve years old. If there's anyone you can ask. Anyone at all—"
+
+Her voice went. There wasn't enough water in her for tears.
+
+"I'll ask," Xion said. "I can't promise you anything. But I'll ask."
+
+He kept her until the jug was empty and the pulse under his fingers had slowed. Then he filled another, wrapped salt and honey in a twist of cloth, and showed the man how much of each.
+
+"Boil everything first. A cup every hour, even if she says she's had it. **Watch** her drink it. Do that, and she'll be on her feet in four days."
+
+"We can't pay much, but—"
+
+"No charge. Not for this."
+
+"We pay back a kindness," the woman said from the cot. "In our house."
+
+It took him a moment.
+
+"I know," he said. "He told me."
+
+The man lifted her. She said that she could walk, and he carried her out anyway, with the jug hooked over two fingers.
+
+The door closed. Xion stood with the empty cup in his hand, and when he finally turned around, Elara was at the workbench with both palms flat on the wood. Her eyes were blue. He could see what it was costing her. He could see the rest of it, too, because it was the same thing he was carrying: the square, the crowd, and the two of them on either side of it.
+
+"We have to find him," she said. "When we go to the Warrens, we find Tam."
 
 "The Warrens aren't a place you just walk into looking for someone," Xion said, but his protest was weak. "They're controlled by factions, gangs, people who kill for less than we're worth."
 
 "Then we'll be careful." Elara turned to face him fully. "But we're going. You know we are."
 
-He did know. The moment Tam's mother had said *Warrens*, he'd known their path was set. Not just because of political necessity or because Elara needed to see every part of her city. Because there was a twelve-year-old boy working in deadly conditions, and Xion had failed to save him once already.
+He did know. The moment Tam's father had said *Warrens*, he'd known their path was set. Not just because of political necessity or because Elara needed to see every part of her city. Because there was a twelve-year-old boy working in deadly conditions, and Xion had failed to save him once already.
 
 "Not yet," he said. "We need to prepare. Plan. Figure out who controls the scavenging operations and how to approach them without getting killed."
 

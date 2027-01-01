@@ -13,13 +13,13 @@ two deliberate widenings of the camera, both signed off as exceptions: the last 
 ch12's closing line.
 **Opens:** Day 1, a market square in the Middle District of Kaha'an, at dusk.
 **Timeline:** 21 days. The whole novel happens in three weeks.
-**Length:** 61,990 words across 25 chapters, mean 2,479.
+**Length:** 63,857 words across 25 chapters, mean 2,554.
 
 ---
 
 ## ACT I: The Question — ch1–4
 
-*Four chapters, 8,489 words. The most compressed movement in the book. A man sees something
+*Four chapters, 9,492 words. The most compressed movement in the book. A man sees something
 impossible, is disbelieved, is proved right, and pays for it.*
 
 ### Chapter 1: The Healer's Hands
@@ -132,7 +132,7 @@ observes accurately and concludes wrongly.
 
 ## ACT II: The Education — ch5–12
 
-*Eight chapters, 17,912 words. Ch5–8 are the only sustained quiet stretch in the novel. She teaches him
+*Eight chapters, 18,629 words. Ch5–8 are the only sustained quiet stretch in the novel. She teaches him
 what she is; he teaches her what the city is; then he takes her somewhere he should not have.*
 
 ### Chapter 5: The Choice
@@ -304,10 +304,13 @@ He opens the clinic as normal, for operational reasons rather than brave ones. A
 deliberately unremarkable patients, and Elara watching his manner change with each — and asking
 which one is real. He does not know anymore.
 
-Then Tam's parents. The name, the hand, the seven stitches, the fabricated debt that included
-medical fees Master Fen never charged — and the one thing neither he nor Elara could get in ch5,
-which is where the boy went. **The beat the chapter is built for is silent**: Xion looks at
-Elara and sees his own guilt on her face. They were both there. Neither moved. Neither says so.
+Then a man carries in his wife, who has collapsed in the street: a month of bad water, and she has been
+giving him her share of the good. While Xion treats her the husband asks, as a long shot, whether he has
+seen their son. They are Tam's parents. Xion admits to the seven stitches and no debt, and stops before
+the silver and the square. They give him the one thing neither he nor Elara could get in ch5, which is
+where the boy went. He says she will be on her feet in four days. **The beat the chapter is built for is
+silent**: once they have gone he turns, looks at Elara and sees his own guilt on her face. They were both
+there. Neither moved. Neither tells the parents.
 
 After the door closes, Elara's *when we go to the Warrens, we find Tam* arrives with no run-up in
 front of it. She could not help in ch5; she can now, and she does not wait to be asked.
@@ -318,7 +321,7 @@ front of it. She could not help in ch5; she can now, and she does not wait to be
 
 ## ACT III: The Descent — ch13–21
 
-*Nine chapters, 24,184 words — two-fifths of the novel. It runs long and heavy from ch13 to ch16,
+*Nine chapters, 24,322 words — two-fifths of the novel. It runs long and heavy from ch13 to ch16,
 then alternates. Everything they gain is bought with something they did not want to spend.*
 
 ### Chapter 13: The Closing Net
@@ -525,14 +528,14 @@ names and nobody resolves.
 
 ## ACT IV: The Ascension — ch22–25
 
-*Four chapters, 11,405 words. The plot completes and the man does not.*
+*Four chapters, 11,414 words. The plot completes and the man does not.*
 
 ### Chapter 22: Reckoning
 **Timeline: Day 18. Sunset into dusk.**
 **Characters present: Xion, Tam, Tam's parents, Elara, Farleen**
 **Emotional work: Their first real fight, and the wound underneath it**
 
-Tam goes home. Payment refused twice; a warehouse accepted, because refusing would wound a father
+Tam goes home, and his mother opens the door on her own feet. Payment refused twice; a warehouse accepted, because refusing would wound a father
 who has nothing else to give. It is the only material thing Xion accepts in the entire book, and it is
 still caretaking — he can receive only in the direction of giving.
 

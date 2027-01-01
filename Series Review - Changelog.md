@@ -13303,3 +13303,22 @@ exercises and answers. Expanded both dictionaries and their English indexes, lin
 from the first pair and the language index, and updated L-1. The Balishan lesson tests inherited
 kin terms at the quay. The Halauri lesson proposes *lavi* and puts inclusive and exclusive “we”
 to work at the door. Both remain working material. No prose or canon approvals changed.
+
+### 2026-12-31 - The Original Sin
+
+Archived the March 5, 2023 RP starter in `Cut Content/The Original Sin.md` with its Discord
+timestamps and the author's approved commentary. Updated the cut-content index and master list.
+The entry is non-canon. No manuscript changes.
+
+### 2026-12-31 - Tam's mother is Xion's patient (B1 ch12, ch22)
+
+**The hole:** in B1 ch1 Tam's mother is sick and Xion sends a silver home to her. In ch12 she walked in
+with no sign of illness, and nothing mentioned it again. **The author's fix:** her husband brings her in as
+a patient, and they ask after Tam as a long shot.
+
+- **ch12:** replaced the parents' visit. She has collapsed from a month of bad water and from giving her
+  husband her share. Xion treats her, learns who they are, and admits to the stitches but not the silver or
+  the square. The father now says *Warrens*, and the later line that credited the mother was changed to match.
+- **ch22:** she opens the door on her own feet, four days later, before she sees her son.
+- Both beat drafts and the skeleton match. The skeleton's book and act word counts were recounted.
+- B1 ch1 is unchanged. Royal Road regenerated for ch12 and ch22.

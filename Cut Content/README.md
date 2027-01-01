@@ -20,3 +20,4 @@ One file per idea. Jokes at the fourth wall's expense are allowed here and nowhe
 - [Bittek Begs](Bittek%20Begs.md)
 - [Venn's Hunger](Venn%27s%20Hunger.md)
 - [Hedrin Vall](Hedrin%20Vall.md)
+- [The Original Sin](The%20Original%20Sin.md)
