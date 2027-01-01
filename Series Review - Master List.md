@@ -1287,6 +1287,8 @@ line is **live chess imagery applied to a person**, not chess etymology.
   extraordinary are suitable. **He is looking for a wife, not interviewing candidates.** Aurelia is ordinary and that is right.
   **Never make her secretly exceptional, and never hand her a plot job to justify her.** Her deference is a dislike of
   conflict, not an inability to refuse *(2027-01-01)*.
+- **The marriage is a sanctuary, and it is to be protected** *(author's ruling, 2027-01-01)*. Both like their public roles and both
+  find them tiring. At home neither performs for the other, and when one does, the scene should notice. See her sheet.
 - **Both women stay.** Tiberian courts Irene with Aurelia's help; both fall in love with him; Irene refuses to win by default,
   loses, and stays Aurelia's friend. He is dense and not deceitful. The story is a **companion novella**, *A Suitable Match*, two points of
   view, between Books 7 and 8: `Novella - A Suitable Match/novella_outline.md`. **Books 8 and 9 never depend on it.**

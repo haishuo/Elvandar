@@ -51,6 +51,20 @@ so it takes him a while to notice; then he stops waiting for her to speak up and
 watching her paint. He is watching her. **What finally convinces her is an action**: one afternoon he really has had
 enough, and says so, and goes for a walk. Now she knows he will tell her.
 
+## The marriage is a sanctuary
+
+*(Author's ruling, 2027-01-01. This is what makes the marriage work, and it is to be protected.)*
+
+**It is the one place where neither of them has to perform.** In public she is the Crown Princess and he is the Tiger Prince.
+**They both like being those people**, and neither role is false or a burden they resent. It is still tiring to do all day.
+Everyone else is shown what they want or need to see. At home, alone, they are Aurelia and Tiberian, and they show each
+other the truth. If one of them is exhausted, they don't pretend to be fine.
+
+**It is something they build.** He could be unguarded with her from the garden onward. It takes her longer, because giving
+way is a kind of performing, and she does it out of love. The riding afternoon and the fear she hides in Book 8 are both
+her performing for him at home. **Each matters because it happens in the one place she doesn't have to**, and each ends with
+the truth told. She may still slip afterward; he knows what it looks like.
+
 ## Between Books 7 and 8
 
 The full story is the [novella outline](../Novella%20-%20A%20Suitable%20Match/novella_outline.md). In short: she meets
@@ -121,3 +135,5 @@ Very pale platinum-blonde hair, delicate features, grey-green eyes. She often we
 3. **The laugh was a real wrong.** Neither charm nor the apology erases it.
 4. **She does not know about the Orb Weaver.**
 5. **Nobody explains her value aloud**, and no one compares her with Irene in front of the reader.
+6. **Protect the sanctuary.** Don't have either of them manage, impress or handle the other at home as though it were normal.
+   When one of them does put on a face, the scene should notice. Nobody names the sanctuary aloud.

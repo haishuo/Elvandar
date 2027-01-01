@@ -13343,3 +13343,10 @@ Searched every file in `People/` for strict wording, after the Aurelia correctio
 - **Tania:** she nearly always withdraws.
 
 Plot facts and deliberate guardrails were left alone. No scene, chapter or plot changed.
+
+### 2027-01-01 - Tiberian and Aurelia's marriage is a sanctuary
+
+On the author's ruling, added to both sheets and the master list: their marriage is the one place where neither has to perform. They
+like being the Crown Princess and the Tiger Prince, and it is tiring. At home they show each other the truth. The riding
+afternoon and her hidden fear in Book 8 are framed as her lapses from that, which is why they matter. New guardrail in
+Aurelia's sheet. No scene or plot changed.

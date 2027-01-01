@@ -292,6 +292,13 @@ comfortable with Aurelia, so he takes the first for love and the second for frie
 and **he is not stringing anyone along.** When he finally hears himself, waiting in a garden to tell Aurelia about an evening
 he has just spent dancing with her, he goes to Irene first and tells her the truth.
 
+**With her he is not the Tiger Prince.** *(Author's ruling, 2027-01-01.)* He likes being the Tiger Prince, and it is tiring to
+be him all day. Their marriage is the one place where neither of them has to perform: with her he can be tired, scared or
+bad company, and say so. He never had anything to prove to her: in the garden she told him she had already heard the Silaris
+story and that military affairs bored her, and what he told her instead was that he could not make himself say hello to a
+woman on a quay. **Protect this**; see *The marriage is a sanctuary* in
+[her sheet](Aurelia%20Alric.md).
+
 **The same blind spot follows him into the marriage.** She says yes to a ride when she wants to paint, and it takes him
 some time to see it. He learns to insist on being told. He is happy to sit for hours while she works; he is not looking at
 the painting.
