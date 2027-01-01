@@ -65,6 +65,20 @@ way is a kind of performing, and she does it out of love. The riding afternoon a
 her performing for him at home. **Each matters because it happens in the one place she doesn't have to**, and each ends with
 the truth told. She may still slip afterward; he knows what it looks like.
 
+**Being his sanctuary is not her job.** *(Author's design, 2027-01-01.)* This is the trap, and she would walk into it out of love:
+he has had a hard day, so she must be cheerful and not bother him with her own. That is the old performance moved indoors,
+and it is what she does in Book 8 before that night. **It is not his job either.** He need not be endlessly patient and
+reassuring, or always have the strength to make things better for her. Some evenings they both come home miserable and neither
+has anything useful to offer. *(Illustrative, not placed:)*
+
+> "I've had a perfectly dreadful day."
+> "So have I."
+> "Do you want to hear about mine?"
+> "Honestly? No."
+> "Oh, thank the gods. I didn't want to hear about yours either."
+
+Then they climb into bed and hold each other.
+
 ## Between Books 7 and 8
 
 The full story is the [novella outline](../Novella%20-%20A%20Suitable%20Match/novella_outline.md). In short: she meets
@@ -136,4 +150,5 @@ Very pale platinum-blonde hair, delicate features, grey-green eyes. She often we
 4. **She does not know about the Orb Weaver.**
 5. **Nobody explains her value aloud**, and no one compares her with Irene in front of the reader.
 6. **Protect the sanctuary.** Don't have either of them manage, impress or handle the other at home as though it were normal.
-   When one of them does put on a face, the scene should notice. Nobody names the sanctuary aloud.
+   When one of them does put on a face, the scene should notice. Nobody names the sanctuary aloud. **And it is never a duty**:
+   don't make either of them responsible for providing it.

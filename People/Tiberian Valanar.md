@@ -296,7 +296,8 @@ he has just spent dancing with her, he goes to Irene first and tells her the tru
 be him all day. Their marriage is the one place where neither of them has to perform: with her he can be tired, scared or
 bad company, and say so. He never had anything to prove to her: in the garden she told him she had already heard the Silaris
 story and that military affairs bored her, and what he told her instead was that he could not make himself say hello to a
-woman on a quay. **Protect this**; see *The marriage is a sanctuary* in
+woman on a quay. **Protect this, and don't turn it into a duty for either of them**: he need not
+always be the strong one, and she is not there to restore him. See *The marriage is a sanctuary* in
 [her sheet](Aurelia%20Alric.md).
 
 **The same blind spot follows him into the marriage.** She says yes to a ride when she wants to paint, and it takes him

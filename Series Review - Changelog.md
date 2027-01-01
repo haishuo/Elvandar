@@ -13350,3 +13350,7 @@ On the author's ruling, added to both sheets and the master list: their marriage
 like being the Crown Princess and the Tiger Prince, and it is tiring. At home they show each other the truth. The riding
 afternoon and her hidden fear in Book 8 are framed as her lapses from that, which is why they matter. New guardrail in
 Aurelia's sheet. No scene or plot changed.
+
+**The trap, same day.** Added to both sheets: being the other's sanctuary is nobody's job. Aurelia would turn it into another performance,
+and Tiberian need not always be the strong one. Aurelia's sheet carries the *perfectly dreadful day* exchange as illustrative
+and unplaced.
